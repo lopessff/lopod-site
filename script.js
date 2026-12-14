@@ -297,7 +297,8 @@ document.getElementById('year').textContent = new Date().getFullYear();
     have: 'لديك حساب؟', noHave: 'ليس لديك حساب؟', back: 'رجوع لتسجيل الدخول', resend: 'لم يصلك الرمز؟ أعد الإرسال',
     waking: 'جارٍ الاتصال بالخادم… قد يستغرق ذلك حتى دقيقة في المرة الأولى.', net: 'تعذّر الاتصال بالخادم. تحقق من الإنترنت وحاول مجددًا.',
     starting: 'بدأ التحميل ✓', hi: 'مرحبًا', out: 'تسجيل الخروج', account: 'حسابي', sent: 'إذا كان هناك حساب بهذا البريد، فقد أُرسل الرمز. تحقّق من البريد الوارد والرسائل غير المرغوب فيها.',
-    terms: 'بإنشاء الحساب، توافق على تلقي رسائل متعلقة بحسابك فقط.',
+    terms: 'بإنشاء الحساب، توافق على تلقي رسائل متعلقة بحسابك.',
+    news: 'أرسلوا لي أخبار LOPOD والعروض الجديدة (يمكنك إلغاء الاشتراك في أي وقت).',
     verify: 'أكّد بريدك الإلكتروني', sub_verify: 'أرسلنا رمزًا من 6 أرقام إلى', btn_verify: 'تأكيد والتحميل',
     vResend: 'لم يصلك الرمز؟ أعد الإرسال', vSent: 'أرسلنا رمزًا جديدًا. تحقّق من البريد الوارد والرسائل غير المرغوب فيها.',
     vSpam: 'لم تجده؟ تحقّق من مجلد الرسائل غير المرغوب فيها (Spam).', vOther: 'استعمال بريد آخر', or: 'أو',
@@ -312,7 +313,8 @@ document.getElementById('year').textContent = new Date().getFullYear();
     have: 'Already have an account?', noHave: 'No account yet?', back: 'Back to sign in', resend: 'Didn’t get it? Send again',
     waking: 'Connecting to the server… this can take up to a minute the first time.', net: 'Can’t reach the server. Check your connection and try again.',
     starting: 'Download started ✓', hi: 'Hi', out: 'Sign out', account: 'My account', sent: 'If an account exists for this email, the code is on its way. Check your inbox and spam folder.',
-    terms: 'By creating an account you agree to receive account-related emails only.',
+    terms: 'By creating an account you agree to receive account-related emails.',
+    news: 'Send me LOPOD news and new offers (you can unsubscribe any time).',
     verify: 'Confirm your email', sub_verify: 'We sent a 6-digit code to', btn_verify: 'Confirm & download',
     vResend: 'Didn’t get it? Send a new code', vSent: 'A new code is on its way. Check your inbox and spam folder.',
     vSpam: 'Can’t find it? Check your Spam folder.', vOther: 'Use a different email', or: 'or',
@@ -364,6 +366,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
         <p class="auth-switch" data-for="verify"><button type="button" class="link-btn" id="aVResend">${A.vResend}</button></p>
         <p class="muted tiny" data-for="verify" style="text-align:center">${A.vSpam}</p>
         <p class="auth-switch" data-for="verify"><button type="button" class="link-btn" id="aVOther">${A.vOther}</button></p>
+        <label class="news-opt" data-for="signup"><input type="checkbox" id="aNews" checked /> <span>${A.news}</span></label>
         <p class="muted tiny" data-for="signup">${A.terms}</p>
       </form>
     </div>`;
@@ -471,7 +474,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
     btn.disabled = true; showMsg('');
     const pass = $('aPass').value;
     let r;
-    if (mode === 'signup') r = await call('/api/auth/register', { username: $('aUser').value.trim(), email: $('aEmail').value.trim(), password: pass, lang: AR ? 'ar' : 'en' });
+    if (mode === 'signup') r = await call('/api/auth/register', { username: $('aUser').value.trim(), email: $('aEmail').value.trim(), password: pass, news: $('aNews')?.checked !== false, lang: AR ? 'ar' : 'en' });
     else if (mode === 'signin') r = await call('/api/auth/login', { login: $('aLogin').value.trim(), password: pass });
     else if (mode === 'forgot') r = await call('/api/auth/forgot', { email: (resetEmail = $('aEmail').value.trim()) });
     else if (mode === 'verify') r = await call('/api/auth/verify', { code: $('aVCode').value.trim() }, session?.token);
