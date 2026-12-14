@@ -517,6 +517,8 @@ button.chip.on { background: var(--accent); color: #fff; border-color: var(--acc
 .pay-methods { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
 .btn-wa { background: #16A34A; box-shadow: none; }
 .btn-wa:hover { background: #128A3E; }
+.btn-ig { background: linear-gradient(60deg,#F58529 0%,#DD2A7B 45%,#8134AF 75%,#515BD4 100%); box-shadow: none; }
+.btn-ig:hover { filter: brightness(1.08); }
 
 @media (max-width: 1000px) {
   .synth, .split-2, .dual { grid-template-columns: 1fr; }

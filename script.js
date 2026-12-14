@@ -7,7 +7,9 @@ const CONFIG = {
   apiBase: 'https://lopod-admin.onrender.com',
   // Contact — TODO: fill with your real accounts before publishing
   // Your WhatsApp link, e.g. https://wa.me/213XXXXXXXXX  (TODO)
-  whatsappUrl: 'https://wa.me/213781211430'
+  whatsappUrl: 'https://wa.me/213781211430',
+  // Instagram username (DM link). Change if your handle changes.
+  instagramHandle: 'lopes.blk'
 };
 
 /* ---------- Language ---------- */
@@ -241,6 +243,8 @@ async function copy(text) {
     document.getElementById('orderTitle').textContent = AR ? `LOPOD ${plan} — ${price}$ / ${annual ? T.year : T.month}` : `LOPOD ${plan} — $${price} / ${annual ? 'year' : 'month'}`;
     msg.value = T.msg(plan, price, annual);
     document.getElementById('sendWhatsapp').href = waLink(msg.value);
+    const ig = document.getElementById('sendInstagram');
+    if (ig) ig.href = 'https://ig.me/m/' + CONFIG.instagramHandle;
     modal.classList.add('open'); modal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
     setTimeout(() => document.getElementById('sendWhatsapp').focus(), 50);
@@ -264,6 +268,7 @@ async function copy(text) {
   }));
   modal.addEventListener('click', e => { if (e.target.closest('[data-close]')) close(); });
   document.getElementById('copyMsg').addEventListener('click', () => copy(msg.value));
+  document.getElementById('sendInstagram')?.addEventListener('click', () => { copy(msg.value); toast(AR ? 'نسخنا رسالتك — الصقها في المحادثة' : 'Your message is copied — paste it in the chat', 3500); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && modal.classList.contains('open')) close(); });
 })();
 
