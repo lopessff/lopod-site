@@ -224,7 +224,7 @@ document.querySelectorAll('[data-link="whatsapp"]').forEach(a => a.href = waLink
 /* ---------- Toast ---------- */
 const toastEl = document.getElementById('toast');
 let toastT;
-function toast(msg) { toastEl.textContent = msg; toastEl.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => toastEl.classList.remove('show'), 1800); }
+function toast(msg, ms) { toastEl.textContent = msg; toastEl.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => toastEl.classList.remove('show'), ms || 1800); }
 async function copy(text) {
   try { await navigator.clipboard.writeText(text); }
   catch (e) { const t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); } catch (_) {} t.remove(); }
@@ -296,7 +296,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
     verify: 'أكّد بريدك الإلكتروني', sub_verify: 'أرسلنا رمزًا من 6 أرقام إلى', btn_verify: 'تأكيد والتحميل',
     vResend: 'لم يصلك الرمز؟ أعد الإرسال', vSent: 'أرسلنا رمزًا جديدًا. تحقّق من البريد الوارد والرسائل غير المرغوب فيها.',
     vSpam: 'لم تجده؟ تحقّق من مجلد الرسائل غير المرغوب فيها (Spam).', vOther: 'استعمال بريد آخر', or: 'أو',
-    gFail: 'تعذّر التسجيل عبر Google. حاول مرة أخرى.', notVerified: 'البريد غير مؤكَّد', confirmNow: 'أكّد الآن', verifiedOk: 'تم تأكيد بريدك ✓'
+    gFail: 'تعذّر التسجيل عبر Google. حاول مرة أخرى.', notVerified: 'البريد غير مؤكَّد', confirmNow: 'أكّد الآن', verifiedOk: 'تم تأكيد بريدك ✓', ready: 'تم تسجيل الدخول ✓ اختر Windows أو Mac للتحميل.', soon: 'نسخة LOPOD الجديدة ستكون متاحة للتحميل هنا قريبًا جدًا.'
   } : {
     signup: 'Create your account', signin: 'Sign in', forgot: 'Forgot password?', reset: 'Reset your password',
     sub_signup: 'Create your free account to download LOPOD.', sub_signin: 'Welcome back. Sign in to download LOPOD.',
@@ -311,7 +311,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
     verify: 'Confirm your email', sub_verify: 'We sent a 6-digit code to', btn_verify: 'Confirm & download',
     vResend: 'Didn’t get it? Send a new code', vSent: 'A new code is on its way. Check your inbox and spam folder.',
     vSpam: 'Can’t find it? Check your Spam folder.', vOther: 'Use a different email', or: 'or',
-    gFail: 'Google sign-in failed. Please try again.', notVerified: 'Email not confirmed', confirmNow: 'Confirm now', verifiedOk: 'Email confirmed ✓'
+    gFail: 'Google sign-in failed. Please try again.', notVerified: 'Email not confirmed', confirmNow: 'Confirm now', verifiedOk: 'Email confirmed ✓', ready: 'You\'re signed in ✓ Choose Windows or Mac to download.', soon: 'The new version of LOPOD will be available to download here very soon.'
   };
   const TK = 'lopod-user';
   const store = {
@@ -435,6 +435,15 @@ document.getElementById('year').textContent = new Date().getFullYear();
     } finally { clearTimeout(slow); }
   }
 
+  function goToDownload() {
+    pendingDownload = false;
+    const sec = $('download'); if (sec) sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    const b = $(dlPlatform === 'mac' ? 'dlMac' : 'dlWin');
+    [$('dlWin'), $('dlMac')].forEach((x) => x && x.classList.remove('dl-pulse'));
+    if (b) { b.classList.add('dl-pulse'); setTimeout(() => b.classList.remove('dl-pulse'), 6000); }
+    toast(A.ready, 4500);
+  }
+
   async function startDownload() {
     if (!session) return open('signup');
     const btn = $(dlPlatform === 'mac' ? 'dlMac' : 'dlWin'); btn.classList.add('loading');
@@ -442,9 +451,13 @@ document.getElementById('year').textContent = new Date().getFullYear();
     btn.classList.remove('loading');
     if (r.status === 401) { store.set(null); session = null; renderNav(); pendingDownload = true; return open('signin'); }
     if (r.needVerify) { pendingDownload = true; return open('verify'); }
+    if (r.soon) { toast(A.soon, 5000); return; }
     if (!r.ok || !r.url) { toast(r.error || A.net); return; }
-    toast(A.starting);
-    window.location.href = r.url;
+    toast(A.starting, 3000);
+    // download in the background: the visitor stays on lopod.online
+    let f = document.getElementById('dlFrame');
+    if (!f) { f = document.createElement('iframe'); f.id = 'dlFrame'; f.hidden = true; f.setAttribute('aria-hidden', 'true'); document.body.appendChild(f); }
+    f.src = r.url;
   }
 
   $('authForm').addEventListener('submit', async (e) => {
@@ -461,13 +474,12 @@ document.getElementById('year').textContent = new Date().getFullYear();
     btn.disabled = false;
     if (!r.ok) return showMsg(r.error || A.net);
     if (mode === 'forgot') { setMode('reset'); showMsg(r.message ? A.sent : A.sent, true); return; }
-    if (mode === 'verify') { session.user = r.user; store.set(session); renderNav(); $('aVCode').value = ''; toast(A.verifiedOk); close(); startDownload(); return; }
+    if (mode === 'verify') { session.user = r.user; store.set(session); renderNav(); $('aVCode').value = ''; close(); goToDownload(); return; }
     session = { token: r.token, user: r.user }; store.set(session); renderNav();
     $('aPass').value = '';
     if (r.user && !r.user.verified) { pendingDownload = true; setMode('verify'); if (r.codeSent === false) showMsg('We could not send the email right now. Please try again in a few minutes.'); return; }
-    const wantDl = pendingDownload || mode === 'signup' || mode === 'signin' || mode === 'reset';
     close();
-    if (wantDl) startDownload();
+    goToDownload();
   });
   $('aResend').addEventListener('click', async () => {
     if (!resetEmail) return setMode('forgot');
@@ -488,7 +500,8 @@ document.getElementById('year').textContent = new Date().getFullYear();
     const r = await call('/api/auth/google', { credential: resp.credential, lang: AR ? 'ar' : 'en' });
     if (!r.ok) return showMsg(r.error || A.gFail);
     session = { token: r.token, user: r.user }; store.set(session); renderNav();
-    close(); startDownload();
+    if (r.user && !r.user.verified) { setMode('verify'); return; }
+    close(); goToDownload();
   }
   call('/api/auth/config').then((cfg) => {
     if (!cfg || !cfg.googleClientId) return;
