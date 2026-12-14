@@ -77,7 +77,7 @@
             Download for Windows
           </a>
           <a href="#pricing" class="btn btn-ghost btn-lg">See pricing</a>
-          <span class="hero-note">From $7 a month · Windows 10 &amp; 11</span>
+          <span class="hero-note">From $6.99 a month · Windows &amp; Mac</span>
         </div>
       </div>
 
@@ -429,57 +429,71 @@
     </section>
 
     <!-- ============ PRICING ============ -->
-    <section class="section" id="pricing">
+    <section class="section pricing-dark" id="pricing">
       <div class="container">
         <span class="eyebrow reveal"><span class="dot"></span>Pricing</span>
-        <h2 class="h2 reveal">Simple monthly plans<span class="accent-dot">.</span></h2>
-        <p class="sub reveal">30-day licence locked to your PC (HWID). Use your own Gemini accounts — no per-image credits.</p>
+        <h2 class="h2 reveal">Simple plans. Save 20% yearly<span class="accent-dot">.</span></h2>
+        <p class="sub reveal">Licence locked to your PC (HWID). Use your own Gemini accounts — no per-image credits.</p>
+
+        <div class="bill-toggle reveal" role="group" aria-label="Billing period">
+          <button type="button" class="on" data-bill="monthly" aria-pressed="true">Monthly</button>
+          <button type="button" data-bill="annual" aria-pressed="false">Annually <span class="save-pill">-20%</span></button>
+        </div>
 
         <div class="plans">
-          <article class="plan reveal">
-            <h3>Standard</h3>
-            <div class="price"><span class="cur">$</span>7<span class="per">/month</span></div>
-            <p class="plan-tag">For getting your first designs live.</p>
+          <article class="plan reveal" data-m="6.99" data-y="67.10">
+            <h3>Starter</h3>
+            <p class="plan-for">TeePublic only</p>
+            <div class="price"><span class="cur">$</span><span class="amt">6.99</span><span class="per per-m">/month</span><span class="per per-y">/year</span></div>
+            <p class="plan-note"><span class="note-m">Billed monthly · $83.88 a year</span><span class="note-y">$5.59/mo · Save $17</span></p>
             <ul class="ticks">
-              <li><b>50</b> AI designs / day <span class="muted">(250 / week)</span></li>
+              <li>TeePublic SEO Generator + CSV export</li>
+              <li>Design to Design</li>
               <li>Remove BG for LOPOD designs <span class="muted">(50 / day)</span></li>
-              <li><b>10</b> URL links / day</li>
+              <li>URL Capture <span class="muted">(10 links / day)</span></li>
+              <li><b>50</b> AI designs / day <span class="muted">(250 / week)</span></li>
               <li>Up to <b>3</b> Gemini accounts</li>
-              <li>Unlimited Store Folders</li>
-              <li class="no">TeePublic Auto Uploader</li>
+              <li class="no">Etsy Style</li>
+              <li class="no">Amazon Best Seller Synthesizer</li>
+              <li class="no">Amazon Merch Listing</li>
+              <li class="no">Send to Uploader + TeePublic Auto Uploader extension</li>
+              <li class="no">Niche Collector extension</li>
             </ul>
-            <button class="btn btn-ghost btn-block" data-plan="Standard" data-price="7">Choose Standard</button>
+            <button class="btn btn-ghost btn-block" data-plan="Starter">Choose Starter</button>
           </article>
 
-          <article class="plan plan-hot reveal">
+          <article class="plan plan-hot reveal" data-m="11.99" data-y="124.70">
             <span class="badge">Most popular</span>
-            <h3>Pro</h3>
-            <div class="price"><span class="cur">$</span>15<span class="per">/month</span></div>
-            <p class="plan-tag">For sellers uploading every day.</p>
+            <h3>Standard</h3>
+            <p class="plan-for">All tools unlocked</p>
+            <div class="price"><span class="cur">$</span><span class="amt">11.99</span><span class="per per-m">/month</span><span class="per per-y">/year</span></div>
+            <p class="plan-note"><span class="note-m">Billed monthly · $143.88 a year</span><span class="note-y">$10.39/mo · Save $19</span></p>
             <ul class="ticks">
+              <li>TeePublic, Etsy Style, Amazon Best Seller &amp; Merch Listing</li>
+              <li>Send to Uploader + TeePublic Auto Uploader extension</li>
+              <li>Niche Collector extension</li>
               <li><b>120</b> AI designs / day <span class="muted">(600 / week)</span></li>
               <li>Remove BG for all images <span class="muted">(120 / day)</span></li>
-              <li><b>50</b> URL links / day</li>
+              <li>URL Capture <span class="muted">(50 links / day)</span></li>
               <li>Up to <b>6</b> Gemini accounts</li>
-              <li>Unlimited Store Folders</li>
-              <li>TeePublic Auto Uploader <span class="muted">(download in-app)</span></li>
             </ul>
-            <button class="btn btn-primary btn-block" data-plan="Pro" data-price="15">Choose Pro</button>
+            <button class="btn btn-primary btn-block" data-plan="Standard">Choose Standard</button>
           </article>
 
-          <article class="plan reveal">
-            <h3>VIP Unlimited</h3>
-            <div class="price"><span class="cur">$</span>29<span class="per">/month</span></div>
-            <p class="plan-tag">No daily limits. Full speed.</p>
+          <article class="plan reveal" data-m="15.99" data-y="153.50">
+            <h3>Premium</h3>
+            <p class="plan-for">No limits, full speed</p>
+            <div class="price"><span class="cur">$</span><span class="amt">15.99</span><span class="per per-m">/month</span><span class="per per-y">/year</span></div>
+            <p class="plan-note"><span class="note-m">Billed monthly · $191.88 a year</span><span class="note-y">$12.79/mo · Save $38</span></p>
             <ul class="ticks">
+              <li>Everything in Standard</li>
               <li><b>Unlimited</b> AI designs</li>
               <li><b>Unlimited</b> Remove BG</li>
-              <li><b>Unlimited</b> URL links <span class="muted">(100 / batch)</span></li>
-              <li>Up to <b>10</b> Gemini accounts</li>
-              <li>Unlimited Store Folders</li>
-              <li>TeePublic Auto Uploader <span class="muted">(download in-app)</span></li>
+              <li><b>Unlimited</b> URL Capture <span class="muted">(100 / batch)</span></li>
+              <li>Multi-account: up to <b>10</b> Gemini accounts</li>
+              <li>Priority updates</li>
             </ul>
-            <button class="btn btn-ghost btn-block" data-plan="VIP Unlimited" data-price="29">Choose VIP</button>
+            <button class="btn btn-ghost btn-block" data-plan="Premium">Choose Premium</button>
           </article>
         </div>
         <p class="footnote center">Choose a plan and message us on WhatsApp — we’ll take it from there.</p>
@@ -568,7 +582,7 @@
         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
       </button>
       <span class="label mono">ORDER</span>
-      <h3 id="orderTitle">LOPOD Pro — $15 / month</h3>
+      <h3 id="orderTitle">LOPOD Standard — $11.99 / month</h3>
       <p class="contact-lead">Message us on WhatsApp and we’ll get your plan set up with you.</p>
       <label class="label mono" for="orderMsg">ORDER MESSAGE</label>
       <textarea id="orderMsg" rows="6" readonly></textarea>

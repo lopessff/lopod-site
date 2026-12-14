@@ -625,3 +625,26 @@ bdi { unicode-bidi: isolate; direction: ltr; }
 .or { display: flex; align-items: center; gap: 12px; color: var(--muted); font-size: .85rem; margin: 14px 0 4px; }
 .or::before, .or::after { content: ''; flex: 1; height: 1px; background: var(--line, rgba(127,127,127,.25)); }
 .auth-card [hidden] { display: none !important; }
+
+/* ---------- Pricing: always-dark section + Monthly / Annually toggle ---------- */
+.pricing-dark {
+  --bg: #0B0C10; --bg-alt: #0F1015; --surface: #13151B; --surface-2: #191C24;
+  --text: #F8FAFC; --muted: #9AA1B2; --border: #252936; --glow: rgba(36, 37, 255, .35);
+  --chip: rgba(36, 37, 255, .16); --chip-text: #A9AAFF;
+  background: radial-gradient(900px 420px at 50% -10%, rgba(36, 37, 255, .22), transparent 70%), #0B0C10;
+  color: var(--text);
+}
+.pricing-dark .h2, .pricing-dark h3 { color: var(--text); }
+.bill-toggle { display: flex; width: max-content; max-width: 100%; margin-inline: auto !important; gap: 4px; padding: 5px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--border); margin: 26px 0 30px; }
+.bill-toggle button { border: 0; background: transparent; color: var(--muted); font: inherit; font-weight: 800; font-size: .95rem; padding: 10px 20px; min-height: 44px; border-radius: 999px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; transition: background .2s, color .2s; }
+.bill-toggle button.on { background: var(--accent); color: #fff; box-shadow: 0 8px 24px -8px var(--glow); }
+.bill-toggle button:focus-visible { outline: 2px solid #A9AAFF; outline-offset: 2px; }
+.save-pill { font-size: .72rem; font-weight: 900; padding: 3px 8px; border-radius: 999px; background: #16A34A; color: #fff; }
+.plan-for { color: var(--chip-text); font-weight: 800; font-size: .85rem; margin-top: 2px; }
+.plan-note { color: var(--muted); font-size: .88rem; min-height: 1.4em; margin-bottom: 6px; }
+.per-y, .note-y { display: none; }
+.pricing-dark[data-billing="annual"] .per-y, .pricing-dark[data-billing="annual"] .note-y { display: inline; }
+.pricing-dark[data-billing="annual"] .per-m, .pricing-dark[data-billing="annual"] .note-m { display: none; }
+.pricing-dark[data-billing="annual"] .note-y { color: #4ADE80; font-weight: 700; }
+.pricing-dark .ticks li { font-size: .93rem; }
+@media (max-width: 600px) { .bill-toggle button { padding: 10px 14px; } }

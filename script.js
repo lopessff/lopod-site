@@ -16,11 +16,13 @@ const BASE = AR ? '../' : '';
 const T = AR ? {
   account: 'الحساب', faster: '× أسرع', min: 'د', sec: 'ث', copied: 'تم النسخ ✓',
   design: 'تصميم تيشيرت', onShirt: 'على تيشيرت', month: 'شهريًا',
-  msg: (plan, price) => `مرحبًا LOPOD 👋\nأريد خطة ${plan} (${price}$ شهريًا، ترخيص 30 يومًا).\nبريدي الإلكتروني: \nمعرّف الجهاز (HWID): (انسخه من LOPOD ← Subscription)`
+  year: 'سنويًا',
+  msg: (plan, price, annual) => `مرحبًا LOPOD 👋\nأريد خطة ${plan} (${price}$ ${annual ? 'سنويًا، ترخيص 365 يومًا' : 'شهريًا، ترخيص 30 يومًا'}).\nبريدي الإلكتروني: \nمعرّف الجهاز (HWID): (انسخه من LOPOD ← Subscription)`
 } : {
   account: 'Account', faster: '× faster', min: 'min', sec: 's', copied: 'Copied ✓',
   design: 't-shirt design', onShirt: 'on a t-shirt', month: 'month',
-  msg: (plan, price) => `Hello LOPOD 👋\nI want the ${plan} plan ($${price}/month, 30-day licence).\nMy email: \nMy Device ID (HWID): (copy it from LOPOD → Subscription)`
+  year: 'year',
+  msg: (plan, price, annual) => `Hello LOPOD 👋\nI want the ${plan} plan — ${annual ? `annual ($${price}/year, 365-day licence)` : `monthly ($${price}/month, 30-day licence)`}.\nMy email: \nMy Device ID (HWID): (copy it from LOPOD → Subscription)`
 };
 
 /* ---------- Designs (from LOPOD sellers) ---------- */
@@ -180,10 +182,10 @@ const FAQ_EN = [
   ['What is LOPOD?', 'A Windows desktop studio for print-on-demand sellers. Paste winning product links, turn them into original designs with six AI modes, make them print-ready at 4500×5400, write SEO for TeePublic and Merch by Amazon, and auto-upload to TeePublic.'],
   ['Which platforms is it for?', 'Merch by Amazon, TeePublic, Redbubble and Etsy — and any POD store that accepts transparent PNGs at 4500×5400, 300 DPI.'],
   ['Do I need screenshots of the designs I want to work from?', 'No. Paste product links (or import a spreadsheet of up to 100) and LOPOD handles the rest automatically.'],
-  ['Do I need my own Gemini account?', 'Yes. LOPOD runs on your own Google Gemini accounts, so there are no per-image credits. Link more accounts (up to 3 on Standard, 6 on Pro, 10 on VIP) and batches finish faster.'],
+  ['Do I need my own Gemini account?', 'Yes. LOPOD runs on your own Google Gemini accounts, so there are no per-image credits. Link more accounts (up to 3 on Starter, 6 on Standard, 10 on Premium) and batches finish faster.'],
   ['Can I sell what I make?', 'Your outputs are yours. Use the built-in trademark check, and avoid copyrighted characters, brands and quotes — marketplaces remove infringing listings.'],
-  ['How does the licence work?', 'Each plan is a 30-day licence locked to one PC (HWID). Changing computers? Message us and we reset it for you.'],
-  ['How do I get the TeePublic Auto Uploader?', 'It comes with Pro and VIP. Once your plan is active, download the LOPOD TeePublic Uploader extension directly from inside the app — no separate setup or download page.'],
+  ['How does the licence work?', 'Each plan is a licence locked to one PC (HWID): 30 days when you pay monthly, 365 days when you pay yearly (save 20%). Changing computers? Message us and we reset it for you.'],
+  ['How do I get the TeePublic Auto Uploader?', 'It comes with Standard and Premium. Once your plan is active, download the LOPOD TeePublic Uploader extension directly from inside the app — no separate setup or download page.'],
   ['How do I get a plan?', 'Choose a plan and message us on WhatsApp using the ready-made message. We’ll get you set up from there.'],
   ['Does it work on Mac?', 'Yes. LOPOD runs on Windows 10 & 11 (64-bit) and on macOS (Apple Silicon and Intel). On the first launch, right-click LOPOD in Applications and choose Open.'],
   ['Windows says “protected your PC” — is it safe?', 'That warning appears for new apps that aren’t code-signed yet. Click “More info” → “Run anyway” to install.']
@@ -192,10 +194,10 @@ const FAQ_AR = [
   ['ما هو LOPOD؟', 'استوديو سطح مكتب لويندوز مخصّص لبائعي الطباعة عند الطلب. الصق روابط المنتجات الرابحة، وحوّلها إلى تصاميم أصلية بستة أوضاع ذكاء اصطناعي، وجهّزها للطباعة بمقاس 4500×5400، واكتب الـ SEO لـ TeePublic وMerch by Amazon، وارفعها تلقائيًا إلى TeePublic.'],
   ['لأي منصات يصلح؟', 'Merch by Amazon وTeePublic وRedbubble وEtsy، وأي متجر طباعة عند الطلب يقبل ملفات PNG شفافة بمقاس 4500×5400 ودقة 300 DPI.'],
   ['هل أحتاج إلى لقطات شاشة للتصاميم التي أريد العمل عليها؟', 'لا. الصق روابط المنتجات (أو استورد جدولًا يضم حتى 100 رابط) وLOPOD يتكفّل بالباقي تلقائيًا.'],
-  ['هل أحتاج إلى حساب Gemini خاص بي؟', 'نعم. يعمل LOPOD بحسابات Google Gemini الخاصة بك، فلا توجد رسوم على كل صورة. اربط حسابات أكثر (حتى 3 في Standard و6 في Pro و10 في VIP) لتنتهي الدفعات أسرع.'],
+  ['هل أحتاج إلى حساب Gemini خاص بي؟', 'نعم. يعمل LOPOD بحسابات Google Gemini الخاصة بك، فلا توجد رسوم على كل صورة. اربط حسابات أكثر (حتى 3 في Starter و6 في Standard و10 في Premium) لتنتهي الدفعات أسرع.'],
   ['هل يمكنني بيع ما أصمّمه؟', 'التصاميم الناتجة ملكك. استخدم فحص العلامات التجارية المدمج، وتجنّب الشخصيات والعلامات والعبارات المحمية — فالمنصات تحذف القوائم المخالفة.'],
-  ['كيف يعمل الترخيص؟', 'كل خطة ترخيص لمدة 30 يومًا مرتبط بجهاز واحد (HWID). غيّرت حاسوبك؟ راسلنا ونعيد ضبطه لك.'],
-  ['كيف أحصل على TeePublic Auto Uploader؟', 'يأتي مع خطتَي Pro وVIP. بمجرد تفعيل خطتك، حمّل إضافة LOPOD TeePublic Uploader مباشرة من داخل التطبيق — دون أي إعداد أو صفحة تحميل منفصلة.'],
+  ['كيف يعمل الترخيص؟', 'كل خطة ترخيص مرتبط بجهاز واحد (HWID): 30 يومًا عند الدفع الشهري، و365 يومًا عند الدفع السنوي (وفّر 20%). غيّرت حاسوبك؟ راسلنا ونعيد ضبطه لك.'],
+  ['كيف أحصل على TeePublic Auto Uploader؟', 'يأتي مع خطتَي Standard وPremium. بمجرد تفعيل خطتك، حمّل إضافة LOPOD TeePublic Uploader مباشرة من داخل التطبيق — دون أي إعداد أو صفحة تحميل منفصلة.'],
   ['كيف أحصل على خطة؟', 'اختر خطتك وراسلنا على واتساب بالرسالة الجاهزة، ونتكفّل بالباقي معك.'],
   ['هل يعمل على Mac؟', 'نعم. يعمل LOPOD على Windows 10 و11 (64-bit) وعلى macOS (Apple Silicon وIntel). عند أول تشغيل، اضغط بالزر الأيمن على LOPOD في مجلد التطبيقات واختر Open.'],
   ['ويندوز يعرض "Windows protected your PC" — هل هو آمن؟', 'يظهر هذا التنبيه للتطبيقات الجديدة غير الموقّعة رقميًا بعد. اضغط "More info" ثم "Run anyway" لإكمال التثبيت.']
@@ -234,10 +236,10 @@ async function copy(text) {
   const modal = document.getElementById('orderModal');
   const msg = document.getElementById('orderMsg');
   let lastFocus = null;
-  function open(plan, price) {
+  function open(plan, price, annual) {
     lastFocus = document.activeElement;
-    document.getElementById('orderTitle').textContent = AR ? `LOPOD ${plan} — ${price}$ / ${T.month}` : `LOPOD ${plan} — $${price} / month`;
-    msg.value = T.msg(plan, price);
+    document.getElementById('orderTitle').textContent = AR ? `LOPOD ${plan} — ${price}$ / ${annual ? T.year : T.month}` : `LOPOD ${plan} — $${price} / ${annual ? 'year' : 'month'}`;
+    msg.value = T.msg(plan, price, annual);
     document.getElementById('sendWhatsapp').href = waLink(msg.value);
     modal.classList.add('open'); modal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
@@ -247,7 +249,19 @@ async function copy(text) {
     modal.classList.remove('open'); modal.setAttribute('aria-hidden', 'true'); document.body.style.overflow = '';
     if (lastFocus) lastFocus.focus();
   }
-  document.querySelectorAll('[data-plan]').forEach(b => b.addEventListener('click', () => open(b.dataset.plan, +b.dataset.price)));
+  const pricing = document.getElementById('pricing');
+  const isAnnual = () => pricing && pricing.dataset.billing === 'annual';
+  document.querySelectorAll('[data-plan]').forEach(b => b.addEventListener('click', () => {
+    const card = b.closest('[data-m]');
+    open(b.dataset.plan, card ? (isAnnual() ? card.dataset.y : card.dataset.m) : b.dataset.price, isAnnual());
+  }));
+  // Monthly / Annually toggle
+  document.querySelectorAll('[data-bill]').forEach(t => t.addEventListener('click', () => {
+    const annual = t.dataset.bill === 'annual';
+    pricing.dataset.billing = annual ? 'annual' : 'monthly';
+    document.querySelectorAll('[data-bill]').forEach(x => { const on = x === t; x.classList.toggle('on', on); x.setAttribute('aria-pressed', String(on)); });
+    document.querySelectorAll('#pricing [data-m]').forEach(card => { card.querySelector('.amt').textContent = annual ? card.dataset.y : card.dataset.m; });
+  }));
   modal.addEventListener('click', e => { if (e.target.closest('[data-close]')) close(); });
   document.getElementById('copyMsg').addEventListener('click', () => copy(msg.value));
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && modal.classList.contains('open')) close(); });
