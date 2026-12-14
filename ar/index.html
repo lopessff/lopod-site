@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LOPOD — استوديو التصميم بالذكاء الاصطناعي لبائعي الطباعة عند الطلب</title>
+  <meta name="claude:search" content="LOPOD landing page: a dark, cobalt-blue marketing site for a Windows desktop app that helps print-on-demand t-shirt sellers. Visitors browse six AI design modes with real before/after examples, try a shirt-colour preview and account-pool calculator, compare three monthly plans and download the installer. Product landing page, SaaS website." />
+  <meta name="description" content="LOPOD استوديو سطح مكتب لويندوز لبائعي Merch by Amazon وTeePublic وRedbubble وEtsy: من الرابط إلى التصميم، ستة أوضاع تصميم بالذكاء الاصطناعي، تجهيز للطباعة بمقاس <bdi>4500×5400</bdi>، SEO، فحص العلامات التجارية والرفع التلقائي إلى TeePublic." />
+  <meta name="theme-color" content="#0B0C10" />
+  <link rel="icon" type="image/png" href="../assets/brand/lopod-icon-128.png" />
+  <meta property="og:title" content="LOPOD — صمّم بذكاء. بِع أكثر." />
+  <meta property="og:description" content="استوديو ويندوز متكامل لبائعي الطباعة عند الطلب." />
+  <link rel="canonical" href="https://lopod.online/ar/" />
+  <link rel="alternate" hreflang="en" href="https://lopod.online/" />
+  <link rel="alternate" hreflang="ar" href="https://lopod.online/ar/" />
+  <meta property="og:url" content="https://lopod.online/ar/" />
+  <meta property="og:image" content="https://lopod.online/assets/brand/lopod-icon-128.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;500;600;700;800&family=Noto+Kufi+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="alternate" hreflang="en" href="../index.html" />
+  <link rel="alternate" hreflang="ar" href="index.html" />
+  <link rel="stylesheet" href="../styles.css" />
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('lopod-theme'); } catch (e) {}
+      if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body>
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="الصفحة الرئيسية LOPOD">
+        <img class="logo logo-on-light" src="../assets/brand/lopod-wordmark-light.png" alt="lopod." width="98" height="32" />
+        <img class="logo logo-on-dark" src="../assets/brand/lopod-wordmark-dark.png" alt="lopod." width="98" height="32" />
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#studio">الأدوات</a>
+        <a href="#how">كيف يعمل</a>
+        <a href="#pricing">الأسعار</a>
+        <a href="#download">التحميل</a>
+        <a href="#faq">الأسئلة الشائعة</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="تبديل الوضع الفاتح / الداكن">
+          <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <a href="../index.html" class="lang-btn" lang="en" hreflang="en">English</a>
+        <a href="#pricing" class="btn btn-ghost btn-sm hide-sm">الخطط</a>
+        <a href="#download" class="btn btn-primary btn-sm">حمّل الآن</a>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="فتح القائمة" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#studio">الأدوات</a><a href="#how">كيف يعمل</a><a href="#pricing">الأسعار</a><a href="#download">التحميل</a><a href="#faq">الأسئلة الشائعة</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <span class="eyebrow reveal"><span class="dot"></span>لبائعي الطباعة عند الطلب</span>
+        <h1 class="display reveal">صمّم بذكاء.<br />بِع <span class="accent">أكثر</span><span class="accent-dot">.</span></h1>
+        <p class="lead reveal">من رابط منتج رابح إلى تصميم أصلي جاهز للطباعة مع الـ SEO — ومباشرة إلى متجرك. استوديو واحد على ويندوز لـ Merch by Amazon وTeePublic وRedbubble وEtsy.</p>
+        <div class="hero-ctas reveal">
+          <a href="#download" class="btn btn-primary btn-lg">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M3 5.5 10.5 4.5v7H3zM11.5 4.4 21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.4z"/></svg>
+            حمّل لويندوز
+          </a>
+          <a href="#pricing" class="btn btn-ghost btn-lg">شاهد الأسعار</a>
+          <span class="hero-note">ابتداءً من 7$ شهريًا · Windows 10 و11</span>
+        </div>
+      </div>
+
+      <div class="marquee" aria-label="تصاميم صُنعت بـ LOPOD">
+        <div class="marquee-track" id="designMarquee"></div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section" id="how">
+      <div class="container">
+        <span class="eyebrow reveal"><span class="dot"></span>ثلاث خطوات</span>
+        <h2 class="h2 reveal">من الرابط الرابح إلى <span class="accent">منتج منشور</span><span class="accent-dot">.</span></h2>
+
+        <div class="steps">
+          <article class="step reveal">
+            <div class="step-num">01</div>
+            <div class="step-body">
+              <h3>الصق روابط المنتجات التي تبيع فعلًا</h3>
+              <p>ضع روابط منتجات من Amazon أو TeePublic أو Redbubble أو Etsy — أو استورد جدولًا يضم حتى 100 رابط. LOPOD يتولّى الباقي تلقائيًا، دون لقطات شاشة يدوية.</p>
+              <div class="chip-row">
+                <span class="chip mono">amazon.com/dp/B0…</span><span class="chip mono">teepublic.com/t-shirt/…</span><span class="chip mono">redbubble.com/i/…</span><span class="chip mono">etsy.com/listing/…</span><span class="chip mono">links.xlsx</span>
+              </div>
+            </div>
+          </article>
+          <article class="step reveal">
+            <div class="step-num">02</div>
+            <div class="step-body">
+              <h3>حوّلها إلى تصاميم أصلية جديدة</h3>
+              <p>ستة أوضاع ذكاء اصطناعي تعيد الرسم والمزج والتحسين — ثم يزيل خط التجهيز الخلفية ويكبّر الصور ويضبطها على <bdi>4500×5400</bdi> بدقة 300 DPI.</p>
+              <div class="thumb-row" data-thumbs="cats-books,kayak-fishing,wife-mom-tennis,not-in-the-mood,genx-hose-water,cruise-squad"></div>
+            </div>
+          </article>
+          <article class="step reveal">
+            <div class="step-num">03</div>
+            <div class="step-body">
+              <h3>SEO، فحص العلامات التجارية، ثم النشر</h3>
+              <p>عناوين ووسوم وأوصاف مكتوبة لكل منصة، وفحص العبارات ضد العلامات التجارية، ورفع دفعات كاملة إلى TeePublic عبر إضافة LOPOD Uploader.</p>
+              <div class="chip-row">
+                <span class="chip">العنوان والوسوم</span><span class="chip">Main Tag</span><span class="chip ok">™ SAFE</span><span class="chip">رفع بالدفعات</span><span class="chip">🔔 تنبيه عند الانتهاء</span>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="center reveal"><a href="#download" class="btn btn-primary">احصل على LOPOD</a></div>
+      </div>
+    </section>
+
+    <!-- ============ AI DESIGN STUDIO ============ -->
+    <section class="section section-alt" id="studio">
+      <div class="container">
+        <span class="eyebrow reveal"><span class="dot"></span>استوديو التصميم بالذكاء الاصطناعي</span>
+        <h2 class="h2 reveal">ستة مداخل. <span class="accent">ورفّ واحد ممتلئ</span><span class="accent-dot">.</span></h2>
+        <p class="sub reveal">غيّر المُدخل وستتغيّر النتيجة. هذه نتائج حقيقية صُنعت داخل LOPOD.</p>
+
+        <div class="mode-tabs reveal" role="tablist" id="modeTabs">
+          <button class="on" data-mode="style">Style × Niche</button>
+          <button data-mode="bestseller">Best Seller Synthesizer</button>
+          <button data-mode="etsy">Etsy Style</button>
+          <button data-mode="variations">Generate Variations</button>
+          <button data-mode="d2d">Design to Design</button>
+          <button data-mode="p2p">Pixel to Pixel</button>
+        </div>
+
+        <!-- Style × Niche -->
+        <div class="mode on reveal" data-panel="style">
+          <div class="mode-head">
+            <h3>مولّد Style × Niche</h3>
+            <p>أعطه أسلوبًا يعجبك ونيشًا يبيع. يحافظ LOPOD على رسالة النيش ويُلبسها ذلك الأسلوب — بالجملة، حتى 50 × 50.</p>
+          </div>
+          <div class="flow">
+            <div class="flow-inputs">
+              <figure class="ex"><span class="label mono">الأسلوب الفني</span><div class="ex-img"><img src="../assets/examples/style-input.webp" alt="مرجع الأسلوب: خط عتيق بملمس مهترئ" loading="lazy" /></div></figure>
+              <div class="plus-sign" aria-hidden="true">+</div>
+              <figure class="ex"><span class="label mono">النيش</span><div class="ex-img"><img src="../assets/examples/niche-input.webp" alt="تصميم النيش: Another fine day ruined by responsibility" loading="lazy" /></div></figure>
+            </div>
+            <div class="flow-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+            <figure class="ex ex-result"><span class="label mono">النتيجة</span><div class="ex-img tall"><img src="../assets/examples/style-niche-result.webp" alt="النتيجة: نص النيش بأسلوب الشارة العتيقة" loading="lazy" /></div><figcaption>نيشك، بأسلوبهم.</figcaption></figure>
+          </div>
+        </div>
+
+        <!-- Best Seller Synthesizer -->
+        <div class="mode" data-panel="bestseller">
+          <div class="mode-head">
+            <h3>Best Seller Synthesizer</h3>
+            <p>أضف حتى 5 تصاميم من الأكثر مبيعًا لدى منافسيك في نيشك. يدرس LOPOD ما يجعل كل تصميم ناجحًا — وما يعيقه — ثم يصنع تصميمًا أصليًا مُحسّنًا يتفوّق عليها كلها.</p>
+          </div>
+          <div class="synth">
+            <div class="synth-col">
+              <span class="label mono">1 · حتى 5 تصاميم رابحة</span>
+              <div class="bs-stack">
+                <div class="bs"><span>#1</span></div><div class="bs"><span>#2</span></div><div class="bs"><span>#3</span></div><div class="bs"><span>#4</span></div><div class="bs"><span>#5</span></div>
+              </div>
+              <p class="footnote">لقطات من قائمة الأكثر مبيعًا في Amazon ضمن نيشك.</p>
+            </div>
+            <div class="synth-col">
+              <span class="label mono">2 · تقرير نقاط القوة والضعف</span>
+              <ul class="report">
+                <li class="good">عنوان عريض ومقروء حتى في الصورة المصغّرة</li>
+                <li class="good">ألوان عتيقة دافئة تبرز على الأسود</li>
+                <li class="good">رسالة واضحة تصلح كهدية</li>
+                <li class="bad">تكوين مسطّح بلا عنصر بصري جاذب</li>
+                <li class="bad">تسلسل ضعيف في السطر الأخير</li>
+                <li class="bad">خط مستهلك — يشبه البقية</li>
+              </ul>
+            </div>
+            <div class="synth-col">
+              <span class="label mono">3 · تصميم أصلي مُحسّن</span>
+              <div class="synth-out">
+                <div class="ex-img tall"><img src="../assets/examples/style-niche-result.webp" alt="مثال على تصميم أصلي مُحسّن" loading="lazy" /></div>
+              </div>
+              <p class="footnote">يحتفظ بنقاط القوة ويصلح العيوب. اختر اللون والمقاس ومن 1 إلى 10 تصاميم في كل مرة.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Etsy Style -->
+        <div class="mode" data-panel="etsy">
+          <div class="mode-head">
+            <h3>Etsy Style</h3>
+            <p>التقط الهوية البصرية لمتجر Etsy ناجح — من حتى 5 صور أو من اسم أسلوب رائج — وطبّقها على موضوعك وعبارتك بالضبط.</p>
+          </div>
+          <div class="recipe">
+            <div class="recipe-card">
+              <span class="label mono">الأسلوب الرائج</span>
+              <div class="chip-row" id="etsyChips">
+                <button class="chip on">Retro Wildlife</button><button class="chip">Vintage Bootleg</button><button class="chip">Coquette Watercolor</button><button class="chip">Faux Embroidery</button><button class="chip">Boho Botanical</button><button class="chip">Groovy Checkerboard</button><button class="chip">Western Stamp</button>
+              </div>
+            </div>
+            <div class="recipe-op" aria-hidden="true">+</div>
+            <div class="recipe-card">
+              <span class="label mono">موضوعك</span>
+              <p class="recipe-val">Highland cow wearing sunglasses</p>
+              <span class="label mono">العبارة بالضبط</span>
+              <p class="recipe-val mono">EASILY DISTRACTED BY COWS</p>
+            </div>
+            <div class="recipe-op" aria-hidden="true">=</div>
+            <div class="recipe-card recipe-out">
+              <span class="label mono">ستحصل على</span>
+              <p class="recipe-val">تصاميم <b id="etsyOut">Retro Wildlife</b> لبقرتك الاسكتلندية — من 1 إلى 20 دفعة واحدة، بألوان الأسلوب أو بألوانك أو بألوان تختارها.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Variations -->
+        <div class="mode" data-panel="variations">
+          <div class="mode-head">
+            <h3>Generate Variations</h3>
+            <p>تصميم رابح واحد يدخل، وسلسلة كاملة من الأفكار الجديدة تخرج — من 1 إلى 50 في كل دفعة. احتفظ بالنص وغيّر الرسمة، أو غيّر النص، أو الاثنين معًا.</p>
+            <div class="chip-row"><span class="chip">Vary Text: OFF</span><span class="chip on-chip">Vary Artwork: ON</span><span class="chip">+ أضف أفكارك</span></div>
+          </div>
+          <div class="flow">
+            <figure class="ex"><span class="label mono">تصميمك</span><div class="ex-img tall"><img src="../assets/examples/var-base.webp" alt="الأصلي: عجل اسكتلندي صغير" loading="lazy" /></div></figure>
+            <div class="flow-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+            <div class="var-grid">
+              <figure class="ex-img tall"><img src="../assets/examples/var-1.webp" alt="نسخة: العجل بقبعة صوف" loading="lazy" /></figure>
+              <figure class="ex-img tall"><img src="../assets/examples/var-2.webp" alt="نسخة: لاما صغيرة بتاج من الورد" loading="lazy" /></figure>
+              <figure class="ex-img tall"><img src="../assets/examples/var-3.webp" alt="نسخة: العجل يحضن دبًا صغيرًا" loading="lazy" /></figure>
+              <figure class="ex-img tall"><img src="../assets/examples/var-4.webp" alt="نسخة: عجل نائم بجانب كوب قهوة" loading="lazy" /></figure>
+            </div>
+          </div>
+        </div>
+
+        <!-- Design to Design -->
+        <div class="mode" data-panel="d2d">
+          <div class="mode-head">
+            <h3>Design to Design · وضع النص المزدوج</h3>
+            <p>أعد رسم حتى 100 تصميم دفعة واحدة إلى فن نظيف جاهز للطباعة — مع نسختين تلقائيتين بنص أبيض وأسود، ليصبح كل تصميم جاهزًا للقمصان الداكنة <em>و</em>الفاتحة.</p>
+          </div>
+          <div class="dual">
+            <figure class="dual-card dark"><img src="../assets/examples/dual-white.webp" alt="نسخة بنص أبيض على قميص داكن" loading="lazy" /><figcaption class="mono">نص أبيض · قمصان داكنة</figcaption></figure>
+            <figure class="dual-card light"><img class="invert" src="../assets/examples/dual-white.webp" alt="نسخة بنص أسود على قميص فاتح" loading="lazy" /><figcaption class="mono">نص أسود · قمصان فاتحة</figcaption></figure>
+          </div>
+        </div>
+
+        <!-- Pixel to Pixel -->
+        <div class="mode" data-panel="p2p">
+          <div class="mode-head">
+            <h3>Pixel to Pixel · إعادة توليد بطاقة واحدة</h3>
+            <p>حوّل لقطة صغيرة وضبابية إلى إعادة بناء حادّة ووفيّة للأصل. لم تعجبك نتيجة واحدة؟ أعد توليد تلك البطاقة وحدها دون إعادة الدفعة كلها.</p>
+          </div>
+          <div class="compare" id="compare" style="--pos:50%">
+            <img class="cmp-after" src="../assets/examples/p2p-after.webp" alt="بعد: إعادة رسم حادّة لتصميم 500 LB Club Squat" loading="lazy" />
+            <div class="cmp-before"><img src="../assets/examples/p2p-before.webp" alt="قبل: لقطة صغيرة وضبابية لتصميم 500 LB Club Squat" loading="lazy" /></div>
+            <span class="cmp-tag l mono">قبل</span><span class="cmp-tag r mono">بعد</span>
+            <div class="cmp-handle" aria-hidden="true"><span></span></div>
+            <input type="range" min="0" max="100" value="50" aria-label="قارن قبل وبعد" id="cmpRange" />
+          </div>
+          <p class="footnote center">اسحب للمقارنة. اليسار: لقطة بعرض 290 بكسل · اليمين: إعادة البناء في LOPOD.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRINT READY ============ -->
+    <section class="section" id="print">
+      <div class="container split">
+        <div class="reveal">
+          <span class="eyebrow"><span class="dot"></span>التجهيز للطباعة</span>
+          <h2 class="h2"><bdi>4500×5400</bdi> في <span class="accent">خطوة واحدة</span><span class="accent-dot">.</span></h2>
+          <p class="sub left">ضع دفعة، اختر ما تحتاجه، وكل ملف يخرج جاهزًا للرفع — دون العودة إلى فوتوشوب.</p>
+          <div class="spec-grid">
+            <div class="spec"><strong>إزالة خلفية ذكية</strong><span>محليًا أو بالذكاء الاصطناعي — مع الحفاظ على الفراغات داخل الحروف والأرقام مثل 4 وR وO وA</span></div>
+            <div class="spec"><strong><bdi>2× · 4× · 8×</bdi></strong><span>تكبير اللقطات الصغيرة بوضوح</span></div>
+            <div class="spec"><strong class="mono"><bdi>4500×5400</bdi></strong><span>مقاس دقيق، 300 DPI، والتحكم في الهوامش</span></div>
+            <div class="spec"><strong>Halftone · Vector · Vintage</strong><span>تأثيرات طباعة متى أردتها</span></div>
+            <div class="spec"><strong>ضغط PNG</strong><span>ملفات أصغر بنفس الجودة</span></div>
+            <div class="spec"><strong>أسماء ملفات SEO</strong><span>تسمية تلقائية مناسبة للبحث</span></div>
+          </div>
+          <div class="chip-row studio-tools">
+            <span class="label mono">استوديو التحسين والتعديل</span>
+            <span class="chip">ممحاة</span><span class="chip">العصا السحرية</span><span class="chip">فرشاة الاسترجاع</span><span class="chip">معاينة لون القميص مباشرة</span>
+          </div>
+        </div>
+        <div class="bg-demo reveal">
+          <div class="bg-half before"><img src="../assets/designs/genx-hose-water.webp" alt="" /><span class="mono">الأصلي</span></div>
+          <div class="bg-half after"><img src="../assets/designs/genx-hose-water.webp" alt="تصميم بخلفية شفافة جاهز للطباعة" /><span class="mono">شفاف · <bdi>4500×5400</bdi></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SHIRT PREVIEW ============ -->
+    <section class="section section-alt" id="demo">
+      <div class="container">
+        <span class="eyebrow reveal"><span class="dot"></span>مجلدات المتاجر</span>
+        <h2 class="h2 reveal">شاهده على القميص <span class="accent">قبل أن تنشره</span><span class="accent-dot">.</span></h2>
+        <p class="sub reveal">نظّم كل نيش وكل متجر في مجلدات متاجر غير محدودة، وعاين التصميم على أي لون قميص، وصدّر الـ SEO بالجملة كملف ZIP. جرّبها:</p>
+        <div class="demo reveal">
+          <div class="shirt-stage" id="shirtStage" style="--shirt:#111318">
+            <svg class="shirt" viewBox="0 0 400 440" aria-hidden="true"><path d="M128 20c14 18 40 28 72 28s58-10 72-28l92 40 32 92-62 26-14-30v276H80V148l-14 30-62-26 32-92z" /></svg>
+            <img id="shirtArt" src="../assets/designs/kayak-fishing.webp" alt="التصميم المختار على تيشيرت" />
+          </div>
+          <div class="demo-side">
+            <span class="label mono">معاينة على</span>
+            <div class="swatches" id="swatches">
+              <button style="--c:#111318" class="on" aria-label="أسود"></button>
+              <button style="--c:#1F2A44" aria-label="كحلي"></button>
+              <button style="--c:#4B5563" aria-label="رمادي فحمي"></button>
+              <button style="--c:#7C2D12" aria-label="بني"></button>
+              <button style="--c:#F2F2F2" aria-label="أبيض"></button>
+              <button style="--c:#F9A8D4" aria-label="وردي"></button>
+            </div>
+            <span class="label mono">مجلد المتجر · عام</span>
+            <div class="lib-grid" id="libGrid"></div>
+            <p class="footnote">ملفات حقيقية جاهزة للطباعة صنعها بائعون يستخدمون LOPOD.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LISTINGS ============ -->
+    <section class="section" id="listings">
+      <div class="container">
+        <span class="eyebrow reveal"><span class="dot"></span>الـ SEO والنشر</span>
+        <h2 class="h2 reveal">قوائم تتصدّر البحث. <span class="accent">ورفع يعمل وحده</span><span class="accent-dot">.</span></h2>
+
+        <div class="mode-tabs small reveal" id="listTabs">
+          <button class="on" data-l="tp">TeePublic SEO + الرفع التلقائي</button>
+          <button data-l="mba">Merch by Amazon + العلامات التجارية</button>
+        </div>
+
+        <div class="lpanel on reveal" data-lpanel="tp">
+          <div class="split-2">
+            <div>
+              <h3 class="h3">SEO يعتمد على الصورة لحتى 50 تصميمًا</h3>
+              <ul class="ticks">
+                <li>العنوان والـ Main Tag والوصف ومن 1 إلى 15 وسمًا لكل تصميم</li>
+                <li>أفضل لون قميص افتراضي مع معاينة حيّة للموكاب</li>
+                <li>مزامنة بنقرة واحدة مع LOPOD TeePublic Uploader (Chrome / AdsPower) أو تصدير حزمة دفعات محمولة</li>
+                <li><b>إضافة الرفع تُحمَّل مباشرة من داخل التطبيق</b> عند تفعيل خطة Pro أو VIP</li>
+                <li>تعبئة تلقائية للتصميم والبيانات · إيقاف مؤقت / استئناف</li>
+                <li>تأخير مخصّص يشبه الإنسان · نشر أو مسودة · خيار المحتوى للبالغين</li>
+                <li>تنبيه صوتي عند انتهاء رفع الدفعة كاملة 🔔</li>
+              </ul>
+            </div>
+            <div class="listing-card">
+              <div class="lc-top"><div class="tile"><img src="../assets/designs/kayak-fishing.webp" alt="" /></div>
+                <div><span class="label mono">العنوان</span><p class="lc-title">I Like Kayak Fishing And Maybe 3 People Funny Retro Sunset</p>
+                <span class="label mono">الوسم الرئيسي</span><span class="tag main">kayak fishing</span></div></div>
+              <span class="label mono">الوسوم</span>
+              <div class="tags"><span class="tag">fishing gift</span><span class="tag">kayaking</span><span class="tag">introvert</span><span class="tag">retro sunset</span><span class="tag">funny fishing</span><span class="tag">angler</span><span class="tag">outdoors</span><span class="tag">fisherman</span></div>
+              <span class="label mono">القميص الافتراضي</span><span class="tag">أسود</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lpanel" data-lpanel="mba">
+          <div class="split-2">
+            <div>
+              <h3 class="h3">قوائم Merch مطابقة للشروط + فحص العلامات التجارية</h3>
+              <ul class="ticks">
+                <li>اكتشاف تلقائي للسوق واللغة: US وDE وUK وFR وES وIT وJP</li>
+                <li>العنوان والعلامة (Brand) وBullet 1 و2 والوصف</li>
+                <li>اقتراح ألوان القمصان المناسبة للتصميم</li>
+                <li>فحص العبارات في سجلات العلامات التجارية — SAFE / RISK</li>
+                <li>كلمات سلبية جاهزة لإعلانات Amazon Ads</li>
+                <li>اختياريًا: الجمهور المستهدف، شرح المعنى، وعلامات إضافية ممنوعة</li>
+              </ul>
+            </div>
+            <div class="listing-card">
+              <span class="label mono">فحص العلامات التجارية</span>
+              <div class="tm-row"><span>“wife mom tennis legend”</span><b class="safe">SAFE</b></div>
+              <div class="tm-row"><span>“tennis legend”</span><b class="safe">SAFE</b></div>
+              <div class="tm-row"><span>“just do it”</span><b class="risk">RISK</b></div>
+              <span class="label mono">السوق</span>
+              <div class="tags"><span class="tag main">US</span><span class="tag">DE</span><span class="tag">UK</span><span class="tag">FR</span><span class="tag">ES</span><span class="tag">IT</span><span class="tag">JP</span></div>
+              <span class="label mono">المُخرَجات</span>
+              <div class="tags"><span class="tag">Title</span><span class="tag">Brand</span><span class="tag">Bullet 1</span><span class="tag">Bullet 2</span><span class="tag">الوصف</span><span class="tag">كلمات سلبية</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ACCOUNT POOL ============ -->
+    <section class="section section-alt" id="speed">
+      <div class="container">
+        <span class="eyebrow reveal"><span class="dot"></span>تعدّد الحسابات</span>
+        <h2 class="h2 reveal">حساب واحد ينتظر دوره. <span class="accent">عشرة تعمل معًا</span><span class="accent-dot">.</span></h2>
+        <p class="sub reveal">اربط عدة حسابات Gemini وسيوزّع LOPOD الدفعة بينها تلقائيًا، ويتعامل مع فترات التهدئة بدلًا منك. جرّبها:</p>
+
+        <div class="pool reveal">
+          <div class="pool-controls">
+            <div class="ctrl">
+              <span class="label mono">عدد التصاميم</span>
+              <div class="seg" id="segDesigns"><button data-v="10">10</button><button data-v="25">25</button><button data-v="50" class="on">50</button><button data-v="100">100</button></div>
+            </div>
+            <div class="ctrl">
+              <span class="label mono">الحسابات المربوطة</span>
+              <div class="seg" id="segAccounts"><button data-v="1">1</button><button data-v="3">3</button><button data-v="6">6</button><button data-v="10" class="on">10</button></div>
+            </div>
+          </div>
+          <div class="pool-viz">
+            <div class="bars" id="poolBars"></div>
+            <div class="pool-stats">
+              <div><span class="label mono">بحساب واحد</span><strong id="tSingle">—</strong></div>
+              <div><span class="label mono">بحساباتك كلها</span><strong class="accent" id="tPool">—</strong></div>
+              <div><span class="label mono">التسريع</span><strong id="tX">—</strong></div>
+            </div>
+          </div>
+          <p class="footnote">تقدير توضيحي، والأوقات الفعلية تختلف. Standard حتى 3 حسابات، Pro حتى 6، وVIP حتى 10.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PLATFORMS ============ -->
+    <section class="platforms">
+      <p class="label mono center">يُصنع هنا · يُنشر في كل مكان</p>
+      <div class="marquee marquee-text"><div class="marquee-track" id="platformMarquee"></div></div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <span class="eyebrow reveal"><span class="dot"></span>الأسعار</span>
+        <h2 class="h2 reveal">خطط شهرية بسيطة<span class="accent-dot">.</span></h2>
+        <p class="sub reveal">ترخيص لمدة 30 يومًا مرتبط بجهازك (HWID). استخدم حسابات Gemini الخاصة بك — بلا رسوم على كل صورة.</p>
+
+        <div class="plans">
+          <article class="plan reveal">
+            <h3>Standard</h3>
+            <div class="price"><span class="cur">$</span>7<span class="per">/ شهريًا</span></div>
+            <p class="plan-tag">لنشر تصاميمك الأولى.</p>
+            <ul class="ticks">
+              <li><b>50</b> تصميمًا يوميًا <span class="muted">(250 أسبوعيًا)</span></li>
+              <li>إزالة الخلفية لتصاميم LOPOD <span class="muted">(50 يوميًا)</span></li>
+              <li><b>10</b> روابط يوميًا</li>
+              <li>حتى <b>3</b> حسابات Gemini</li>
+              <li>مجلدات متاجر غير محدودة</li>
+              <li class="no">الرفع التلقائي إلى TeePublic</li>
+            </ul>
+            <button class="btn btn-ghost btn-block" data-plan="Standard" data-price="7">اختر Standard</button>
+          </article>
+
+          <article class="plan plan-hot reveal">
+            <span class="badge">الأكثر طلبًا</span>
+            <h3>Pro</h3>
+            <div class="price"><span class="cur">$</span>15<span class="per">/ شهريًا</span></div>
+            <p class="plan-tag">للبائعين الذين يرفعون كل يوم.</p>
+            <ul class="ticks">
+              <li><b>120</b> تصميمًا يوميًا <span class="muted">(600 أسبوعيًا)</span></li>
+              <li>إزالة الخلفية لكل الصور <span class="muted">(120 يوميًا)</span></li>
+              <li><b>50</b> رابطًا يوميًا</li>
+              <li>حتى <b>6</b> حسابات Gemini</li>
+              <li>مجلدات متاجر غير محدودة</li>
+              <li>الرفع التلقائي إلى TeePublic <span class="muted">(يُحمَّل من داخل التطبيق)</span></li>
+            </ul>
+            <button class="btn btn-primary btn-block" data-plan="Pro" data-price="15">اختر Pro</button>
+          </article>
+
+          <article class="plan reveal">
+            <h3>VIP Unlimited</h3>
+            <div class="price"><span class="cur">$</span>29<span class="per">/ شهريًا</span></div>
+            <p class="plan-tag">بلا حدود يومية. بأقصى سرعة.</p>
+            <ul class="ticks">
+              <li>تصاميم <b>غير محدودة</b></li>
+              <li>إزالة خلفية <b>غير محدودة</b></li>
+              <li>روابط <b>غير محدودة</b> <span class="muted">(100 في الدفعة)</span></li>
+              <li>حتى <b>10</b> حسابات Gemini</li>
+              <li>مجلدات متاجر غير محدودة</li>
+              <li>الرفع التلقائي إلى TeePublic <span class="muted">(يُحمَّل من داخل التطبيق)</span></li>
+            </ul>
+            <button class="btn btn-ghost btn-block" data-plan="VIP Unlimited" data-price="29">اختر VIP</button>
+          </article>
+        </div>
+        <p class="footnote center">اختر خطتك وراسلنا على واتساب — ونتكفّل بالباقي.</p>
+      </div>
+    </section>
+
+    <!-- ============ DOWNLOAD ============ -->
+    <section class="section section-alt" id="download">
+      <div class="container">
+        <span class="eyebrow reveal"><span class="dot"></span>التحميل</span>
+        <h2 class="h2 reveal">حمّل تطبيق سطح المكتب<span class="accent-dot">.</span></h2>
+        <div class="dl-grid">
+          <div class="dl-card reveal">
+            <div class="dl-os">
+              <svg viewBox="0 0 24 24" width="34" height="34" fill="currentColor"><path d="M3 5.5 10.5 4.5v7H3zM11.5 4.4 21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.4z"/></svg>
+              <div><h3>Windows</h3><span class="muted">Windows 10 و11 · 64-bit</span></div>
+            </div>
+            <a class="btn btn-primary btn-lg btn-block" id="dlWin" href="#">حمّل لـ Windows</a>
+            <p class="footnote" style="margin-top:-10px;">يلزم حساب LOPOD مجاني — يستغرق 20 ثانية.</p>
+            <p class="footnote">قد يُظهر ويندوز رسالة “Windows protected your PC” للتطبيقات الجديدة: اضغط <b>More info ← Run anyway</b>.</p>
+          </div>
+          <div class="dl-card reveal">
+            <div class="dl-os">
+              <svg viewBox="0 0 24 24" width="34" height="34" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.300 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.4.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg>
+              <div><h3>macOS</h3><span class="muted">Apple Silicon وIntel</span></div>
+            </div>
+            <a class="btn btn-primary btn-lg btn-block" id="dlMac" href="#">حمّل لـ Mac</a>
+            <p class="footnote" style="margin-top:-10px;">يلزم حساب LOPOD مجاني — يستغرق 20 ثانية.</p>
+            <p class="footnote">أول تشغيل: افتح مجلد <b>Applications</b>، ثم <b>اضغط بالزر الأيمن على LOPOD ← Open</b>، ثم اضغط <b>Open</b>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+      <div class="container narrow">
+        <span class="eyebrow reveal"><span class="dot"></span>قبل أن تبدأ</span>
+        <h2 class="h2 reveal">إجابات واضحة<span class="accent-dot">.</span></h2>
+        <div class="faq" id="faqList"></div>
+      </div>
+    </section>
+
+    <!-- ============ FINAL CTA ============ -->
+    <section class="final">
+      <div class="container center">
+        <h2 class="display-sm reveal">توقّف عن إعادة الرسم.<br /><span class="accent">وابدأ بالنشر</span><span class="accent-dot">.</span></h2>
+        <div class="hero-ctas center-row reveal">
+          <a href="#download" class="btn btn-primary btn-lg">حمّل لويندوز</a>
+          <a href="#pricing" class="btn btn-ghost btn-lg">شاهد الأسعار</a>
+        </div>
+      </div>
+      <div class="marquee marquee-reverse" aria-hidden="true"><div class="marquee-track" id="designMarquee2"></div></div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container foot-grid">
+      <div>
+        <img class="logo logo-on-light" src="../assets/brand/lopod-wordmark-light.png" alt="lopod." width="98" height="32" />
+        <img class="logo logo-on-dark" src="../assets/brand/lopod-wordmark-dark.png" alt="lopod." width="98" height="32" />
+        <p class="muted small">صمّم بذكاء. بِع أكثر.<br />استوديو سطح المكتب لبائعي الطباعة عند الطلب.</p>
+      </div>
+      <div>
+        <h4>المنتج</h4>
+        <a href="#studio">الأدوات</a><a href="#how">كيف يعمل</a><a href="#pricing">الأسعار</a><a href="#download">التحميل</a><a href="#faq">الأسئلة الشائعة</a>
+      </div>
+      <div>
+        <h4>تواصل معنا</h4>
+        <a href="#" data-link="whatsapp" target="_blank" rel="noopener">واتساب</a>
+        <a href="https://www.instagram.com/lopes.blk" target="_blank" rel="noopener">إنستغرام</a>
+      </div>
+    </div>
+    <div class="container foot-bottom">
+      <span class="muted small">© <span id="year">2026</span> LOPOD. جميع الحقوق محفوظة.</span>
+      <span class="muted small">لا ينتمي LOPOD إلى Amazon أو TeePublic أو Redbubble أو Etsy أو Google.</span>
+    </div>
+  </footer>
+
+  <!-- ============ ORDER MODAL ============ -->
+  <div class="modal" id="orderModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="orderTitle">
+      <button class="icon-btn modal-x" data-close aria-label="إغلاق">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <span class="label mono">طلب</span>
+      <h3 id="orderTitle">LOPOD Pro — 15$ / شهريًا</h3>
+      <p class="contact-lead">راسلنا على واتساب ونجهّز خطتك معك.</p>
+      <label class="label mono" for="orderMsg">رسالة الطلب</label>
+      <textarea id="orderMsg" rows="6" readonly></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" id="copyMsg">انسخ الرسالة</button>
+                <a class="btn btn-primary btn-wa" id="sendWhatsapp" target="_blank" rel="noopener">تواصل معنا على واتساب</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="../script.js"></script>
+</body>
+</html>

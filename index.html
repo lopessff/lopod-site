@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LOPOD — AI design studio for print-on-demand sellers</title>
+  <meta name="claude:search" content="LOPOD landing page: a dark, cobalt-blue marketing site for a Windows desktop app that helps print-on-demand t-shirt sellers. Visitors browse six AI design modes with real before/after examples, try a shirt-colour preview and account-pool calculator, compare three monthly plans and download the installer. Product landing page, SaaS website." />
+  <meta name="description" content="LOPOD is a Windows desktop studio for Merch by Amazon, TeePublic, Redbubble and Etsy sellers: link-to-design workflow, six AI design modes, 4500×5400 print-ready pipeline, SEO, trademark check and TeePublic auto-upload." />
+  <meta name="theme-color" content="#0B0C10" />
+  <link rel="icon" type="image/png" href="assets/brand/lopod-icon-128.png" />
+  <meta property="og:title" content="LOPOD — Create smarter. Sell better." />
+  <meta property="og:description" content="The all-in-one Windows studio for print-on-demand sellers." />
+  <link rel="canonical" href="https://lopod.online/" />
+  <link rel="alternate" hreflang="en" href="https://lopod.online/" />
+  <link rel="alternate" hreflang="ar" href="https://lopod.online/ar/" />
+  <meta property="og:url" content="https://lopod.online/" />
+  <meta property="og:image" content="https://lopod.online/assets/brand/lopod-icon-128.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;500;600;700;800&family=Noto+Kufi+Arabic:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="alternate" hreflang="en" href="index.html" />
+  <link rel="alternate" hreflang="ar" href="ar/index.html" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('lopod-theme'); } catch (e) {}
+      if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body>
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="LOPOD home">
+        <img class="logo logo-on-light" src="assets/brand/lopod-wordmark-light.png" alt="lopod." width="98" height="32" />
+        <img class="logo logo-on-dark" src="assets/brand/lopod-wordmark-dark.png" alt="lopod." width="98" height="32" />
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#studio">Tools</a>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#download">Download</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle light / dark mode">
+          <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <a href="ar/index.html" class="lang-btn" lang="ar" hreflang="ar">العربية</a>
+        <a href="#pricing" class="btn btn-ghost btn-sm hide-sm">See plans</a>
+        <a href="#download" class="btn btn-primary btn-sm">Download</a>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#studio">Tools</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#download">Download</a><a href="#faq">FAQ</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <span class="eyebrow reveal"><span class="dot"></span>For print-on-demand sellers</span>
+        <h1 class="display reveal">Create smarter.<br />Sell <span class="accent">better</span><span class="accent-dot">.</span></h1>
+        <p class="lead reveal">From a winning product link to an original, print-ready design with SEO — and straight into your store. One Windows studio for Merch by Amazon, TeePublic, Redbubble and Etsy.</p>
+        <div class="hero-ctas reveal">
+          <a href="#download" class="btn btn-primary btn-lg">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M3 5.5 10.5 4.5v7H3zM11.5 4.4 21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.4z"/></svg>
+            Download for Windows
+          </a>
+          <a href="#pricing" class="btn btn-ghost btn-lg">See pricing</a>
+          <span class="hero-note">From $7 a month · Windows 10 &amp; 11</span>
+        </div>
+      </div>
+
+      <div class="marquee" aria-label="Designs made with LOPOD">
+        <div class="marquee-track" id="designMarquee"></div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section" id="how">
+      <div class="container">
+        <span class="eyebrow reveal"><span class="dot"></span>Three steps</span>
+        <h2 class="h2 reveal">From winning link to <span class="accent">live listing</span><span class="accent-dot">.</span></h2>
+
+        <div class="steps">
+          <article class="step reveal">
+            <div class="step-num">01</div>
+            <div class="step-body">
+              <h3>Paste the links that already sell</h3>
+              <p>Drop product links from Amazon, TeePublic, Redbubble or Etsy — or import a spreadsheet of up to 100. LOPOD takes it from there automatically. No manual screenshots.</p>
+              <div class="chip-row">
+                <span class="chip mono">amazon.com/dp/B0…</span><span class="chip mono">teepublic.com/t-shirt/…</span><span class="chip mono">redbubble.com/i/…</span><span class="chip mono">etsy.com/listing/…</span><span class="chip mono">links.xlsx</span>
+              </div>
+            </div>
+          </article>
+          <article class="step reveal">
+            <div class="step-num">02</div>
+            <div class="step-body">
+              <h3>Turn them into fresh originals</h3>
+              <p>Six AI modes redraw, remix and upgrade — then the print-ready pipeline removes the background, upscales and sizes everything to 4500×5400 at 300 DPI.</p>
+              <div class="thumb-row" data-thumbs="cats-books,kayak-fishing,wife-mom-tennis,not-in-the-mood,genx-hose-water,cruise-squad"></div>
+            </div>
+          </article>
+          <article class="step reveal">
+            <div class="step-num">03</div>
+            <div class="step-body">
+              <h3>SEO, trademark check, publish</h3>
+              <p>Titles, tags and descriptions written for each marketplace, phrases checked for trademarks, and whole batches sent to TeePublic by the LOPOD Uploader extension.</p>
+              <div class="chip-row">
+                <span class="chip">Title &amp; tags</span><span class="chip">Main Tag</span><span class="chip ok">™ SAFE</span><span class="chip">Batch upload</span><span class="chip">🔔 Done chime</span>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="center reveal"><a href="#download" class="btn btn-primary">Get LOPOD</a></div>
+      </div>
+    </section>
+
+    <!-- ============ AI DESIGN STUDIO ============ -->
+    <section class="section section-alt" id="studio">
+      <div class="container">
+        <span class="eyebrow reveal"><span class="dot"></span>AI Design Studio</span>
+        <h2 class="h2 reveal">Six ways in. <span class="accent">One shelf out</span><span class="accent-dot">.</span></h2>
+        <p class="sub reveal">Change the input and the output follows. These are real results made in LOPOD.</p>
+
+        <div class="mode-tabs reveal" role="tablist" id="modeTabs">
+          <button class="on" data-mode="style">Style × Niche</button>
+          <button data-mode="bestseller">Best Seller Synthesizer</button>
+          <button data-mode="etsy">Etsy Style</button>
+          <button data-mode="variations">Generate Variations</button>
+          <button data-mode="d2d">Design to Design</button>
+          <button data-mode="p2p">Pixel to Pixel</button>
+        </div>
+
+        <!-- Style × Niche -->
+        <div class="mode on reveal" data-panel="style">
+          <div class="mode-head">
+            <h3>Style × Niche Generator</h3>
+            <p>Give it a look you love and a niche that sells. LOPOD keeps your niche's message and dresses it in the style — in bulk, up to 50 × 50.</p>
+          </div>
+          <div class="flow">
+            <div class="flow-inputs">
+              <figure class="ex"><span class="label mono">ART STYLE</span><div class="ex-img"><img src="assets/examples/style-input.webp" alt="Style reference: vintage distressed typography" loading="lazy" /></div></figure>
+              <div class="plus-sign" aria-hidden="true">+</div>
+              <figure class="ex"><span class="label mono">NICHE</span><div class="ex-img"><img src="assets/examples/niche-input.webp" alt="Niche design: Another fine day ruined by responsibility" loading="lazy" /></div></figure>
+            </div>
+            <div class="flow-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+            <figure class="ex ex-result"><span class="label mono">RESULT</span><div class="ex-img tall"><img src="assets/examples/style-niche-result.webp" alt="Result: the niche text redrawn in vintage badge style" loading="lazy" /></div><figcaption>Your niche, in their style.</figcaption></figure>
+          </div>
+        </div>
+
+        <!-- Best Seller Synthesizer -->
+        <div class="mode" data-panel="bestseller">
+          <div class="mode-head">
+            <h3>Best Seller Synthesizer</h3>
+            <p>Add up to 5 top-selling competitor designs from your niche. LOPOD studies what makes each one work — and what holds it back — then synthesizes an upgraded, original design that beats them all.</p>
+          </div>
+          <div class="synth">
+            <div class="synth-col">
+              <span class="label mono">1 · UP TO 5 BEST SELLERS</span>
+              <div class="bs-stack">
+                <div class="bs"><span>#1</span></div><div class="bs"><span>#2</span></div><div class="bs"><span>#3</span></div><div class="bs"><span>#4</span></div><div class="bs"><span>#5</span></div>
+              </div>
+              <p class="footnote">Screenshots from Amazon's best sellers in your niche.</p>
+            </div>
+            <div class="synth-col">
+              <span class="label mono">2 · STRENGTHS &amp; FLAWS REPORT</span>
+              <ul class="report">
+                <li class="good">Bold, readable headline at thumbnail size</li>
+                <li class="good">Warm vintage palette that pops on black</li>
+                <li class="good">Clear, giftable message</li>
+                <li class="bad">Flat composition, no focal art</li>
+                <li class="bad">Weak hierarchy on the last line</li>
+                <li class="bad">Overused font — looks like the rest</li>
+              </ul>
+            </div>
+            <div class="synth-col">
+              <span class="label mono">3 · UPGRADED ORIGINAL</span>
+              <div class="synth-out">
+                <div class="ex-img tall"><img src="assets/examples/style-niche-result.webp" alt="Example of an upgraded original design" loading="lazy" /></div>
+              </div>
+              <p class="footnote">Keeps the strengths, fixes the flaws. Pick colour, shape and 1 – 10 designs per run.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Etsy Style -->
+        <div class="mode" data-panel="etsy">
+          <div class="mode-head">
+            <h3>Etsy Style</h3>
+            <p>Capture the aesthetic of a winning Etsy shop — from up to 5 images or a trending style name — and apply it to your own subject and exact quote.</p>
+          </div>
+          <div class="recipe">
+            <div class="recipe-card">
+              <span class="label mono">TRENDING AESTHETIC</span>
+              <div class="chip-row" id="etsyChips">
+                <button class="chip on">Retro Wildlife</button><button class="chip">Vintage Bootleg</button><button class="chip">Coquette Watercolor</button><button class="chip">Faux Embroidery</button><button class="chip">Boho Botanical</button><button class="chip">Groovy Checkerboard</button><button class="chip">Western Stamp</button>
+              </div>
+            </div>
+            <div class="recipe-op" aria-hidden="true">+</div>
+            <div class="recipe-card">
+              <span class="label mono">YOUR SUBJECT</span>
+              <p class="recipe-val">Highland cow wearing sunglasses</p>
+              <span class="label mono">EXACT QUOTE</span>
+              <p class="recipe-val mono">EASILY DISTRACTED BY COWS</p>
+            </div>
+            <div class="recipe-op" aria-hidden="true">=</div>
+            <div class="recipe-card recipe-out">
+              <span class="label mono">YOU GET</span>
+              <p class="recipe-val"><b id="etsyOut">Retro Wildlife</b> designs of your highland cow — 1 to 20 at once, colours matched to the style, kept to yours, or custom.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Variations -->
+        <div class="mode" data-panel="variations">
+          <div class="mode-head">
+            <h3>Generate Variations</h3>
+            <p>One winning design in, a whole run of fresh concepts out — 1 to 50 per batch. Keep the text and vary the artwork, vary the text, or both.</p>
+            <div class="chip-row"><span class="chip">Vary Text: OFF</span><span class="chip on-chip">Vary Artwork: ON</span><span class="chip">+ Add your ideas</span></div>
+          </div>
+          <div class="flow">
+            <figure class="ex"><span class="label mono">YOUR DESIGN</span><div class="ex-img tall"><img src="assets/examples/var-base.webp" alt="Original: baby highland cow, Where Wild Meets Cuddly" loading="lazy" /></div></figure>
+            <div class="flow-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+            <div class="var-grid">
+              <figure class="ex-img tall"><img src="assets/examples/var-1.webp" alt="Variation: cow in a knitted beanie" loading="lazy" /></figure>
+              <figure class="ex-img tall"><img src="assets/examples/var-2.webp" alt="Variation: baby llama with flower crown" loading="lazy" /></figure>
+              <figure class="ex-img tall"><img src="assets/examples/var-3.webp" alt="Variation: cow hugging a teddy bear" loading="lazy" /></figure>
+              <figure class="ex-img tall"><img src="assets/examples/var-4.webp" alt="Variation: sleepy cow with a coffee mug" loading="lazy" /></figure>
+            </div>
+          </div>
+        </div>
+
+        <!-- Design to Design -->
+        <div class="mode" data-panel="d2d">
+          <div class="mode-head">
+            <h3>Design to Design · Dual Text Mode</h3>
+            <p>Batch-redraw up to 100 designs into clean, print-ready art — with automatic White + Black text versions, so every design is ready for dark <em>and</em> light shirts.</p>
+          </div>
+          <div class="dual">
+            <figure class="dual-card dark"><img src="assets/examples/dual-white.webp" alt="White text version on a dark shirt" loading="lazy" /><figcaption class="mono">WHITE TEXT · dark shirts</figcaption></figure>
+            <figure class="dual-card light"><img class="invert" src="assets/examples/dual-white.webp" alt="Black text version on a light shirt" loading="lazy" /><figcaption class="mono">BLACK TEXT · light shirts</figcaption></figure>
+          </div>
+        </div>
+
+        <!-- Pixel to Pixel -->
+        <div class="mode" data-panel="p2p">
+          <div class="mode-head">
+            <h3>Pixel to Pixel · Single-Card Regenerate</h3>
+            <p>Turn a small, blurry capture into a crisp, faithful rebuild. Not happy with one result? Regenerate that single card without restarting the batch.</p>
+          </div>
+          <div class="compare" id="compare" style="--pos:50%">
+            <img class="cmp-after" src="assets/examples/p2p-after.webp" alt="After: crisp redraw of 500 LB Club Squat" loading="lazy" />
+            <div class="cmp-before"><img src="assets/examples/p2p-before.webp" alt="Before: small blurry screenshot of 500 LB Club Squat" loading="lazy" /></div>
+            <span class="cmp-tag l mono">BEFORE</span><span class="cmp-tag r mono">AFTER</span>
+            <div class="cmp-handle" aria-hidden="true"><span></span></div>
+            <input type="range" min="0" max="100" value="50" aria-label="Compare before and after" id="cmpRange" />
+          </div>
+          <p class="footnote center">Drag to compare. Left: 290 px screenshot · Right: LOPOD rebuild.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRINT READY ============ -->
+    <section class="section" id="print">
+      <div class="container split">
+        <div class="reveal">
+          <span class="eyebrow"><span class="dot"></span>Print-ready pipeline</span>
+          <h2 class="h2">4500×5400 in <span class="accent">one pass</span><span class="accent-dot">.</span></h2>
+          <p class="sub left">Drop a batch, tick what you need, and every file comes out ready to upload — no Photoshop round-trips.</p>
+          <div class="spec-grid">
+            <div class="spec"><strong>Smart BG removal</strong><span>Local or AI — keeps the holes in letters &amp; numbers like 4, R, O, A</span></div>
+            <div class="spec"><strong>2× · 4× · 8×</strong><span>Upscale small captures cleanly</span></div>
+            <div class="spec"><strong class="mono">4500×5400</strong><span>Exact size, 300 DPI, margin control</span></div>
+            <div class="spec"><strong>Halftone · Vector · Vintage</strong><span>Print effects when you want them</span></div>
+            <div class="spec"><strong>PNG compress</strong><span>Smaller files, same quality</span></div>
+            <div class="spec"><strong>SEO filenames</strong><span>Named for search automatically</span></div>
+          </div>
+          <div class="chip-row studio-tools">
+            <span class="label mono">REFINE &amp; EDIT STUDIO</span>
+            <span class="chip">Eraser</span><span class="chip">Magic Wand</span><span class="chip">Restore brush</span><span class="chip">Live shirt colour</span>
+          </div>
+        </div>
+        <div class="bg-demo reveal">
+          <div class="bg-half before"><img src="assets/designs/genx-hose-water.webp" alt="" /><span class="mono">ORIGINAL</span></div>
+          <div class="bg-half after"><img src="assets/designs/genx-hose-water.webp" alt="Design with transparent background, print-ready" /><span class="mono">TRANSPARENT · 4500×5400</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SHIRT PREVIEW ============ -->
+    <section class="section section-alt" id="demo">
+      <div class="container">
+        <span class="eyebrow reveal"><span class="dot"></span>Store Folders</span>
+        <h2 class="h2 reveal">See it on the shirt <span class="accent">before you list</span><span class="accent-dot">.</span></h2>
+        <p class="sub reveal">Organise every niche and storefront in unlimited Store Folders, preview on any shirt colour, and export SEO in bulk as ZIP. Try it:</p>
+        <div class="demo reveal">
+          <div class="shirt-stage" id="shirtStage" style="--shirt:#111318">
+            <svg class="shirt" viewBox="0 0 400 440" aria-hidden="true"><path d="M128 20c14 18 40 28 72 28s58-10 72-28l92 40 32 92-62 26-14-30v276H80V148l-14 30-62-26 32-92z" /></svg>
+            <img id="shirtArt" src="assets/designs/kayak-fishing.webp" alt="Selected design on a t-shirt" />
+          </div>
+          <div class="demo-side">
+            <span class="label mono">PREVIEW ON</span>
+            <div class="swatches" id="swatches">
+              <button style="--c:#111318" class="on" aria-label="Black"></button>
+              <button style="--c:#1F2A44" aria-label="Navy"></button>
+              <button style="--c:#4B5563" aria-label="Charcoal"></button>
+              <button style="--c:#7C2D12" aria-label="Brown"></button>
+              <button style="--c:#F2F2F2" aria-label="White"></button>
+              <button style="--c:#F9A8D4" aria-label="Pink"></button>
+            </div>
+            <span class="label mono">STORE FOLDER · GENERAL</span>
+            <div class="lib-grid" id="libGrid"></div>
+            <p class="footnote">Real print-ready files made by LOPOD sellers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LISTINGS ============ -->
+    <section class="section" id="listings">
+      <div class="container">
+        <span class="eyebrow reveal"><span class="dot"></span>SEO &amp; publishing</span>
+        <h2 class="h2 reveal">Listings that rank. <span class="accent">Uploads that run themselves</span><span class="accent-dot">.</span></h2>
+
+        <div class="mode-tabs small reveal" id="listTabs">
+          <button class="on" data-l="tp">TeePublic SEO + Auto Uploader</button>
+          <button data-l="mba">Merch by Amazon + Trademark</button>
+        </div>
+
+        <div class="lpanel on reveal" data-lpanel="tp">
+          <div class="split-2">
+            <div>
+              <h3 class="h3">Visual-first SEO for up to 50 designs</h3>
+              <ul class="ticks">
+                <li>Title, Main Tag, Description and 1 – 15 tags per design</li>
+                <li>Best default shirt colour with live mockup preview</li>
+                <li>One-click sync to the LOPOD TeePublic Uploader (Chrome / AdsPower) or a portable batch pack</li>
+                <li><b>The Uploader extension downloads right inside the app</b> once Pro or VIP is active</li>
+                <li>Auto-fills artwork &amp; metadata · Pause / Resume</li>
+                <li>Custom human-like delay · Publish or Draft · Mature toggle</li>
+                <li>A chime plays when the whole batch is uploaded 🔔</li>
+              </ul>
+            </div>
+            <div class="listing-card">
+              <div class="lc-top"><div class="tile"><img src="assets/designs/kayak-fishing.webp" alt="" /></div>
+                <div><span class="label mono">TITLE</span><p class="lc-title">I Like Kayak Fishing And Maybe 3 People Funny Retro Sunset</p>
+                <span class="label mono">MAIN TAG</span><span class="tag main">kayak fishing</span></div></div>
+              <span class="label mono">TAGS</span>
+              <div class="tags"><span class="tag">fishing gift</span><span class="tag">kayaking</span><span class="tag">introvert</span><span class="tag">retro sunset</span><span class="tag">funny fishing</span><span class="tag">angler</span><span class="tag">outdoors</span><span class="tag">fisherman</span></div>
+              <span class="label mono">DEFAULT SHIRT</span><span class="tag">Black</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lpanel" data-lpanel="mba">
+          <div class="split-2">
+            <div>
+              <h3 class="h3">Compliant Merch listings + trademark check</h3>
+              <ul class="ticks">
+                <li>Auto-detects marketplace &amp; language: US, DE, UK, FR, ES, IT, JP</li>
+                <li>Title, Brand, Bullet 1 &amp; 2 and Description</li>
+                <li>Shirt colour picks for the design</li>
+                <li>Phrases checked against trademark registries — SAFE / RISK</li>
+                <li>Amazon Ads negative keywords included</li>
+                <li>Optional audience, meaning note and extra banned brands</li>
+              </ul>
+            </div>
+            <div class="listing-card">
+              <span class="label mono">TRADEMARK CHECK</span>
+              <div class="tm-row"><span>“wife mom tennis legend”</span><b class="safe">SAFE</b></div>
+              <div class="tm-row"><span>“tennis legend”</span><b class="safe">SAFE</b></div>
+              <div class="tm-row"><span>“just do it”</span><b class="risk">RISK</b></div>
+              <span class="label mono">MARKETPLACE</span>
+              <div class="tags"><span class="tag main">US</span><span class="tag">DE</span><span class="tag">UK</span><span class="tag">FR</span><span class="tag">ES</span><span class="tag">IT</span><span class="tag">JP</span></div>
+              <span class="label mono">OUTPUT</span>
+              <div class="tags"><span class="tag">Title</span><span class="tag">Brand</span><span class="tag">Bullet 1</span><span class="tag">Bullet 2</span><span class="tag">Description</span><span class="tag">Negative keywords</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ACCOUNT POOL ============ -->
+    <section class="section section-alt" id="speed">
+      <div class="container">
+        <span class="eyebrow reveal"><span class="dot"></span>Multi-account pool</span>
+        <h2 class="h2 reveal">One account queues. <span class="accent">Ten run at once</span><span class="accent-dot">.</span></h2>
+        <p class="sub reveal">Link several Gemini accounts and LOPOD rotates the batch between them automatically, handling cooldowns for you. Try it:</p>
+
+        <div class="pool reveal">
+          <div class="pool-controls">
+            <div class="ctrl">
+              <span class="label mono">DESIGNS IN THE RUN</span>
+              <div class="seg" id="segDesigns"><button data-v="10">10</button><button data-v="25">25</button><button data-v="50" class="on">50</button><button data-v="100">100</button></div>
+            </div>
+            <div class="ctrl">
+              <span class="label mono">LINKED ACCOUNTS</span>
+              <div class="seg" id="segAccounts"><button data-v="1">1</button><button data-v="3">3</button><button data-v="6">6</button><button data-v="10" class="on">10</button></div>
+            </div>
+          </div>
+          <div class="pool-viz">
+            <div class="bars" id="poolBars"></div>
+            <div class="pool-stats">
+              <div><span class="label mono">ONE ACCOUNT</span><strong id="tSingle">—</strong></div>
+              <div><span class="label mono">WITH YOUR POOL</span><strong class="accent" id="tPool">—</strong></div>
+              <div><span class="label mono">SPEED-UP</span><strong id="tX">—</strong></div>
+            </div>
+          </div>
+          <p class="footnote">Illustrative estimate. Real times vary. Standard links up to 3 accounts, Pro 6, VIP 10.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PLATFORMS ============ -->
+    <section class="platforms">
+      <p class="label mono center">MADE HERE · LISTED EVERYWHERE</p>
+      <div class="marquee marquee-text"><div class="marquee-track" id="platformMarquee"></div></div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <span class="eyebrow reveal"><span class="dot"></span>Pricing</span>
+        <h2 class="h2 reveal">Simple monthly plans<span class="accent-dot">.</span></h2>
+        <p class="sub reveal">30-day licence locked to your PC (HWID). Use your own Gemini accounts — no per-image credits.</p>
+
+        <div class="plans">
+          <article class="plan reveal">
+            <h3>Standard</h3>
+            <div class="price"><span class="cur">$</span>7<span class="per">/month</span></div>
+            <p class="plan-tag">For getting your first designs live.</p>
+            <ul class="ticks">
+              <li><b>50</b> AI designs / day <span class="muted">(250 / week)</span></li>
+              <li>Remove BG for LOPOD designs <span class="muted">(50 / day)</span></li>
+              <li><b>10</b> URL links / day</li>
+              <li>Up to <b>3</b> Gemini accounts</li>
+              <li>Unlimited Store Folders</li>
+              <li class="no">TeePublic Auto Uploader</li>
+            </ul>
+            <button class="btn btn-ghost btn-block" data-plan="Standard" data-price="7">Choose Standard</button>
+          </article>
+
+          <article class="plan plan-hot reveal">
+            <span class="badge">Most popular</span>
+            <h3>Pro</h3>
+            <div class="price"><span class="cur">$</span>15<span class="per">/month</span></div>
+            <p class="plan-tag">For sellers uploading every day.</p>
+            <ul class="ticks">
+              <li><b>120</b> AI designs / day <span class="muted">(600 / week)</span></li>
+              <li>Remove BG for all images <span class="muted">(120 / day)</span></li>
+              <li><b>50</b> URL links / day</li>
+              <li>Up to <b>6</b> Gemini accounts</li>
+              <li>Unlimited Store Folders</li>
+              <li>TeePublic Auto Uploader <span class="muted">(download in-app)</span></li>
+            </ul>
+            <button class="btn btn-primary btn-block" data-plan="Pro" data-price="15">Choose Pro</button>
+          </article>
+
+          <article class="plan reveal">
+            <h3>VIP Unlimited</h3>
+            <div class="price"><span class="cur">$</span>29<span class="per">/month</span></div>
+            <p class="plan-tag">No daily limits. Full speed.</p>
+            <ul class="ticks">
+              <li><b>Unlimited</b> AI designs</li>
+              <li><b>Unlimited</b> Remove BG</li>
+              <li><b>Unlimited</b> URL links <span class="muted">(100 / batch)</span></li>
+              <li>Up to <b>10</b> Gemini accounts</li>
+              <li>Unlimited Store Folders</li>
+              <li>TeePublic Auto Uploader <span class="muted">(download in-app)</span></li>
+            </ul>
+            <button class="btn btn-ghost btn-block" data-plan="VIP Unlimited" data-price="29">Choose VIP</button>
+          </article>
+        </div>
+        <p class="footnote center">Choose a plan and message us on WhatsApp — we’ll take it from there.</p>
+      </div>
+    </section>
+
+    <!-- ============ DOWNLOAD ============ -->
+    <section class="section section-alt" id="download">
+      <div class="container">
+        <span class="eyebrow reveal"><span class="dot"></span>Download</span>
+        <h2 class="h2 reveal">Get the desktop app<span class="accent-dot">.</span></h2>
+        <div class="dl-grid">
+          <div class="dl-card reveal">
+            <div class="dl-os">
+              <svg viewBox="0 0 24 24" width="34" height="34" fill="currentColor"><path d="M3 5.5 10.5 4.5v7H3zM11.5 4.4 21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.4z"/></svg>
+              <div><h3>Windows</h3><span class="muted">Windows 10 &amp; 11 · 64-bit</span></div>
+            </div>
+            <a class="btn btn-primary btn-lg btn-block" id="dlWin" href="#">Download for Windows</a>
+            <p class="footnote" style="margin-top:-10px;">Free LOPOD account required — takes 20 seconds.</p>
+            <p class="footnote">Windows may show “Windows protected your PC” for new apps: click <b>More info → Run anyway</b>.</p>
+          </div>
+          <div class="dl-card reveal">
+            <div class="dl-os">
+              <svg viewBox="0 0 24 24" width="34" height="34" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.300 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.4.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg>
+              <div><h3>macOS</h3><span class="muted">Apple Silicon &amp; Intel</span></div>
+            </div>
+            <a class="btn btn-primary btn-lg btn-block" id="dlMac" href="#">Download for Mac</a>
+            <p class="footnote" style="margin-top:-10px;">Free LOPOD account required — takes 20 seconds.</p>
+            <p class="footnote">First launch: open <b>Applications</b>, <b>right-click LOPOD → Open</b>, then click <b>Open</b>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+      <div class="container narrow">
+        <span class="eyebrow reveal"><span class="dot"></span>Before you start</span>
+        <h2 class="h2 reveal">Straight answers<span class="accent-dot">.</span></h2>
+        <div class="faq" id="faqList"></div>
+      </div>
+    </section>
+
+    <!-- ============ FINAL CTA ============ -->
+    <section class="final">
+      <div class="container center">
+        <h2 class="display-sm reveal">Stop redrawing.<br /><span class="accent">Start shipping</span><span class="accent-dot">.</span></h2>
+        <div class="hero-ctas center-row reveal">
+          <a href="#download" class="btn btn-primary btn-lg">Download for Windows</a>
+          <a href="#pricing" class="btn btn-ghost btn-lg">See pricing</a>
+        </div>
+      </div>
+      <div class="marquee marquee-reverse" aria-hidden="true"><div class="marquee-track" id="designMarquee2"></div></div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container foot-grid">
+      <div>
+        <img class="logo logo-on-light" src="assets/brand/lopod-wordmark-light.png" alt="lopod." width="98" height="32" />
+        <img class="logo logo-on-dark" src="assets/brand/lopod-wordmark-dark.png" alt="lopod." width="98" height="32" />
+        <p class="muted small">Create smarter. Sell better.<br />The desktop studio for print-on-demand sellers.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <a href="#studio">Tools</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#download">Download</a><a href="#faq">FAQ</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="#" data-link="whatsapp" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://www.instagram.com/lopes.blk" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="container foot-bottom">
+      <span class="muted small">© <span id="year">2026</span> LOPOD. All rights reserved.</span>
+      <span class="muted small">Not affiliated with Amazon, TeePublic, Redbubble, Etsy or Google.</span>
+    </div>
+  </footer>
+
+  <!-- ============ ORDER MODAL ============ -->
+  <div class="modal" id="orderModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="orderTitle">
+      <button class="icon-btn modal-x" data-close aria-label="Close">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <span class="label mono">ORDER</span>
+      <h3 id="orderTitle">LOPOD Pro — $15 / month</h3>
+      <p class="contact-lead">Message us on WhatsApp and we’ll get your plan set up with you.</p>
+      <label class="label mono" for="orderMsg">ORDER MESSAGE</label>
+      <textarea id="orderMsg" rows="6" readonly></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" id="copyMsg">Copy message</button>
+                <a class="btn btn-primary btn-wa" id="sendWhatsapp" target="_blank" rel="noopener">Contact us on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
