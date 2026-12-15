@@ -657,3 +657,9 @@ bdi { unicode-bidi: isolate; direction: ltr; }
 
 .news-opt{display:flex;gap:9px;align-items:flex-start;font-size:13px;color:var(--muted,#8a8f9c);line-height:1.45;cursor:pointer;margin:2px 0 2px}
 .news-opt input{margin-top:3px;flex:0 0 auto;width:16px;height:16px;accent-color:#2425FF}
+
+/* install guide under download buttons */
+.install-steps{margin-top:14px;padding:14px 16px;border:1px solid rgba(124,140,255,.35);background:rgba(37,64,255,.08);border-radius:14px;text-align:start}
+.install-steps .install-title{margin:0 0 8px;font-weight:800;font-size:14px}
+.install-steps ol{margin:0;padding-inline-start:20px;display:grid;gap:6px;font-size:13.5px;line-height:1.5;color:var(--muted)}
+.install-steps b{color:var(--text)}
