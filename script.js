@@ -64,8 +64,9 @@ function fillMarquee(id, list) {
   el.innerHTML = html + html; // duplicated for a seamless loop
   el.querySelectorAll('.tile:nth-child(n+' + (list.length + 1) + ')').forEach(t => t.setAttribute('aria-hidden', 'true'));
 }
-fillMarquee('designMarquee', DESIGNS);
-fillMarquee('designMarquee2', [...DESIGNS].reverse());
+const STRIP = DESIGNS.filter(d => d[0] !== 'genx-hose-water');
+fillMarquee('designMarquee', STRIP);
+fillMarquee('designMarquee2', [...STRIP].reverse());
 
 document.querySelectorAll('[data-thumbs]').forEach(el => {
   el.innerHTML = el.dataset.thumbs.split(',').map(n => tileHTML(n.trim())).join('');
