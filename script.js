@@ -399,10 +399,12 @@ document.getElementById('year').textContent = new Date().getFullYear();
     </div>`;
   document.body.appendChild(wrap);
   const $ = (id) => document.getElementById(id);
+  // auth.js draws the live shirt; it may hold the window open for a moment on success
+  const stage = (state) => { const d = { state, wait: 0 }; wrap.dispatchEvent(new CustomEvent('lopod-auth', { detail: d })); return new Promise((r) => setTimeout(r, d.wait)); };
   const msg = $('authMsg');
 
   function setMode(m) {
-    mode = m;
+    mode = m; wrap.dataset.mode = m; wrap.dispatchEvent(new CustomEvent('lopod-mode'));
     wrap.querySelectorAll('[data-for]').forEach((el) => { el.hidden = !el.dataset.for.split(' ').includes(m); });
     $('authTitle').textContent = A[m];
     $('authSub').textContent = m === 'verify' ? `${A.sub_verify} ${session?.user?.email || ''}` : A['sub_' + m];
@@ -498,7 +500,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
   $('authForm').addEventListener('submit', async (e) => {
     e.preventDefault();
     const btn = $('authSubmit'); if (btn.disabled) return;
-    btn.disabled = true; showMsg('');
+    btn.disabled = true; showMsg(''); stage('busy');
     const pass = $('aPass').value;
     let r;
     if (mode === 'signup') r = await call('/api/auth/register', { username: $('aUser').value.trim(), email: $('aEmail').value.trim(), password: pass, news: $('aNews')?.checked !== false, lang: AR ? 'ar' : 'en' });
@@ -507,12 +509,14 @@ document.getElementById('year').textContent = new Date().getFullYear();
     else if (mode === 'verify') r = await call('/api/auth/verify', { code: $('aVCode').value.trim() }, session?.token);
     else r = await call('/api/auth/reset', { email: resetEmail, code: $('aCode').value.trim(), password: pass });
     btn.disabled = false;
-    if (!r.ok) return showMsg(r.error || A.net);
+    if (!r.ok) { stage('bad'); return showMsg(r.error || A.net); }
+    stage('idle');
     if (mode === 'forgot') { setMode('reset'); showMsg(r.message ? A.sent : A.sent, true); return; }
-    if (mode === 'verify') { session.user = r.user; store.set(session); renderNav(); $('aVCode').value = ''; close(); goToDownload(); return; }
+    if (mode === 'verify') { session.user = r.user; store.set(session); renderNav(); await stage('done'); $('aVCode').value = ''; close(); goToDownload(); return; }
     session = { token: r.token, user: r.user }; store.set(session); renderNav();
     $('aPass').value = '';
     if (r.user && !r.user.verified) { pendingDownload = true; setMode('verify'); if (r.codeSent === false) showMsg('We could not send the email right now. Please try again in a few minutes.'); return; }
+    await stage('done');
     close();
     goToDownload();
   });
@@ -536,7 +540,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
     if (!r.ok) return showMsg(r.error || A.gFail);
     session = { token: r.token, user: r.user }; store.set(session); renderNav();
     if (r.user && !r.user.verified) { setMode('verify'); return; }
-    close(); goToDownload();
+    await stage('done'); close(); goToDownload();
   }
   call('/api/auth/config').then((cfg) => {
     if (!cfg || !cfg.googleClientId) return;
