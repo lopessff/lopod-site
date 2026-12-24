@@ -20,7 +20,7 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;500;600;700;800&family=Noto+Kufi+Arabic:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="alternate" hreflang="en" href="index.html" />
   <link rel="alternate" hreflang="ar" href="ar/index.html" />
-  <link rel="stylesheet" href="styles.css?v=20261224b" />
+  <link rel="stylesheet" href="styles.css?v=20261224c" />
   <script>
     (function () {
       var t = null;
@@ -133,131 +133,8 @@
         <h2 class="h2 reveal">Six AI tools. <span class="accent">One studio</span><span class="accent-dot">.</span></h2>
         <p class="sub reveal">Change the input and the output follows. These are real results made in LOPOD.</p>
 
-        <div class="mode-tabs reveal" role="tablist" id="modeTabs">
-          <button class="on" data-mode="style">Style × Niche</button>
-          <button data-mode="bestseller">Best Seller Synthesizer</button>
-          <button data-mode="etsy">Etsy Style</button>
-          <button data-mode="variations">Generate Variations</button>
-          <button data-mode="d2d">Design to Design</button>
-          <button data-mode="p2p">Pixel to Pixel</button>
-        </div>
-
-        <!-- Style × Niche -->
-        <div class="mode on reveal" data-panel="style">
-          <div class="mode-head">
-            <h3>Style × Niche Generator</h3>
-            <p>Give it a look you love and a niche that sells. LOPOD keeps your niche's message and dresses it in the style — in bulk, up to 50 × 50.</p>
-          </div>
-          <div class="fuse" id="fuse">
-            <div class="fuse-in">
-              <figure><span class="label mono">ART STYLE</span><img data-slot="style" src="assets/examples/sn1-style.webp" alt="ART STYLE" loading="lazy" /></figure>
-              <span class="fuse-plus" aria-hidden="true">+</span>
-              <figure><span class="label mono">NICHE</span><img data-slot="niche" src="assets/examples/sn1-niche.webp" alt="NICHE" loading="lazy" /></figure>
-            </div>
-            <div class="flow-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
-            <div class="fuse-out">
-              <figure><span class="label mono">RESULT</span><img data-slot="result" src="assets/examples/sn1-result.webp" alt="RESULT" loading="lazy" /></figure>
-              <p class="small muted">Your niche, in their style.</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Best Seller Synthesizer -->
-        <div class="mode" data-panel="bestseller">
-          <div class="mode-head">
-            <h3>Best Seller Synthesizer</h3>
-            <p>Add up to 5 top-selling competitor designs from your niche. LOPOD studies what makes each one work — and what holds it back — then synthesizes an upgraded, original design that beats them all.</p>
-          </div>
-          <div class="synth">
-            <div class="synth-col">
-              <span class="label mono">1 · UP TO 5 BEST SELLERS</span>
-              <div class="bs-stack">
-                <div class="bs"><span>#1</span></div><div class="bs"><span>#2</span></div><div class="bs"><span>#3</span></div><div class="bs"><span>#4</span></div><div class="bs"><span>#5</span></div>
-              </div>
-              <p class="footnote">Screenshots from Amazon's best sellers in your niche.</p>
-            </div>
-            <div class="synth-col">
-              <span class="label mono">2 · STRENGTHS &amp; FLAWS REPORT</span>
-              <ul class="report">
-                <li class="good">Bold, readable headline at thumbnail size</li>
-                <li class="good">Warm vintage palette that pops on black</li>
-                <li class="good">Clear, giftable message</li>
-                <li class="bad">Flat composition, no focal art</li>
-                <li class="bad">Weak hierarchy on the last line</li>
-                <li class="bad">Overused font — looks like the rest</li>
-              </ul>
-            </div>
-            <div class="synth-col">
-              <span class="label mono">3 · UPGRADED ORIGINAL</span>
-              <div class="synth-out">
-                <div class="ex-img tall"><img src="assets/examples/style-niche-result.webp" alt="Example of an upgraded original design" loading="lazy" /></div>
-              </div>
-              <p class="footnote">Keeps the strengths, fixes the flaws. Pick colour, shape and 1 – 10 designs per run.</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Etsy Style -->
-        <div class="mode" data-panel="etsy">
-          <div class="mode-head">
-            <h3>Etsy Style</h3>
-            <p>Capture the aesthetic of a winning Etsy shop — from up to 5 images or a trending style name — and apply it to your own subject and exact quote.</p>
-          </div>
-          <div class="recipe">
-            <div class="recipe-card">
-              <span class="label mono">TRENDING AESTHETIC</span>
-              <div class="chip-row" id="etsyChips">
-                <button class="chip on">Retro Wildlife</button><button class="chip">Vintage Bootleg</button><button class="chip">Coquette Watercolor</button><button class="chip">Faux Embroidery</button><button class="chip">Boho Botanical</button><button class="chip">Groovy Checkerboard</button><button class="chip">Western Stamp</button>
-              </div>
-            </div>
-            <div class="recipe-op" aria-hidden="true">+</div>
-            <div class="recipe-card">
-              <span class="label mono">YOUR SUBJECT</span>
-              <p class="recipe-val">Highland cow wearing sunglasses</p>
-              <span class="label mono">EXACT QUOTE</span>
-              <p class="recipe-val mono">EASILY DISTRACTED BY COWS</p>
-            </div>
-            <div class="recipe-op" aria-hidden="true">=</div>
-            <div class="recipe-card recipe-out">
-              <span class="label mono">YOU GET</span>
-              <p class="recipe-val"><b id="etsyOut">Retro Wildlife</b> designs of your highland cow — 1 to 20 at once, colours matched to the style, kept to yours, or custom.</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Variations -->
-        <div class="mode" data-panel="variations">
-          <div class="mode-head">
-            <h3>Generate Variations</h3>
-            <p>One winning design in, a whole run of fresh concepts out — 1 to 50 per batch. Keep the text and vary the artwork, vary the text, or both.</p>
-            <div class="chip-row"><button type="button" class="chip" data-vary="text" aria-pressed="false">Vary Text: <b>OFF</b></button><button type="button" class="chip on" data-vary="art" aria-pressed="true">Vary Artwork: <b>ON</b></button><span class="chip">+ Add your ideas</span></div>
-          </div>
-          <div class="vary" id="vary">
-            <div class="vary-base">
-              <span class="label mono">YOUR BASE DESIGN</span>
-              <img src="assets/examples/america-base.webp" alt="Base design: raccoon with a flag and a hot dog" loading="lazy" />
-              <span class="vary-gen">generates <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-            </div>
-            <div class="vary-out">
-              <div class="d2d-head"><span class="label mono">VARIATIONS</span><span class="small muted"><b>1 – 50</b> per batch</span></div>
-              <div class="vary-grid" data-set="art">
-                <img src="assets/examples/america-1.webp" alt="Variation: capybara" loading="lazy" />
-                <img src="assets/examples/america-2.webp" alt="Variation: tabby cat" loading="lazy" />
-                <img src="assets/examples/america-3.webp" alt="Variation: cow" loading="lazy" />
-                <img src="assets/examples/america-4.webp" alt="Variation: golden dog" loading="lazy" />
-              </div>
-              <div class="vary-grid" data-set="text" hidden>
-                <img src="assets/examples/america-t1.webp" alt="Text variation: Florida" loading="lazy" />
-                <img src="assets/examples/america-t2.webp" alt="Text variation: Texas" loading="lazy" />
-                <img src="assets/examples/america-t3.webp" alt="Text variation: New York" loading="lazy" />
-                <img src="assets/examples/america-t4.webp" alt="Text variation: California" loading="lazy" />
-              </div>
-            </div>
-          </div>
-        </div>
-
         <!-- Design to Design -->
-        <div class="mode" data-panel="d2d">
+        <div class="mode reveal" id="tool-d2d" data-panel="d2d">
           <div class="mode-head">
             <h3>Design to Design · Dual Text Mode</h3>
             <p>Batch-redraw up to 100 designs into clean, print-ready art — with automatic White + Black text versions, so every design is ready for dark <em>and</em> light shirts.</p>
@@ -296,8 +173,39 @@
           </div>
         </div>
 
+        <!-- Variations -->
+        <div class="mode reveal" id="tool-variations" data-panel="variations">
+          <div class="mode-head">
+            <h3>Generate Variations</h3>
+            <p>One winning design in, a whole run of fresh concepts out — 1 to 50 per batch. Keep the text and vary the artwork, vary the text, or both.</p>
+            <div class="chip-row"><button type="button" class="chip" data-vary="text" aria-pressed="false">Vary Text: <b>OFF</b></button><button type="button" class="chip on" data-vary="art" aria-pressed="true">Vary Artwork: <b>ON</b></button><span class="chip">+ Add your ideas</span></div>
+          </div>
+          <div class="vary" id="vary">
+            <div class="vary-base">
+              <span class="label mono">YOUR BASE DESIGN</span>
+              <img src="assets/examples/america-base.webp" alt="Base design: raccoon with a flag and a hot dog" loading="lazy" />
+              <span class="vary-gen">generates <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </div>
+            <div class="vary-out">
+              <div class="d2d-head"><span class="label mono">VARIATIONS</span><span class="small muted"><b>1 – 50</b> per batch</span></div>
+              <div class="vary-grid" data-set="art">
+                <img src="assets/examples/america-1.webp" alt="Variation: capybara" loading="lazy" />
+                <img src="assets/examples/america-2.webp" alt="Variation: tabby cat" loading="lazy" />
+                <img src="assets/examples/america-3.webp" alt="Variation: cow" loading="lazy" />
+                <img src="assets/examples/america-4.webp" alt="Variation: golden dog" loading="lazy" />
+              </div>
+              <div class="vary-grid" data-set="text" hidden>
+                <img src="assets/examples/america-t1.webp" alt="Text variation: Florida" loading="lazy" />
+                <img src="assets/examples/america-t2.webp" alt="Text variation: Texas" loading="lazy" />
+                <img src="assets/examples/america-t3.webp" alt="Text variation: New York" loading="lazy" />
+                <img src="assets/examples/america-t4.webp" alt="Text variation: California" loading="lazy" />
+              </div>
+            </div>
+          </div>
+        </div>
+
         <!-- Pixel to Pixel -->
-        <div class="mode" data-panel="p2p">
+        <div class="mode reveal" id="tool-p2p" data-panel="p2p">
           <div class="mode-head">
             <h3>Pixel to Pixel · Single-Card Regenerate</h3>
             <p>Turn a small, blurry capture into a crisp, faithful rebuild. Not happy with one result? Regenerate that single card without restarting the batch.</p>
@@ -310,6 +218,89 @@
             <input type="range" min="0" max="100" value="50" aria-label="Compare before and after" id="cmpRange" />
           </div>
           <p class="footnote center">Drag to compare. Left: 322 px screenshot · Right: LOPOD rebuild.</p>
+        </div>
+
+        <!-- Style × Niche -->
+        <div class="mode reveal" id="tool-style" data-panel="style">
+          <div class="mode-head">
+            <h3>Style × Niche Generator</h3>
+            <p>Give it a look you love and a niche that sells. LOPOD keeps your niche's message and dresses it in the style — in bulk, up to 50 × 50.</p>
+          </div>
+          <div class="fuse" id="fuse">
+            <div class="fuse-in">
+              <figure><span class="label mono">ART STYLE</span><img data-slot="style" src="assets/examples/sn1-style.webp" alt="ART STYLE" loading="lazy" /></figure>
+              <span class="fuse-plus" aria-hidden="true">+</span>
+              <figure><span class="label mono">NICHE</span><img data-slot="niche" src="assets/examples/sn1-niche.webp" alt="NICHE" loading="lazy" /></figure>
+            </div>
+            <div class="flow-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+            <div class="fuse-out">
+              <figure><span class="label mono">RESULT</span><img data-slot="result" src="assets/examples/sn1-result.webp" alt="RESULT" loading="lazy" /></figure>
+              <p class="small muted">Your niche, in their style.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Best Seller Synthesizer -->
+        <div class="mode reveal" id="tool-bestseller" data-panel="bestseller">
+          <div class="mode-head">
+            <h3>Best Seller Synthesizer</h3>
+            <p>Add up to 5 top-selling competitor designs from your niche. LOPOD studies what makes each one work — and what holds it back — then synthesizes an upgraded, original design that beats them all.</p>
+          </div>
+          <div class="synth">
+            <div class="synth-col">
+              <span class="label mono">1 · UP TO 5 BEST SELLERS</span>
+              <div class="bs-stack">
+                <div class="bs"><span>#1</span></div><div class="bs"><span>#2</span></div><div class="bs"><span>#3</span></div><div class="bs"><span>#4</span></div><div class="bs"><span>#5</span></div>
+              </div>
+              <p class="footnote">Screenshots from Amazon's best sellers in your niche.</p>
+            </div>
+            <div class="synth-col">
+              <span class="label mono">2 · STRENGTHS &amp; FLAWS REPORT</span>
+              <ul class="report">
+                <li class="good">Bold, readable headline at thumbnail size</li>
+                <li class="good">Warm vintage palette that pops on black</li>
+                <li class="good">Clear, giftable message</li>
+                <li class="bad">Flat composition, no focal art</li>
+                <li class="bad">Weak hierarchy on the last line</li>
+                <li class="bad">Overused font — looks like the rest</li>
+              </ul>
+            </div>
+            <div class="synth-col">
+              <span class="label mono">3 · UPGRADED ORIGINAL</span>
+              <div class="synth-out">
+                <div class="ex-img tall"><img src="assets/examples/style-niche-result.webp" alt="Example of an upgraded original design" loading="lazy" /></div>
+              </div>
+              <p class="footnote">Keeps the strengths, fixes the flaws. Pick colour, shape and 1 – 10 designs per run.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Etsy Style -->
+        <div class="mode reveal" id="tool-etsy" data-panel="etsy">
+          <div class="mode-head">
+            <h3>Etsy Style</h3>
+            <p>Capture the aesthetic of a winning Etsy shop — from up to 5 images or a trending style name — and apply it to your own subject and exact quote.</p>
+          </div>
+          <div class="recipe">
+            <div class="recipe-card">
+              <span class="label mono">TRENDING AESTHETIC</span>
+              <div class="chip-row" id="etsyChips">
+                <button class="chip on">Retro Wildlife</button><button class="chip">Vintage Bootleg</button><button class="chip">Coquette Watercolor</button><button class="chip">Faux Embroidery</button><button class="chip">Boho Botanical</button><button class="chip">Groovy Checkerboard</button><button class="chip">Western Stamp</button>
+              </div>
+            </div>
+            <div class="recipe-op" aria-hidden="true">+</div>
+            <div class="recipe-card">
+              <span class="label mono">YOUR SUBJECT</span>
+              <p class="recipe-val">Highland cow wearing sunglasses</p>
+              <span class="label mono">EXACT QUOTE</span>
+              <p class="recipe-val mono">EASILY DISTRACTED BY COWS</p>
+            </div>
+            <div class="recipe-op" aria-hidden="true">=</div>
+            <div class="recipe-card recipe-out">
+              <span class="label mono">YOU GET</span>
+              <p class="recipe-val"><b id="etsyOut">Retro Wildlife</b> designs of your highland cow — 1 to 20 at once, colours matched to the style, kept to yours, or custom.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -655,6 +646,6 @@
   <a class="wa-float" href="#" data-link="whatsapp" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp" title="Chat with us on WhatsApp"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.2 20.8l1.3-4.6A8.9 8.9 0 1 1 8 19.6z"/><path d="M9 8.2c-.7.5-1 1.300-.8 2.200.6 2.700 2.700 4.800 5.400 5.400.9.2 1.700-.1 2.200-.8l.3-.6-2-1.300-.9.8c-1-.5-1.900-1.400-2.400-2.400l.8-.9-1.300-2.700z" fill="currentColor" stroke="none"/></svg><span class="wa-dot" aria-hidden="true"></span></a>
 
   <div class="toast" id="toast" role="status"></div>
-  <script src="script.js?v=20261224b"></script>
+  <script src="script.js?v=20261224c"></script>
 </body>
 </html>

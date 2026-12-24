@@ -405,8 +405,8 @@ textarea#orderMsg {
 }
 .mode-tabs button:hover { color: var(--text); border-color: var(--accent); }
 .mode-tabs button.on { background: var(--accent); border-color: var(--accent); color: #fff; box-shadow: 0 10px 30px -12px var(--glow); }
-.mode, .lpanel { display: none; }
-.mode.on, .lpanel.on { display: block; animation: panelIn .45s var(--ease); }
+.lpanel { display: none; }
+.lpanel.on { display: block; animation: panelIn .45s var(--ease); }
 @keyframes panelIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 .mode { background: var(--surface); border: 1px solid var(--border); border-radius: 24px; padding: 32px; }
 .mode-head { max-width: 760px; margin-bottom: 26px; }
@@ -731,3 +731,5 @@ bdi { unicode-bidi: isolate; direction: ltr; }
 @media (prefers-reduced-motion: reduce) { .wa-dot::after { animation: none; opacity: 0; } }
 .bg-half.before { background: #17181c; }
 .bg-half.after { background-color: #1a1d25; background-image: linear-gradient(45deg, #2a2e39 25%, transparent 25%), linear-gradient(-45deg, #2a2e39 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #2a2e39 75%), linear-gradient(-45deg, transparent 75%, #2a2e39 75%); }
+.mode + .mode { margin-top: 28px; }
+.mode { scroll-margin-top: 96px; }

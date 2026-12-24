@@ -118,7 +118,6 @@ function tabs(tabsSel, btnAttr, panelSel, panelAttr) {
     });
   });
 }
-tabs('#modeTabs', 'mode', '.mode', 'panel');
 
 // Generate Variations: vary the artwork or the text
 (() => {
