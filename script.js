@@ -30,16 +30,23 @@ const T = AR ? {
 /* ---------- Designs (from LOPOD sellers) ---------- */
 const DESIGNS = [
   ['kayak-fishing', 'dark', 'I like kayak fishing and maybe 3 people'],
+  ['be-kind', 'full', 'In a world where you can be anything, be kind'],
   ['cats-books', 'dark', 'I pet cats, I read books and I know things'],
   ['wife-mom-tennis', 'dark', 'Wife. Mom. Tennis. Legend.'],
+  ['black-cat-no', 'full', 'Black cat saying no'],
   ['not-in-the-mood', 'dark', 'Not in the mood'],
   ['genx-hose-water', 'light', 'Gen X raised on hose water & neglect'],
+  ['traps-at-dawn', 'full', 'I set the traps at dawn'],
   ['cruise-squad', 'dark', 'Cruise squad 2026'],
   ['tennis-grandpa', 'dark', 'Tennis grandpa'],
+  ['walleye-warrior', 'full', 'Walleye in a warrior helmet'],
   ['wild-about-reading', 'light', 'Wild about reading'],
   ['stroke-weird-things', 'dark', 'Stroke — I do weird things'],
+  ['admin-assistant', 'full', 'Admin assistant'],
   ['recycled-teenager', 'dark', 'Recycled teenager'],
+  ['its-science-bruh', 'full', 'It\'s science: BrUH'],
   ['i-have-potential', 'dark', 'I have potential'],
+  ['court-reporter', 'full', 'Best. Court reporter. Ever.'],
   ['genx-no-evidence', 'dark', 'Gen X — lots of memories, no evidence']
 ];
 const designMeta = Object.fromEntries(DESIGNS.map(d => [d[0], d]));
@@ -47,7 +54,7 @@ const src = n => `${BASE}assets/designs/${n}.webp`;
 
 function tileHTML(n, extra = '', lazy = true) {
   const d = designMeta[n] || [n, 'dark', ''];
-  return `<div class="tile ${d[1] === 'light' ? 'light' : ''} ${extra}"><img src="${src(n)}" alt="${d[2]} — ${T.design}" loading="${lazy ? 'lazy' : 'eager'}" width="320" height="320"></div>`;
+  return `<div class="tile ${d[1] === 'dark' ? '' : d[1]} ${extra}"><img src="${src(n)}" alt="${d[2]} — ${T.design}" loading="${lazy ? 'lazy' : 'eager'}" width="320" height="320"></div>`;
 }
 
 function fillMarquee(id, list) {

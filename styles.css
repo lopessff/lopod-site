@@ -161,7 +161,7 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 
 /* ---------- Marquee ---------- */
 .marquee { overflow: hidden; margin-top: 56px; mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
-.marquee-track { display: flex; gap: 16px; width: max-content; animation: scroll 60s linear infinite; }
+.marquee-track { display: flex; gap: 16px; width: max-content; animation: scroll 95s linear infinite; }
 .marquee:hover .marquee-track { animation-play-state: paused; }
 .marquee-reverse .marquee-track { animation-direction: reverse; }
 @keyframes scroll { to { transform: translateX(-50%); } }
@@ -171,6 +171,7 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
   background: #121419; border: 1px solid var(--border); display: grid; place-items: center; overflow: hidden;
 }
 .tile.light { background: #F4F1EA; }
+.tile.full { padding: 0; }
 .tile img { width: 100%; height: 100%; object-fit: contain; transition: transform .4s var(--ease); }
 .tile:hover img { transform: scale(1.06); }
 
