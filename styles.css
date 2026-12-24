@@ -716,3 +716,5 @@ bdi { unicode-bidi: isolate; direction: ltr; }
   .fuse { grid-template-columns: 1fr; justify-items: center; }
   .fuse-in { gap: 10px; } .fuse-in img { width: 100%; } .fuse-in figure { flex: 1; min-width: 0; }
 }
+.vary-grid[hidden] { display: none; }
+.vary-grid { animation: panelIn .35s var(--ease); }

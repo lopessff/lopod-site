@@ -231,9 +231,9 @@
           <div class="mode-head">
             <h3>Generate Variations</h3>
             <p>تصميم رابح واحد يدخل، وسلسلة كاملة من الأفكار الجديدة تخرج — من 1 إلى 50 في كل دفعة. احتفظ بالنص وغيّر الرسمة، أو غيّر النص، أو الاثنين معًا.</p>
-            <div class="chip-row"><span class="chip">Vary Text: OFF</span><span class="chip on-chip">Vary Artwork: ON</span><span class="chip">+ أضف أفكارك</span></div>
+            <div class="chip-row"><button type="button" class="chip" data-vary="text" aria-pressed="false">Vary Text: <b>OFF</b></button><button type="button" class="chip on" data-vary="art" aria-pressed="true">Vary Artwork: <b>ON</b></button><span class="chip">+ أضف أفكارك</span></div>
           </div>
-          <div class="vary">
+          <div class="vary" id="vary">
             <div class="vary-base">
               <span class="label mono">تصميمك الأساسي</span>
               <img src="../assets/examples/america-base.webp" alt="التصميم الأساسي: راكون يحمل علمًا وهوت دوغ" loading="lazy" />
@@ -241,11 +241,17 @@
             </div>
             <div class="vary-out">
               <div class="d2d-head"><span class="label mono">النسخ</span><span class="small muted"><b>من 1 إلى 50</b> في كل دفعة</span></div>
-              <div class="vary-grid">
+              <div class="vary-grid" data-set="art">
                 <img src="../assets/examples/america-1.webp" alt="نسخة: كابيبارا" loading="lazy" />
                 <img src="../assets/examples/america-2.webp" alt="نسخة: قط" loading="lazy" />
                 <img src="../assets/examples/america-3.webp" alt="نسخة: بقرة" loading="lazy" />
                 <img src="../assets/examples/america-4.webp" alt="نسخة: كلب ذهبي" loading="lazy" />
+              </div>
+              <div class="vary-grid" data-set="text" hidden>
+                <img src="../assets/examples/america-t1.webp" alt="نسخة بنص مختلف 1" loading="lazy" />
+                <img src="../assets/examples/america-t2.webp" alt="نسخة بنص مختلف 2" loading="lazy" />
+                <img src="../assets/examples/america-t3.webp" alt="نسخة بنص مختلف 3" loading="lazy" />
+                <img src="../assets/examples/america-t4.webp" alt="نسخة بنص مختلف 4" loading="lazy" />
               </div>
             </div>
           </div>

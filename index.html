@@ -231,9 +231,9 @@
           <div class="mode-head">
             <h3>Generate Variations</h3>
             <p>One winning design in, a whole run of fresh concepts out — 1 to 50 per batch. Keep the text and vary the artwork, vary the text, or both.</p>
-            <div class="chip-row"><span class="chip">Vary Text: OFF</span><span class="chip on-chip">Vary Artwork: ON</span><span class="chip">+ Add your ideas</span></div>
+            <div class="chip-row"><button type="button" class="chip" data-vary="text" aria-pressed="false">Vary Text: <b>OFF</b></button><button type="button" class="chip on" data-vary="art" aria-pressed="true">Vary Artwork: <b>ON</b></button><span class="chip">+ Add your ideas</span></div>
           </div>
-          <div class="vary">
+          <div class="vary" id="vary">
             <div class="vary-base">
               <span class="label mono">YOUR BASE DESIGN</span>
               <img src="assets/examples/america-base.webp" alt="Base design: raccoon with a flag and a hot dog" loading="lazy" />
@@ -241,11 +241,17 @@
             </div>
             <div class="vary-out">
               <div class="d2d-head"><span class="label mono">VARIATIONS</span><span class="small muted"><b>1 – 50</b> per batch</span></div>
-              <div class="vary-grid">
+              <div class="vary-grid" data-set="art">
                 <img src="assets/examples/america-1.webp" alt="Variation: capybara" loading="lazy" />
                 <img src="assets/examples/america-2.webp" alt="Variation: tabby cat" loading="lazy" />
                 <img src="assets/examples/america-3.webp" alt="Variation: cow" loading="lazy" />
                 <img src="assets/examples/america-4.webp" alt="Variation: golden dog" loading="lazy" />
+              </div>
+              <div class="vary-grid" data-set="text" hidden>
+                <img src="assets/examples/america-t1.webp" alt="Text variation 1" loading="lazy" />
+                <img src="assets/examples/america-t2.webp" alt="Text variation 2" loading="lazy" />
+                <img src="assets/examples/america-t3.webp" alt="Text variation 3" loading="lazy" />
+                <img src="assets/examples/america-t4.webp" alt="Text variation 4" loading="lazy" />
               </div>
             </div>
           </div>

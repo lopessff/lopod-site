@@ -112,6 +112,22 @@ function tabs(tabsSel, btnAttr, panelSel, panelAttr) {
 }
 tabs('#modeTabs', 'mode', '.mode', 'panel');
 
+// Generate Variations: vary the artwork or the text
+(() => {
+  const box = document.getElementById('vary');
+  if (!box) return;
+  const chips = [...document.querySelectorAll('[data-vary]')];
+  chips.forEach((chip) => chip.addEventListener('click', () => {
+    const on = chip.classList.contains('on') ? chips.find((c) => c !== chip) : chip;
+    chips.forEach((c) => {
+      c.classList.toggle('on', c === on);
+      c.setAttribute('aria-pressed', String(c === on));
+      c.querySelector('b').textContent = c === on ? 'ON' : 'OFF';
+    });
+    box.querySelectorAll('.vary-grid').forEach((g) => { g.hidden = g.dataset.set !== on.dataset.vary; });
+  }));
+})();
+
 // Style × Niche: switch between real examples
 (() => {
   const box = document.getElementById('fuse');
