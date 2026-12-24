@@ -685,7 +685,8 @@ bdi { unicode-bidi: isolate; direction: ltr; }
 .vary-gen { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); font-weight: 700; }
 .vary-gen svg { color: var(--accent); }
 .vary-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
-.vary-grid img { aspect-ratio: 4 / 5; background: #000; transition: transform .25s var(--ease), border-color .2s; }
+.vary img { aspect-ratio: 4 / 5; object-fit: cover; }
+.vary-grid img { background: #000; transition: transform .25s var(--ease), border-color .2s; }
 .vary-grid img:hover { transform: scale(1.04); border-color: var(--accent); }
 [dir="rtl"] .vary-gen svg { transform: scaleX(-1); }
 @media (max-width: 760px) {
