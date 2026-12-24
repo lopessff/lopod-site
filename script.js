@@ -151,17 +151,6 @@ function tabs(tabsSel, btnAttr, panelSel, panelAttr) {
 })();
 tabs('#listTabs', 'l', '.lpanel', 'lpanel');
 
-/* ---------- Etsy aesthetic chips ---------- */
-(() => {
-  const wrap = document.getElementById('etsyChips'); const out = document.getElementById('etsyOut');
-  if (!wrap) return;
-  wrap.addEventListener('click', e => {
-    const b = e.target.closest('button'); if (!b) return;
-    wrap.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
-    out.textContent = b.textContent;
-  });
-})();
-
 /* ---------- Before / after slider ---------- */
 (() => {
   const box = document.getElementById('compare'); const r = document.getElementById('cmpRange');

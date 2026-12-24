@@ -20,7 +20,8 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;500;600;700;800&family=Noto+Kufi+Arabic:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="alternate" hreflang="en" href="index.html" />
   <link rel="alternate" hreflang="ar" href="ar/index.html" />
-  <link rel="stylesheet" href="styles.css?v=20261224c" />
+  <link rel="stylesheet" href="styles.css?v=20261224d" />
+  <link rel="stylesheet" href="studio.css?v=20261224d" />
   <script>
     (function () {
       var t = null;
@@ -67,10 +68,12 @@
     <!-- ============ HERO ============ -->
     <section class="hero">
       <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-spot" aria-hidden="true"></div>
+      <div class="hero-float" aria-hidden="true"><span class="hf hf1" data-depth="26"><img src="assets/designs/be-kind.webp" alt="" /></span><span class="hf hf2" data-depth="44"><img src="assets/designs/black-cat-no.webp" alt="" /></span><span class="hf hf3" data-depth="34"><img src="assets/designs/traps-at-dawn.webp" alt="" /></span></div>
       <div class="container hero-inner">
         <span class="eyebrow reveal"><span class="dot"></span>For print-on-demand sellers</span>
         <h1 class="display reveal">Create smarter.<br />Sell <span class="accent">better</span><span class="accent-dot">.</span></h1>
-        <p class="lead reveal">From a winning product link to an original, print-ready design with SEO — and straight into your store. One Windows studio for Merch by Amazon, TeePublic, Redbubble and Etsy.</p>
+        <p class="lead reveal">From a winning product link to an original, print-ready design with SEO — and straight into your store. One desktop studio for Merch by Amazon, TeePublic, Redbubble and Etsy.</p>
         <div class="hero-ctas reveal">
           <a href="#download" class="btn btn-primary btn-lg">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M3 5.5 10.5 4.5v7H3zM11.5 4.4 21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.4z"/></svg>
@@ -98,8 +101,18 @@
             <div class="step-body">
               <h3>Paste the links that already sell</h3>
               <p>Drop product links from Amazon, TeePublic, Redbubble or Etsy — or import a spreadsheet of up to 100. LOPOD takes it from there automatically. No manual screenshots.</p>
-              <div class="chip-row">
-                <span class="chip mono">amazon.com/dp/B0…</span><span class="chip mono">teepublic.com/t-shirt/…</span><span class="chip mono">redbubble.com/i/…</span><span class="chip mono">etsy.com/listing/…</span><span class="chip mono">links.xlsx</span>
+              <div class="capture" data-play>
+                <div class="cap-in">
+                  <div class="cap-bar"><span class="label mono">PRODUCT LINKS</span><span class="cap-count mono"><b data-count>0</b>/5</span></div>
+                  <ul class="cap-list"><li><img src="assets/platforms/teepublic.png" alt="teepublic" /><bdi class="mono">teepublic.com/t-shirt/tower-power</bdi><i aria-hidden="true">✓</i></li><li><img src="assets/platforms/merch-by-amazon.png" alt="merch-by-amazon" /><bdi class="mono">amazon.com/dp/B0…/traps-at-dawn</bdi><i aria-hidden="true">✓</i></li><li><img src="assets/platforms/redbubble.png" alt="redbubble" /><bdi class="mono">redbubble.com/i/t-shirt/data-driven</bdi><i aria-hidden="true">✓</i></li><li><img src="assets/platforms/etsy.png" alt="etsy" /><bdi class="mono">etsy.com/listing/…/retro-science</bdi><i aria-hidden="true">✓</i></li><li><img src="assets/platforms/teepublic.png" alt="teepublic" /><bdi class="mono">teepublic.com/t-shirt/its-science</bdi><i aria-hidden="true">✓</i></li></ul>
+                  <div class="cap-foot"><span class="small muted">Works with a pasted list, .xlsx or .csv</span><button type="button" class="replay" data-replay><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.600-5.900L4 8.500"/><path d="M4 3.500v5h5"/></svg>Replay</button></div>
+                </div>
+                <div class="cap-out">
+                  <div class="cap-bar"><span class="label mono">CAPTURED DESIGNS</span></div>
+                  <div class="cap-grid"><span class="cap-tile"><img src="assets/examples/d2d/1-before.webp" alt="" loading="lazy" /></span><span class="cap-tile"><img src="assets/examples/d2d/2-before.webp" alt="" loading="lazy" /></span><span class="cap-tile"><img src="assets/examples/d2d/3-before.webp" alt="" loading="lazy" /></span><span class="cap-tile"><img src="assets/examples/d2d/4-before.webp" alt="" loading="lazy" /></span><span class="cap-tile"><img src="assets/examples/d2d/5-before.webp" alt="" loading="lazy" /></span></div>
+                  <div class="cap-prog"><i></i></div>
+                  <p class="cap-done">✓ 5 designs ready — zero screenshots</p>
+                </div>
               </div>
             </div>
           </article>
@@ -242,65 +255,43 @@
 
         <!-- Best Seller Synthesizer -->
         <div class="mode reveal" id="tool-bestseller" data-panel="bestseller">
-          <div class="mode-head">
-            <h3>Best Seller Synthesizer</h3>
-            <p>Add up to 5 top-selling competitor designs from your niche. LOPOD studies what makes each one work — and what holds it back — then synthesizes an upgraded, original design that beats them all.</p>
-          </div>
-          <div class="synth">
-            <div class="synth-col">
-              <span class="label mono">1 · UP TO 5 BEST SELLERS</span>
-              <div class="bs-stack">
-                <div class="bs"><span>#1</span></div><div class="bs"><span>#2</span></div><div class="bs"><span>#3</span></div><div class="bs"><span>#4</span></div><div class="bs"><span>#5</span></div>
-              </div>
-              <p class="footnote">Screenshots from Amazon's best sellers in your niche.</p>
+          <div class="mode-head"><h3>Best Seller Synthesizer</h3><p>Add up to 5 best sellers from your niche. LOPOD reads what makes them work and what holds them back, then turns it into upgraded blueprints and draws each one for you.</p></div>
+          <div class="synth2" data-play>
+            <div class="sy-a">
+              <span class="label mono">1 · YOUR 5 BEST SELLERS</span>
+              <div class="bs2-fan"><span class="bs2"><img src="assets/designs/kayak-fishing.webp" alt="" loading="lazy" /><em class="mono">#1</em></span><span class="bs2"><img src="assets/designs/cats-books.webp" alt="" loading="lazy" /><em class="mono">#2</em></span><span class="bs2"><img src="assets/designs/traps-at-dawn.webp" alt="" loading="lazy" /><em class="mono">#3</em></span><span class="bs2"><img src="assets/designs/cruise-squad.webp" alt="" loading="lazy" /><em class="mono">#4</em></span><span class="bs2"><img src="assets/designs/wife-mom-tennis.webp" alt="" loading="lazy" /><em class="mono">#5</em></span><span class="bs2-scan" aria-hidden="true"></span></div>
+              <p class="sy-status small muted"><span class="pulse"></span>Reading style, palette, type and layout…</p>
             </div>
-            <div class="synth-col">
-              <span class="label mono">2 · STRENGTHS &amp; FLAWS REPORT</span>
-              <ul class="report">
-                <li class="good">Bold, readable headline at thumbnail size</li>
-                <li class="good">Warm vintage palette that pops on black</li>
-                <li class="good">Clear, giftable message</li>
-                <li class="bad">Flat composition, no focal art</li>
-                <li class="bad">Weak hierarchy on the last line</li>
-                <li class="bad">Overused font — looks like the rest</li>
-              </ul>
+            <div class="sy-b">
+              <span class="label mono">2 · REVERSE-ENGINEERING REPORT</span>
+              <div class="sy-pal"><span>Shared palette</span><div><i style="background:#f3762b"></i><i style="background:#e5ae3d"></i><i style="background:#f1dba8"></i><i style="background:#71b8b4"></i><i style="background:#d35226"></i></div></div>
+              <h4>What sells</h4><ul class="report"><li class="good">Big headline, readable at thumbnail size</li><li class="good">Warm retro colours that pop on black</li><li class="good">One clear focal scene</li></ul>
+              <h4>What holds them back</h4><ul class="report"><li class="bad">Fine details get lost when small</li><li class="bad">Last line is too weak</li><li class="bad">Same sunset badge as everyone else</li></ul>
             </div>
-            <div class="synth-col">
-              <span class="label mono">3 · UPGRADED ORIGINAL</span>
-              <div class="synth-out">
-                <div class="ex-img tall"><img src="assets/examples/style-niche-result.webp" alt="Example of an upgraded original design" loading="lazy" /></div>
-              </div>
-              <p class="footnote">Keeps the strengths, fixes the flaws. Pick colour, shape and 1 – 10 designs per run.</p>
+            <div class="sy-c">
+              <span class="label mono">3 · UPGRADED BLUEPRINTS</span>
+              <div class="bp-stack" data-bp="Blueprint"><div class="bp"><div class="bp-top"><strong>Blueprint <b data-bpn>1</b></strong><span class="mono">4500×5400</span></div><dl><div><dt>Subject</dt><dd>New focal pose, same niche</dd></div><div><dt>Style</dt><dd>Vintage print, limited inks</dd></div><div><dt>Layout</dt><dd>Bolder last line, no badge</dd></div><div><dt>Text</dt><dd>Your slogan, word for word</dd></div></dl></div></div>
+              <div class="bp-count"><span class="small">How many originals?</span><div class="seg2" id="bpCount"><button type="button">1</button><button type="button" class="on">3</button><button type="button">5</button><button type="button">10</button></div></div>
             </div>
           </div>
+          <div class="sy-foot"><p class="footnote">Sample report. In LOPOD you add up to 5 images, pick colour and shape, and get 1 – 10 designs per run.</p><button type="button" class="replay" data-replay="bestseller"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.600-5.900L4 8.500"/><path d="M4 3.500v5h5"/></svg>Replay</button></div>
         </div>
 
         <!-- Etsy Style -->
         <div class="mode reveal" id="tool-etsy" data-panel="etsy">
-          <div class="mode-head">
-            <h3>Etsy Style</h3>
-            <p>Capture the aesthetic of a winning Etsy shop — from up to 5 images or a trending style name — and apply it to your own subject and exact quote.</p>
-          </div>
-          <div class="recipe">
-            <div class="recipe-card">
-              <span class="label mono">TRENDING AESTHETIC</span>
-              <div class="chip-row" id="etsyChips">
-                <button class="chip on">Retro Wildlife</button><button class="chip">Vintage Bootleg</button><button class="chip">Coquette Watercolor</button><button class="chip">Faux Embroidery</button><button class="chip">Boho Botanical</button><button class="chip">Groovy Checkerboard</button><button class="chip">Western Stamp</button>
-              </div>
+          <div class="mode-head"><h3>Etsy Style</h3><p>Pick a trending Etsy aesthetic, type your own quote and watch the look change. LOPOD applies it to your subject and your exact words.</p></div>
+          <div class="etsy2" id="etsy2">
+            <div class="etsy-ctrl">
+              <div><span class="label mono">1 · PICK THE AESTHETIC</span><div class="ety-list"><button type="button" class="ety on" data-sty="wild"><span class="ety-dot s-wild"><i></i><i></i><i></i></span>Retro Wildlife</button><button type="button" class="ety" data-sty="boot"><span class="ety-dot s-boot"><i></i><i></i><i></i></span>Vintage Bootleg</button><button type="button" class="ety" data-sty="coq"><span class="ety-dot s-coq"><i></i><i></i><i></i></span>Coquette Watercolor</button><button type="button" class="ety" data-sty="emb"><span class="ety-dot s-emb"><i></i><i></i><i></i></span>Faux Embroidery</button><button type="button" class="ety" data-sty="boho"><span class="ety-dot s-boho"><i></i><i></i><i></i></span>Boho Botanical</button><button type="button" class="ety" data-sty="groovy"><span class="ety-dot s-groovy"><i></i><i></i><i></i></span>Groovy Checkerboard</button><button type="button" class="ety" data-sty="west"><span class="ety-dot s-west"><i></i><i></i><i></i></span>Western Stamp</button></div><p class="small muted">or drop up to 5 images from a shop you like</p></div>
+              <div><label class="label mono" for="etsyQuote">2 · TYPE YOUR QUOTE</label><input id="etsyQuote" dir="auto" maxlength="42" value="EASILY DISTRACTED BY COWS" placeholder="Your quote" autocomplete="off" /></div>
+              <div><span class="label mono">3 · COLOURS</span><div class="seg2" id="etsyColors"><button type="button" class="on" data-cm="0">Match the style</button><button type="button" class="" data-cm="1">Keep my colours</button><button type="button" class="" data-cm="2">Custom</button></div><div class="etsy-custom" hidden><input type="color" value="#2425ff" aria-label="1" /><input type="color" value="#f2b84b" aria-label="2" /><input type="color" value="#f6ead2" aria-label="3" /></div></div>
             </div>
-            <div class="recipe-op" aria-hidden="true">+</div>
-            <div class="recipe-card">
-              <span class="label mono">YOUR SUBJECT</span>
-              <p class="recipe-val">Highland cow wearing sunglasses</p>
-              <span class="label mono">EXACT QUOTE</span>
-              <p class="recipe-val mono">EASILY DISTRACTED BY COWS</p>
-            </div>
-            <div class="recipe-op" aria-hidden="true">=</div>
-            <div class="recipe-card recipe-out">
-              <span class="label mono">YOU GET</span>
-              <p class="recipe-val"><b id="etsyOut">Retro Wildlife</b> designs of your highland cow — 1 to 20 at once, colours matched to the style, kept to yours, or custom.</p>
+            <div class="etsy-prev">
+              <span class="label mono">LIVE STYLE PREVIEW</span>
+              <div class="ep s-wild" id="etsyPrev" dir="ltr"><svg class="ep-cow" viewBox="0 0 200 170" aria-hidden="true"><g class="c-horn"><path d="M52 58C22 60 8 40 12 16c12 18 26 24 48 22z"/><path d="M148 58c30 2 44-18 40-42-12 18-26 24-48 22z"/></g><g class="c-ear"><ellipse cx="42" cy="76" rx="22" ry="11" transform="rotate(-14 42 76)"/><ellipse cx="158" cy="76" rx="22" ry="11" transform="rotate(14 158 76)"/></g><path class="c-head" d="M100 34c34 0 50 22 48 54-2 40-20 70-48 70s-46-30-48-70c-2-32 14-54 48-54z"/><path class="c-hair" d="M56 62c2-28 20-42 44-42s42 14 44 42c-8-6-12-8-18-6 0 8-4 14-10 16-2-8-6-10-10-10-2 8-6 14-12 16-2-10-4-12-8-14-4 6-8 8-14 8 0-8-2-12-6-14-4 0-6 2-10 4z"/><ellipse class="c-nose" cx="100" cy="132" rx="30" ry="20"/><g class="c-dark"><ellipse cx="90" cy="131" rx="4.500" ry="6"/><ellipse cx="110" cy="131" rx="4.500" ry="6"/><rect x="58" y="80" width="38" height="25" rx="10"/><rect x="104" y="80" width="38" height="25" rx="10"/><path d="M94 86h12v5H94z"/></g><path class="c-shine" d="M66 86l10 0-8 12zM112 86l10 0-8 12z"/></svg><p class="ep-text" id="etsyText" dir="auto">EASILY DISTRACTED BY COWS</p></div>
             </div>
           </div>
+          <p class="footnote">Quick preview of the look. In LOPOD the AI draws the full artwork in this style, 1 – 20 designs at once.</p>
         </div>
       </div>
     </section>
@@ -325,9 +316,18 @@
             <span class="chip">Eraser</span><span class="chip">Magic Wand</span><span class="chip">Restore brush</span><span class="chip">Live shirt colour</span>
           </div>
         </div>
-        <div class="bg-demo reveal">
-          <div class="bg-half before"><img src="assets/designs/genx-turned-out-fine.webp" alt="" /><span class="mono">ORIGINAL</span></div>
-          <div class="bg-half after"><img src="assets/designs/genx-turned-out-fine.webp" alt="Design with transparent background, print-ready" /><span class="mono">TRANSPARENT · 4500×5400</span></div>
+        <div class="press reveal" id="press">
+          <div class="press-stage" dir="ltr">
+            <span class="ruler rx mono">4500 px · 15 in</span><span class="ruler ry mono">5400 px · 18 in</span>
+            <div class="art on-bg"><div class="art-safe"></div><img id="pressArt" src="assets/designs/genx-turned-out-fine.webp" alt="Gen X" /></div>
+          </div>
+          <div class="press-ctrl">
+            <label class="sw"><input type="checkbox" id="pBg" /><i></i>Remove background</label>
+            <div class="pc"><span>Upscale</span><div class="seg2" id="pUp" dir="ltr"><button type="button">2×</button><button type="button">4×</button><button type="button" class="on">8×</button></div></div>
+            <div class="pc"><span>Print effect</span><div class="seg2" id="pFx"><button type="button" class="on" data-fx="none">None</button><button type="button" class="" data-fx="half">Halftone</button><button type="button" class="" data-fx="vint">Vintage</button></div></div>
+            <div class="pc"><span>Margin <b class="mono" id="pMarV" dir="ltr">150 px</b></span><input type="range" id="pMar" min="0" max="600" step="50" value="150" aria-label="Margin" /></div>
+          </div>
+          <div class="press-read mono" dir="ltr"><span id="pSrc">563×675</span><b>→</b><span class="ok">4500×5400 · 300 DPI · PNG</span></div>
         </div>
       </div>
     </section>
@@ -643,9 +643,17 @@
     </div>
   </div>
 
+  <dialog class="lb" id="lb" aria-label="Click to enlarge" data-hint="Click to enlarge">
+    <button type="button" class="lb-x" aria-label="Close">✕</button>
+    <button type="button" class="lb-n lb-prev" aria-label="Previous">‹</button>
+    <figure><img alt="" /><figcaption></figcaption></figure>
+    <button type="button" class="lb-n lb-next" aria-label="Next">›</button>
+  </dialog>
+
   <a class="wa-float" href="#" data-link="whatsapp" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp" title="Chat with us on WhatsApp"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.2 20.8l1.3-4.6A8.9 8.9 0 1 1 8 19.6z"/><path d="M9 8.2c-.7.5-1 1.300-.8 2.200.6 2.700 2.700 4.800 5.400 5.400.9.2 1.700-.1 2.200-.8l.3-.6-2-1.300-.9.8c-1-.5-1.900-1.400-2.400-2.400l.8-.9-1.300-2.700z" fill="currentColor" stroke="none"/></svg><span class="wa-dot" aria-hidden="true"></span></a>
 
   <div class="toast" id="toast" role="status"></div>
-  <script src="script.js?v=20261224c"></script>
+  <script src="script.js?v=20261224d"></script>
+  <script src="studio.js?v=20261224d"></script>
 </body>
 </html>
