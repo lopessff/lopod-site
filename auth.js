@@ -3,8 +3,8 @@
 (() => {
   const wrap = document.getElementById('authModal'); if (!wrap) return;
   const AR = document.documentElement.lang === 'ar', calm = matchMedia('(prefers-reduced-motion: reduce)').matches, card = wrap.querySelector('.auth-card'), id = i => document.getElementById(i);
-  const T = AR ? { ghost: 'YOUR NAME', by: 'من تصميم', back: 'مرحبًا بعودتك', code: 'رمزك', low: 'طباعة عند الطلب', tip: 'اكتب اسمك وشاهده يُطبع مباشرة', dice: 'شكل آخر', shy: 'لا أنظر إلى كلمة مرورك', lv: ['', 'ضعيفة', 'مقبولة', 'جيدة', 'قوية جدًا'], short: 'أكمل حتى 8 أحرف', tag: 'بريد صحيح' }
-    : { ghost: 'YOUR NAME', by: 'Designed by', back: 'Welcome back', code: 'Your code', low: 'Print on demand', tip: 'Type your name and watch it print', dice: 'Another style', shy: 'I’m not looking at your password', lv: ['', 'Weak', 'Okay', 'Good', 'Very strong'], short: 'Keep going to 8 characters', tag: 'Email looks good' };
+  const T = AR ? { ghost: 'YOUR NAME', by: 'من تصميم', back: 'مرحبًا بعودتك', code: 'رمزك', low: 'طباعة عند الطلب', tip: 'اكتب اسمك وشاهده يُطبع مباشرة', dice: 'شكل آخر', shy: 'لا أنظر إلى كلمة مرورك', lv: ['', 'ضعيفة', 'مقبولة', 'جيدة', 'قوية جدًا'], short: 'أكمل حتى 8 أحرف', tag: 'بريد صحيح', hi: 'أهلًا %، حسابك جاهز', hi0: 'حسابك جاهز' }
+    : { ghost: 'YOUR NAME', by: 'Designed by', back: 'Welcome back', code: 'Your code', low: 'Print on demand', tip: 'Type your name and watch it print', dice: 'Another style', shy: 'I’m not looking at your password', lv: ['', 'Weak', 'Okay', 'Good', 'Very strong'], short: 'Keep going to 8 characters', tag: 'Email looks good', hi: 'Welcome, %. You’re in.', hi0: 'You’re in.' };
   const LOOK = [['retro', 'black'], ['groovy', 'brown'], ['bold', 'navy'], ['west', 'asphalt']]; let look = 0;
 
   const form = document.createElement('div'); form.className = 'au-form'; const x = card.querySelector('.modal-x');
@@ -13,7 +13,8 @@
   st.innerHTML = `<div class="au-swing"><div class="au-shirt">
       <div class="au-face a"><img alt="" width="720" height="720"><div class="au-print"><small class="au-top"></small><div class="au-name"></div><small class="au-low">${T.low}</small></div><div class="au-tag"><em>✓</em>${T.tag}</div></div>
       <div class="au-face b"><img alt="" width="720" height="720"><svg viewBox="0 0 720 720"><path class="neck" d="M286 34Q352 52 434 32L446 74Q436 122 352 126Q276 122 262 74Z"/><path d="M266 40Q352 74 456 38" fill="none" stroke="rgba(255,255,255,.16)" stroke-width="2.500"/></svg><div class="au-print au-back"><span class="au-eyes">🙈</span><b>${T.shy}</b><div class="au-ink"><i></i><i></i><i></i><i></i></div><span class="au-lv"></span></div></div>
-    </div></div><div class="au-scan"></div><div class="au-box"><div><span>✓</span></div><i></i><i></i></div>
+    </div></div><div class="au-scan"></div><div class="bx-wrap"><div class="bx"><i class="bx-floor"></i><img class="bx-shirt" alt="">
+      ${['f', 'r', 'b', 'l'].map(k => `<div class="bx-s ${k}"><div class="bx-w">${k === 'f' ? `<div class="bx-label"><img src="${BASE}assets/brand/lopod-wordmark-light.png" alt=""><b></b><span></span><em>✓</em></div>` : ''}</div><div class="bx-flap"></div></div>`).join('')}<i class="bx-tape"></i></div></div><p class="bx-hi"></p>
     <div class="au-foot"><span>${T.tip}</span><button type="button" class="au-dice" tabindex="-1">🎲<span> ${T.dice}</span></button></div>`;
   card.classList.add('au'); card.append(st, form); card.append(x);
   const shirt = st.querySelector('.au-shirt'), name = st.querySelector('.au-name'), top = st.querySelector('.au-top'), tag = st.querySelector('.au-tag'), print = st.querySelector('.au-print'), pass = id('aPass');
@@ -59,8 +60,11 @@
   });
   wrap.addEventListener('lopod-auth', e => {
     const s = e.detail.state; st.classList.remove('busy', 'bad'); if (s === 'idle') return;
-    if (s === 'bad') void st.offsetWidth; if (s === 'done') shirt.classList.remove('back');
-    st.classList.add(s); if (s === 'done' && !calm) e.detail.wait = 2150;
+    if (s === 'bad') void st.offsetWidth; if (s === 'done') {
+      const n = e.detail.name; shirt.classList.remove('back'); if (n) { top.textContent = T.by; put(n); }
+      st.querySelector('.bx-label b').textContent = n || 'LOPOD'; st.querySelector('.bx-shirt').src = st.querySelector('.au-face.a > img').src; st.querySelector('.bx-hi').textContent = n ? T.hi.replace('%', n) : T.hi0;
+    }
+    st.classList.add(s); if (s === 'done' && !calm) e.detail.wait = 4300;
   });
   if (matchMedia('(hover: hover) and (pointer: fine)').matches && !calm) card.addEventListener('pointermove', e => { const r = st.getBoundingClientRect(), a = (e.clientX - r.left) / r.width - .5, b = (e.clientY - r.top) / r.height - .5; st.style.setProperty('--ry', Math.max(-1, Math.min(1, a)) * 22 + 'deg'); st.style.setProperty('--rx', Math.max(-1, Math.min(1, -b)) * 14 + 'deg'); st.style.setProperty('--mx', e.clientX - r.left + 'px'); st.style.setProperty('--my', e.clientY - r.top + 'px'); }, { passive: true });
   addEventListener('resize', () => wrap.classList.contains('open') && fit());

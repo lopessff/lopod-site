@@ -19,12 +19,12 @@ const T = AR ? {
   account: 'الحساب', faster: '× أسرع', min: 'د', sec: 'ث', copied: 'تم النسخ ✓',
   design: 'تصميم تيشيرت', onShirt: 'على تيشيرت', month: 'شهريًا',
   year: 'سنويًا',
-  msg: (plan, price, annual) => `مرحبًا LOPOD 👋\nأريد خطة ${plan} (${price}$ ${annual ? 'سنويًا، ترخيص 365 يومًا' : 'شهريًا، ترخيص 30 يومًا'}).\nبريدي الإلكتروني: \nمعرّف الجهاز (HWID): (انسخه من LOPOD ← Subscription)`
+  msg: (plan, price, annual) => `مرحبًا LOPOD 👋\nأريد خطة ${plan} (${price}$ ${annual ? 'سنويًا، ترخيص 365 يومًا' : 'شهريًا، ترخيص 30 يومًا'}).\nبريدي الإلكتروني: `
 } : {
   account: 'Account', faster: '× faster', min: 'min', sec: 's', copied: 'Copied ✓',
   design: 't-shirt design', onShirt: 'on a t-shirt', month: 'month',
   year: 'year',
-  msg: (plan, price, annual) => `Hello LOPOD 👋\nI want the ${plan} plan — ${annual ? `annual ($${price}/year, 365-day licence)` : `monthly ($${price}/month, 30-day licence)`}.\nMy email: \nMy Device ID (HWID): (copy it from LOPOD → Subscription)`
+  msg: (plan, price, annual) => `Hello LOPOD 👋\nI want the ${plan} plan — ${annual ? `annual ($${price}/year, 365-day licence)` : `monthly ($${price}/month, 30-day licence)`}.\nMy email: `
 };
 
 /* ---------- Designs (from LOPOD sellers) ---------- */
@@ -401,7 +401,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
   document.body.appendChild(wrap);
   const $ = (id) => document.getElementById(id);
   // auth.js draws the live shirt; it may hold the window open for a moment on success
-  const stage = (state) => { const d = { state, wait: 0 }; wrap.dispatchEvent(new CustomEvent('lopod-auth', { detail: d })); return new Promise((r) => setTimeout(r, d.wait)); };
+  const stage = (state) => { const d = { state, wait: 0, name: session?.user?.username || '' }; wrap.dispatchEvent(new CustomEvent('lopod-auth', { detail: d })); return new Promise((r) => setTimeout(r, d.wait)); };
   const msg = $('authMsg');
 
   function setMode(m) {
