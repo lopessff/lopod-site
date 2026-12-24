@@ -719,3 +719,13 @@ bdi { unicode-bidi: isolate; direction: ltr; }
 }
 .vary-grid[hidden] { display: none; }
 .vary-grid { animation: panelIn .35s var(--ease); }
+
+/* ---------- Floating WhatsApp button (bottom right on every language) ---------- */
+.wa-float { position: fixed; right: 22px; bottom: 22px; z-index: 60; width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; background: #12B954; color: #fff; box-shadow: 0 12px 30px -8px rgba(18, 185, 84, .7); transition: transform .2s var(--ease); }
+.wa-float:hover { transform: scale(1.08); }
+.wa-float:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.wa-dot { position: absolute; top: 0; right: 0; width: 15px; height: 15px; border-radius: 50%; background: #FF3B4E; border: 2px solid #fff; }
+.wa-dot::after { content: ''; position: absolute; inset: -2px; border-radius: 50%; background: #FF3B4E; animation: waPulse 1.8s ease-out infinite; z-index: -1; }
+@keyframes waPulse { from { transform: scale(1); opacity: .7; } to { transform: scale(2.4); opacity: 0; } }
+@media (max-width: 760px) { .wa-float { right: 16px; bottom: 16px; width: 54px; height: 54px; } }
+@media (prefers-reduced-motion: reduce) { .wa-dot::after { animation: none; opacity: 0; } }
