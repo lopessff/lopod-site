@@ -275,6 +275,7 @@ async function copy(text) {
     modal.classList.add('open'); modal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
     setTimeout(() => document.getElementById('sendWhatsapp').focus(), 50);
+    modal.dispatchEvent(new CustomEvent('lopod-order', { detail: { plan, annual } })); // order.js draws the ticket
   }
   function close() {
     modal.classList.remove('open'); modal.setAttribute('aria-hidden', 'true'); document.body.style.overflow = '';
