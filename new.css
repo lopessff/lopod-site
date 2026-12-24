@@ -43,3 +43,5 @@
 @media (max-width: 760px) { .lasso, .relay, .clog { padding: 20px; } .ngrid { grid-template-columns: 1fr; } .clog section { grid-template-columns: 1fr; gap: 10px; } .relay dt { font-size: 1.05rem; } }
 @media (prefers-reduced-motion: reduce) { .nv *, .nv, .nv::before, .relay-flow::after, .rf2 i { animation: none !important; } .nv-png::before { content: none; } .nv-pipe { background: var(--surface-2); } }
 .nav-links a { white-space: nowrap; } @media (max-width: 1180px) { .nav-links { gap: 18px; font-size: .88rem; } }
+.nv-seo span { flex: 0 0 var(--w); margin-inline-end: 8%; transform-origin: 0 50%; animation-name: nvGrow; } [dir="rtl"] .nv-seo span { transform-origin: 100% 50%; } @keyframes nvGrow { 0% { transform: scaleX(0); } 22%, 100% { transform: none; } }
+.nv-pipe { direction: ltr; }
