@@ -63,3 +63,5 @@ html:not([data-theme="dark"]) .od-go.wa { background-color: rgba(6, 116, 56, .84
 .od #copyMsg { background: none; border-color: transparent; color: var(--muted); font-size: .9rem; } .od #copyMsg:hover { color: var(--text); background: var(--surface-2); }
 @media (max-width: 820px) { .od .modal-actions { grid-template-columns: 1fr; } .od #copyMsg { padding-block: 6px; } .od .modal-actions::before { width: 92%; inset-inline-start: 4%; height: 80px; } .od .modal-actions::after { width: 92%; inset-inline-end: 4%; height: 84px; top: 74px; } }
 @media (prefers-reduced-motion: reduce) { .od .modal-actions::before, .od .modal-actions::after, .od-go::after { animation: none; } }
+@media (min-width: 460px) and (max-width: 820px) { .modal-card.od { max-width: 540px; } .od .modal-actions { grid-template-columns: 1fr 1fr; } .od .modal-actions::before, .od .modal-actions::after { width: 46%; height: 88px; top: -8px; } .od .modal-actions::before { inset-inline-start: 2%; } .od .modal-actions::after { inset-inline-end: 2%; } }
+@media (max-width: 820px) { .od-form { gap: 12px; padding-top: 16px; } }
