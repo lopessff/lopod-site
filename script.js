@@ -35,7 +35,7 @@ const DESIGNS = [
   ['wife-mom-tennis', 'dark', 'Wife. Mom. Tennis. Legend.'],
   ['black-cat-no', 'full', 'Black cat saying no'],
   ['not-in-the-mood', 'dark', 'Not in the mood'],
-  ['genx-hose-water', 'light', 'Gen X raised on hose water & neglect'],
+  ['genx-turned-out-fine', 'dark', 'Gen X — we drank from the hose and we turned out fine'],
   ['traps-at-dawn', 'full', 'I set the traps at dawn'],
   ['cruise-squad', 'dark', 'Cruise squad 2026'],
   ['tennis-grandpa', 'dark', 'Tennis grandpa'],
@@ -172,10 +172,10 @@ tabs('#listTabs', 'l', '.lpanel', 'lpanel');
 
 /* ---------- Shirt preview ---------- */
 (() => {
-  const stage = document.getElementById('shirtStage');
+  const photo = document.getElementById('shirtPhoto');
   const art = document.getElementById('shirtArt');
   const lib = document.getElementById('libGrid');
-  const picks = ['kayak-fishing', 'cats-books', 'wife-mom-tennis', 'not-in-the-mood', 'genx-hose-water', 'cruise-squad', 'tennis-grandpa', 'wild-about-reading'];
+  const picks = ['genx-turned-out-fine', 'kayak-fishing', 'cats-books', 'wife-mom-tennis', 'not-in-the-mood', 'cruise-squad', 'tennis-grandpa', 'wild-about-reading'];
   lib.innerHTML = picks.map((n, i) => `<button class="${designMeta[n][1] === 'light' ? 'light' : ''}${i === 0 ? ' on' : ''}" data-n="${n}" aria-label="${designMeta[n][2]}"><img src="${src(n)}" alt="" loading="lazy"></button>`).join('');
   lib.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
@@ -186,7 +186,7 @@ tabs('#listTabs', 'l', '.lpanel', 'lpanel');
   document.getElementById('swatches').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
     document.querySelectorAll('#swatches button').forEach(x => x.classList.toggle('on', x === b));
-    stage.style.setProperty('--shirt', getComputedStyle(b).getPropertyValue('--c'));
+    photo.src = `${BASE}assets/shirts/${b.dataset.shirt}.webp`;
   });
 })();
 

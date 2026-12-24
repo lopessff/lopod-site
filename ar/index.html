@@ -20,7 +20,7 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;500;600;700;800&family=Noto+Kufi+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="alternate" hreflang="en" href="../index.html" />
   <link rel="alternate" hreflang="ar" href="index.html" />
-  <link rel="stylesheet" href="../styles.css?v=20261224" />
+  <link rel="stylesheet" href="../styles.css?v=20261224b" />
   <script>
     (function () {
       var t = null;
@@ -108,7 +108,7 @@
             <div class="step-body">
               <h3>حوّلها إلى تصاميم أصلية جديدة</h3>
               <p>ستة أوضاع ذكاء اصطناعي تعيد الرسم والمزج والتحسين — ثم يزيل خط التجهيز الخلفية ويكبّر الصور ويضبطها على <bdi>4500×5400</bdi> بدقة 300 DPI.</p>
-              <div class="thumb-row" data-thumbs="cats-books,kayak-fishing,wife-mom-tennis,not-in-the-mood,genx-hose-water,cruise-squad"></div>
+              <div class="thumb-row" data-thumbs="cats-books,kayak-fishing,wife-mom-tennis,not-in-the-mood,genx-turned-out-fine,cruise-squad"></div>
             </div>
           </article>
           <article class="step reveal">
@@ -335,8 +335,8 @@
           </div>
         </div>
         <div class="bg-demo reveal">
-          <div class="bg-half before"><img src="../assets/designs/genx-hose-water.webp" alt="" /><span class="mono">الأصلي</span></div>
-          <div class="bg-half after"><img src="../assets/designs/genx-hose-water.webp" alt="تصميم بخلفية شفافة جاهز للطباعة" /><span class="mono">شفاف · <bdi>4500×5400</bdi></span></div>
+          <div class="bg-half before"><img src="../assets/designs/genx-turned-out-fine.webp" alt="" /><span class="mono">الأصلي</span></div>
+          <div class="bg-half after"><img src="../assets/designs/genx-turned-out-fine.webp" alt="تصميم بخلفية شفافة جاهز للطباعة" /><span class="mono">شفاف · <bdi>4500×5400</bdi></span></div>
         </div>
       </div>
     </section>
@@ -348,19 +348,19 @@
         <h2 class="h2 reveal">شاهده على القميص <span class="accent">قبل أن تنشره</span><span class="accent-dot">.</span></h2>
         <p class="sub reveal">نظّم كل نيش وكل متجر في مجلدات متاجر غير محدودة، وعاين التصميم على أي لون قميص، وصدّر الـ SEO بالجملة كملف ZIP. جرّبها:</p>
         <div class="demo reveal">
-          <div class="shirt-stage" id="shirtStage" style="--shirt:#111318">
-            <svg class="shirt" viewBox="0 0 400 440" aria-hidden="true"><path d="M128 20c14 18 40 28 72 28s58-10 72-28l92 40 32 92-62 26-14-30v276H80V148l-14 30-62-26 32-92z" /></svg>
-            <img id="shirtArt" src="../assets/designs/kayak-fishing.webp" alt="التصميم المختار على تيشيرت" />
+          <div class="shirt-stage" id="shirtStage">
+            <img class="shirt" id="shirtPhoto" src="../assets/shirts/black.webp" alt="" />
+            <img id="shirtArt" src="../assets/designs/genx-turned-out-fine.webp" alt="التصميم المختار على تيشيرت" />
           </div>
           <div class="demo-side">
             <span class="label mono">معاينة على</span>
             <div class="swatches" id="swatches">
-              <button style="--c:#111318" class="on" aria-label="أسود"></button>
-              <button style="--c:#1F2A44" aria-label="كحلي"></button>
-              <button style="--c:#4B5563" aria-label="رمادي فحمي"></button>
-              <button style="--c:#7C2D12" aria-label="بني"></button>
-              <button style="--c:#F2F2F2" aria-label="أبيض"></button>
-              <button style="--c:#F9A8D4" aria-label="وردي"></button>
+              <button data-shirt="black" style="--c:#141414" class="on" aria-label="أسود"></button>
+              <button data-shirt="navy" style="--c:#1c2b41" aria-label="كحلي"></button>
+              <button data-shirt="asphalt" style="--c:#4b545f" aria-label="رمادي فحمي"></button>
+              <button data-shirt="brown" style="--c:#47342b" aria-label="بني"></button>
+              <button data-shirt="white" style="--c:#e5e5e5" aria-label="أبيض"></button>
+              <button data-shirt="soft-pink" style="--c:#e9bac5" aria-label="وردي"></button>
             </div>
             <span class="label mono">مجلد المتجر · عام</span>
             <div class="lib-grid" id="libGrid"></div>
@@ -655,6 +655,6 @@
   <a class="wa-float" href="#" data-link="whatsapp" target="_blank" rel="noopener" aria-label="راسلنا على واتساب" title="راسلنا على واتساب"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.2 20.8l1.3-4.6A8.9 8.9 0 1 1 8 19.6z"/><path d="M9 8.2c-.7.5-1 1.300-.8 2.200.6 2.700 2.700 4.800 5.400 5.400.9.2 1.700-.1 2.200-.8l.3-.6-2-1.300-.9.8c-1-.5-1.900-1.400-2.400-2.400l.8-.9-1.300-2.700z" fill="currentColor" stroke="none"/></svg><span class="wa-dot" aria-hidden="true"></span></a>
 
   <div class="toast" id="toast" role="status"></div>
-  <script src="../script.js?v=20261224"></script>
+  <script src="../script.js?v=20261224b"></script>
 </body>
 </html>

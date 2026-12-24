@@ -223,8 +223,8 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 /* ---------- Shirt demo ---------- */
 .demo { display: grid; grid-template-columns: 1.1fr 1fr; gap: 32px; align-items: center; background: var(--surface); border: 1px solid var(--border); border-radius: 24px; padding: 32px; }
 .shirt-stage { position: relative; aspect-ratio: 1; border-radius: var(--radius); background: var(--surface-2); display: grid; place-items: center; overflow: hidden; }
-.shirt { position: absolute; width: 86%; height: 86%; fill: var(--shirt); transition: fill .35s; filter: drop-shadow(0 20px 30px rgba(0,0,0,.25)); }
-#shirtArt { position: relative; width: 36%; margin-top: 4%; transition: opacity .25s, transform .35s var(--ease); }
+.shirt { position: absolute; width: 94%; height: 94%; object-fit: contain; filter: drop-shadow(0 24px 34px rgba(0,0,0,.28)); }
+#shirtArt { position: relative; width: 42%; margin-top: -9%; transition: opacity .25s, transform .35s var(--ease); }
 #shirtArt.fade { opacity: 0; transform: scale(.96); }
 .demo-side .label { margin: 4px 0 12px; }
 .swatches { display: flex; gap: 10px; margin-bottom: 26px; }
@@ -729,3 +729,5 @@ bdi { unicode-bidi: isolate; direction: ltr; }
 @keyframes waPulse { from { transform: scale(1); opacity: .7; } to { transform: scale(2.4); opacity: 0; } }
 @media (max-width: 760px) { .wa-float { right: 16px; bottom: 16px; width: 54px; height: 54px; } }
 @media (prefers-reduced-motion: reduce) { .wa-dot::after { animation: none; opacity: 0; } }
+.bg-half.before { background: #17181c; }
+.bg-half.after { background-color: #1a1d25; background-image: linear-gradient(45deg, #2a2e39 25%, transparent 25%), linear-gradient(-45deg, #2a2e39 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #2a2e39 75%), linear-gradient(-45deg, transparent 75%, #2a2e39 75%); }
