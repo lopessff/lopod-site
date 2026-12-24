@@ -663,3 +663,16 @@ bdi { unicode-bidi: isolate; direction: ltr; }
 .install-steps .install-title{margin:0 0 8px;font-weight:800;font-size:14px}
 .install-steps ol{margin:0;padding-inline-start:20px;display:grid;gap:6px;font-size:13.5px;line-height:1.5;color:var(--muted)}
 .install-steps b{color:var(--text)}
+
+/* ---------- Design to Design: before / after pairs ---------- */
+.d2d-head { display: flex; justify-content: space-between; margin-bottom: 12px; }
+.d2d-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; margin-bottom: 32px; }
+.d2d-pair { display: flex; flex-direction: column; align-items: center; gap: 10px; min-width: 0; }
+.d2d-pair img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 16px; border: 1px solid var(--border); background: #101115; transition: transform .25s var(--ease); }
+.d2d-pair img:last-child { border-color: var(--accent); }
+.d2d-pair:hover img:last-child { transform: scale(1.04); }
+.d2d-arrow { color: var(--accent); flex-shrink: 0; }
+@media (max-width: 760px) {
+  .d2d-grid { grid-template-columns: repeat(5, 150px); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
+  .d2d-pair { scroll-snap-align: start; }
+}
