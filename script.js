@@ -64,7 +64,7 @@ function fillMarquee(id, list) {
   el.innerHTML = html + html; // duplicated for a seamless loop
   el.querySelectorAll('.tile:nth-child(n+' + (list.length + 1) + ')').forEach(t => t.setAttribute('aria-hidden', 'true'));
 }
-const STRIP = DESIGNS.filter(d => d[0] !== 'genx-hose-water');
+const STRIP = DESIGNS.filter(d => d[1] !== 'light'); // light-background designs stay out of the moving strip
 fillMarquee('designMarquee', STRIP);
 fillMarquee('designMarquee2', [...STRIP].reverse());
 
