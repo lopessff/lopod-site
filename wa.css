@@ -1,0 +1,20 @@
+/* ==========================================================
+   WhatsApp button: liquid, leans to the mouse, prints a shirt
+   ========================================================== */
+.wa-live { background: none !important; box-shadow: none; }
+.wa-live:hover { transform: none; }
+.wa-live .wa-ink { position: absolute; inset: -42px; width: calc(100% + 84px); height: calc(100% + 84px); overflow: visible; pointer-events: none; filter: drop-shadow(0 12px 16px rgba(18, 185, 84, .42)); }
+.wa-live .wa-drop { fill: #12B954; }
+.wa-live > svg:not(.wa-ink) { position: relative; transition: opacity .25s, transform .45s var(--ease); }
+.wa-live.shirt > svg:not(.wa-ink) { opacity: 0; transform: scale(.3) rotate(-50deg); }
+.wa-live .wa-dot { transition: opacity .2s, scale .3s; } .wa-live.shirt .wa-dot { opacity: 0; scale: 0; }
+.wa-print { position: absolute; left: 50%; top: 50%; width: 40px; height: 40px; margin: -17px 0 0 -20px; opacity: 0; clip-path: inset(0 0 100% 0); }
+.wa-live.print .wa-print { opacity: 1; clip-path: inset(0); transition: clip-path 1s linear; }
+.wa-live:not(.print) .wa-print { transition: opacity .2s; }
+.wa-print img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.wa-laser { position: absolute; left: 50%; top: 50%; width: 52px; height: 2px; margin-left: -26px; border-radius: 2px; background: #fff; box-shadow: 0 0 10px 2px #fff, 0 0 22px 5px #8E8FFF; opacity: 0; }
+.wa-live.print .wa-laser { animation: waLaser 1s linear; } @keyframes waLaser { 0% { opacity: 1; transform: translateY(-18px); } 95% { opacity: 1; } 100% { opacity: 0; transform: translateY(23px); } }
+.wa-say { position: absolute; right: calc(100% + 16px); bottom: 8px; width: max-content; max-width: min(290px, 62vw); padding: 12px 16px; border-radius: 18px 18px 4px 18px; background: var(--surface); color: var(--text); border: 1px solid var(--border); box-shadow: 0 18px 40px -16px rgba(10, 12, 40, .4); font-weight: 800; font-size: .9rem; line-height: 1.35; opacity: 0; transform: translateX(14px) scale(.7); transform-origin: 100% 100%; transition: opacity .25s, transform .45s var(--ease); pointer-events: none; }
+.wa-say.on { opacity: 1; transform: none; }
+.wa-say u { display: inline-flex; gap: 4px; text-decoration: none; padding: 4px 0; } .wa-say u i { width: 7px; height: 7px; border-radius: 50%; background: var(--muted); animation: waType 1s infinite; } .wa-say u i:nth-child(2) { animation-delay: .15s; } .wa-say u i:nth-child(3) { animation-delay: .3s; } @keyframes waType { 40% { transform: translateY(-5px); background: #12B954; } }
+.wa-splash { position: absolute; left: 50%; top: 50%; width: 11px; height: 11px; margin: -5px; border-radius: 50%; background: #12B954; pointer-events: none; animation: waSplash .8s cubic-bezier(.15, .7, .4, 1) forwards; } @keyframes waSplash { to { transform: translate(var(--x), var(--y)) scale(.1); opacity: 0; } }

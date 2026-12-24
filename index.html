@@ -22,7 +22,9 @@
   <link rel="alternate" hreflang="ar" href="ar/index.html" />
   <link rel="stylesheet" href="styles.css?v=20261224d" />
   <link rel="stylesheet" href="studio.css?v=20261224e" />
-  <link rel="stylesheet" href="fx.css?v=20261224e">
+  <link rel="stylesheet" href="new.css?v=20261224g">
+  <link rel="stylesheet" href="wa.css?v=20261224g">
+  <link rel="stylesheet" href="fx.css?v=20261224g">
   <script>
     (function () {
       var t = null;
@@ -43,6 +45,7 @@
       <nav class="nav-links" aria-label="Main">
         <a href="#studio">Tools</a>
         <a href="#how">How it works</a>
+        <a href="#new">What's new</a>
         <a href="#pricing">Pricing</a>
         <a href="#download">Download</a>
         <a href="#faq">FAQ</a>
@@ -61,7 +64,7 @@
       </div>
     </div>
     <div class="mobile-menu" id="mobileMenu">
-      <a href="#studio">Tools</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#download">Download</a><a href="#faq">FAQ</a>
+      <a href="#studio">Tools</a><a href="#how">How it works</a><a href="#new">What's new</a><a href="#pricing">Pricing</a><a href="#download">Download</a><a href="#faq">FAQ</a>
     </div>
   </header>
 
@@ -452,8 +455,87 @@
               <div><span class="label mono">SPEED-UP</span><strong id="tX">—</strong></div>
             </div>
           </div>
-          <p class="footnote">Illustrative estimate. Real times vary. Standard links up to 3 accounts, Pro 6, VIP 10.</p>
+          <p class="footnote">Illustrative estimate. Real times vary. Starter links up to 3 accounts, Standard 6, Premium 10.</p>
         </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT'S NEW ============ -->
+    <section class="section" id="new">
+      <div class="container">
+        <span class="eyebrow reveal"><span class="dot"></span>Latest update · v1.0.2</span>
+        <h2 class="h2 reveal">Faster generation. <span class="accent">Precision editing</span><span class="accent-dot">.</span></h2>
+        <p class="sub reveal">Built for print-on-demand sellers: quicker batches, cleaner edits and fewer designs lost along the way.</p>
+
+        <div class="lasso reveal">
+          <div class="lasso-copy">
+            <span class="ntag new">New · press L</span>
+            <h3>Lasso Color</h3>
+            <p>Loop around any part of the design, then click a colour. Only that colour, only inside your loop, disappears. Everything outside stays exactly as it was.</p>
+            <ul class="lasso-f"><li>Erase or restore</li><li>Live hover preview</li><li>Anti-alias</li><li>Undo / Redo</li><li>Saves at full resolution</li></ul>
+          </div>
+          <div class="lasso-stage" id="lasso" data-src="assets/designs/genx-turned-out-fine.webp" data-hint="Click a colour inside the loop, or drag to draw your own." data-out="Outside the loop: protected." data-gone="Erased inside the loop only. Same colour outside? Still there." data-loop="Loop closed. Now click a colour inside it." data-none="Nothing left to erase there.">
+            <canvas width="700" height="540" role="img" aria-label="Design you can edit with the lasso"></canvas>
+            <div class="lasso-bar">
+              <span class="lasso-msg" aria-live="polite">Click a colour inside the loop, or drag to draw your own.</span>
+              <label>Tolerance <input type="range" min="8" max="90" value="46"></label>
+              <button type="button" class="replay" data-l="undo" disabled>Undo</button>
+              <button type="button" class="replay" data-l="reset">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="ngrid">
+          <article class="ncard n-png">
+            <div class="nv nv-png" aria-hidden="true"><img src="assets/designs/not-in-the-mood.webp" alt="" loading="lazy" width="320" height="320"></div>
+            <span class="ntag next">Next update</span>
+            <h3>Transparent PNG, straight from generation</h3>
+            <p>Pick “No Background” in any of the six AI tools and LOPOD asks Gemini for a transparent PNG, no extra step. If one still comes back with a background, Remove Background is a click away.</p>
+          </article>
+          <article class="ncard n-retry">
+            <div class="nv nv-retry" data-done="All ready ✓" data-all="Retry Failed" data-again="Replay"><div class="rt"><img src="assets/designs/cruise-squad.webp" alt="" loading="lazy" width="320" height="320"><button type="button" data-rt>Retry</button></div><div class="rt bad"><img src="assets/designs/tennis-grandpa.webp" alt="" loading="lazy" width="320" height="320"><button type="button" data-rt>Retry</button></div><div class="rt"><img src="assets/designs/kayak-fishing.webp" alt="" loading="lazy" width="320" height="320"><button type="button" data-rt>Retry</button></div><div class="rt bad"><img src="assets/designs/wife-mom-tennis.webp" alt="" loading="lazy" width="320" height="320"><button type="button" data-rt>Retry</button></div><button type="button" class="replay rt-all">Retry Failed (2)</button></div>
+            <span class="ntag new">New</span>
+            <h3>One-click Retry</h3>
+            <p>A failed design keeps its own Retry button. When the batch ends, Retry Failed picks up all of them at once.</p>
+          </article>
+          <article class="ncard n-tog">
+            <div class="nv nv-tog" aria-hidden="true"><span style="--n:0">Kids<i></i></span><span style="--n:1">Kids Hoodie<i></i></span><span style="--n:2">Kids Long Sleeve<i></i></span><span style="--n:3">Tote Bag<i></i></span></div>
+            <span class="ntag up">Uploader v2.2.1</span>
+            <h3>Every product switched on</h3>
+            <p>After you choose colours, the TeePublic Uploader turns on kids’ apparel and bags for you. Removing one item from the queue works again too.</p>
+          </article>
+          <article class="ncard n-seo">
+            <div class="nv nv-seo" aria-hidden="true"><span style="--w:88%"></span><span style="--w:62%"></span><b>kayak fishing</b><b>outdoors</b><b>fishing gift</b></div>
+            <span class="ntag up">Improved</span>
+            <h3>TeePublic SEO, right the first time</h3>
+            <p>Listings are read cleanly from Gemini on the first try, and retrying a single card no longer disturbs the batch.</p>
+          </article>
+          <article class="ncard n-priv">
+            <div class="nv nv-priv" aria-hidden="true"><span></span><span></span><span></span></div>
+            <span class="ntag up">Improved</span>
+            <h3>Your chats stay private</h3>
+            <p>Temporary Chat works with Gemini in English, French and Arabic. If a chat ever gets saved, LOPOD deletes it before closing.</p>
+          </article>
+          <article class="ncard n-pipe">
+            <div class="nv nv-pipe" aria-hidden="true"><b>A</b><b>8</b><b>&amp;</b></div>
+            <span class="ntag up">Improved</span>
+            <h3>Cleaner files for print</h3>
+            <p>Smooth Lanczos3 upscaling, cleaner holes inside letters, tidier green-screen edges, and exact #RRGGBB background detection.</p>
+          </article>
+        </div>
+
+        <div class="relay reveal">
+          <div class="relay-top">
+            <div><h3>A slow account no longer slows your batch</h3><p>LOPOD notices, tries once more, then moves the work to a healthy account by itself.</p></div>
+            <ol class="relay-flow"><li class="rf0"><i></i><b>Account 1</b><span>Page not responding</span></li><li class="rf1"><i></i><b>One reload</b><span>A second chance</span></li><li class="rf2"><i></i><b>Account 2</b><span>Healthy, takes over</span></li></ol>
+          </div>
+          <dl class="relay-stats"><div><dt>Flash → Pro</dt><dd>Gemini Flash reads your design first, so your Pro quota goes to the final artwork.</dd></div><div><dt>20 seconds</dt><dd>That is how fast LOPOD spots a page that stopped answering.</dd></div><div><dt>Healthy first</dt><dd>Accounts with fewer recent failures get the next design.</dd></div><div><dt>Pro first</dt><dd>Best Seller Synthesizer now starts its deep analysis with Gemini Pro.</dd></div></dl>
+        </div>
+
+        <article class="clog reveal" id="changelog">
+          <header><span class="label mono">Changelog</span><h3>LOPOD 1.0.2 <span class="ntag new">Latest</span></h3><time datetime="2026-12-24">24 December 2026</time><a href="#download" class="btn btn-primary">Get v1.0.2</a><small>Already using LOPOD? The app updates itself.</small></header>
+          <div><section><span class="ntag new">New</span><ul><li>Lasso Color (L) in Remove Background → Refine</li><li>Retry on every failed card, plus Retry Failed (N) after a batch</li></ul></section><section><span class="ntag fast">Faster</span><ul><li>Design to Design analysis on Gemini Flash</li><li>Quicker detection of stuck pages, with one automatic reload</li><li>Health-based account routing</li></ul></section><section><span class="ntag fix">Fixed</span><ul><li>TeePublic SEO extraction and single-card retry</li><li>Remove (X) button in the Uploader queue after importing a pack</li><li>Upscaling without GPU hangs</li><li>Letter holes and green edges in background removal</li></ul></section></div>
+        </article>
       </div>
     </section>
 
@@ -609,7 +691,7 @@
       </div>
       <div>
         <h4>Product</h4>
-        <a href="#studio">Tools</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#download">Download</a><a href="#faq">FAQ</a>
+        <a href="#studio">Tools</a><a href="#how">How it works</a><a href="#new">What's new</a><a href="#pricing">Pricing</a><a href="#download">Download</a><a href="#faq">FAQ</a>
       </div>
       <div>
         <h4>Contact</h4>
@@ -655,7 +737,9 @@
 
   <div class="toast" id="toast" role="status"></div>
   <script src="script.js?v=20261224d"></script>
-  <script src="studio.js?v=20261224e"></script>
-  <script src="fx.js?v=20261224e"></script>
+  <script src="studio.js?v=20261224g"></script>
+  <script src="new.js?v=20261224g"></script>
+  <script src="wa.js?v=20261224g"></script>
+  <script src="fx.js?v=20261224g"></script>
 </body>
 </html>

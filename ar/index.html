@@ -22,7 +22,9 @@
   <link rel="alternate" hreflang="ar" href="index.html" />
   <link rel="stylesheet" href="../styles.css?v=20261224d" />
   <link rel="stylesheet" href="../studio.css?v=20261224e" />
-  <link rel="stylesheet" href="../fx.css?v=20261224e">
+  <link rel="stylesheet" href="../new.css?v=20261224g">
+  <link rel="stylesheet" href="../wa.css?v=20261224g">
+  <link rel="stylesheet" href="../fx.css?v=20261224g">
   <script>
     (function () {
       var t = null;
@@ -43,6 +45,7 @@
       <nav class="nav-links" aria-label="Main">
         <a href="#studio">الأدوات</a>
         <a href="#how">كيف يعمل</a>
+        <a href="#new">الجديد</a>
         <a href="#pricing">الأسعار</a>
         <a href="#download">التحميل</a>
         <a href="#faq">الأسئلة الشائعة</a>
@@ -61,7 +64,7 @@
       </div>
     </div>
     <div class="mobile-menu" id="mobileMenu">
-      <a href="#studio">الأدوات</a><a href="#how">كيف يعمل</a><a href="#pricing">الأسعار</a><a href="#download">التحميل</a><a href="#faq">الأسئلة الشائعة</a>
+      <a href="#studio">الأدوات</a><a href="#how">كيف يعمل</a><a href="#new">الجديد</a><a href="#pricing">الأسعار</a><a href="#download">التحميل</a><a href="#faq">الأسئلة الشائعة</a>
     </div>
   </header>
 
@@ -452,8 +455,87 @@
               <div><span class="label mono">التسريع</span><strong id="tX">—</strong></div>
             </div>
           </div>
-          <p class="footnote">تقدير توضيحي، والأوقات الفعلية تختلف. Standard حتى 3 حسابات، Pro حتى 6، وVIP حتى 10.</p>
+          <p class="footnote">تقدير توضيحي، والأوقات الفعلية تختلف. Starter حتى 3 حسابات، Standard حتى 6، وPremium حتى 10.</p>
         </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT'S NEW ============ -->
+    <section class="section" id="new">
+      <div class="container">
+        <span class="eyebrow reveal"><span class="dot"></span>آخر تحديث · v1.0.2</span>
+        <h2 class="h2 reveal">توليد أسرع. <span class="accent">وتعديل أدق</span><span class="accent-dot">.</span></h2>
+        <p class="sub reveal">لبائعي الطباعة عند الطلب: دفعات أسرع، وتعديلات أنظف، وتصاميم أقل تضيع في الطريق.</p>
+
+        <div class="lasso reveal">
+          <div class="lasso-copy">
+            <span class="ntag new">جديد · زر L</span>
+            <h3>Lasso Color</h3>
+            <p>ارسم حلقة حول أي جزء من التصميم، ثم انقر على لون. يختفي ذلك اللون داخل الحلقة فقط، وكل ما هو خارجها يبقى كما كان.</p>
+            <ul class="lasso-f"><li>حذف أو استعادة</li><li>معاينة مباشرة</li><li>حواف ناعمة</li><li>تراجع وإعادة</li><li>حفظ بالدقة الكاملة</li></ul>
+          </div>
+          <div class="lasso-stage" id="lasso" data-src="../assets/designs/genx-turned-out-fine.webp" data-hint="انقر على لون داخل الحلقة، أو اسحب لترسم حلقتك." data-out="خارج الحلقة: محمي." data-gone="حُذف داخل الحلقة فقط. نفس اللون خارجها ما زال في مكانه." data-loop="أُغلقت الحلقة. انقر الآن على لون داخلها." data-none="لا يوجد ما يُحذف هنا.">
+            <canvas width="700" height="540" role="img" aria-label="تصميم يمكنك تعديله بأداة الحلقة"></canvas>
+            <div class="lasso-bar">
+              <span class="lasso-msg" aria-live="polite">انقر على لون داخل الحلقة، أو اسحب لترسم حلقتك.</span>
+              <label>التسامح <input type="range" min="8" max="90" value="46"></label>
+              <button type="button" class="replay" data-l="undo" disabled>تراجع</button>
+              <button type="button" class="replay" data-l="reset">من جديد</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="ngrid">
+          <article class="ncard n-png">
+            <div class="nv nv-png" aria-hidden="true"><img src="../assets/designs/not-in-the-mood.webp" alt="" loading="lazy" width="320" height="320"></div>
+            <span class="ntag next">التحديث القادم</span>
+            <h3>PNG شفاف مباشرة من التوليد</h3>
+            <p>اختر No Background في أي أداة من الأدوات الست، فيطلب LOPOD من Gemini ملف PNG شفافًا دون خطوة إضافية. وإذا عاد تصميم بخلفية، فأداة Remove Background على بُعد نقرة.</p>
+          </article>
+          <article class="ncard n-retry">
+            <div class="nv nv-retry" data-done="الكل جاهز ✓" data-all="Retry Failed" data-again="إعادة"><div class="rt"><img src="../assets/designs/cruise-squad.webp" alt="" loading="lazy" width="320" height="320"><button type="button" data-rt>Retry</button></div><div class="rt bad"><img src="../assets/designs/tennis-grandpa.webp" alt="" loading="lazy" width="320" height="320"><button type="button" data-rt>Retry</button></div><div class="rt"><img src="../assets/designs/kayak-fishing.webp" alt="" loading="lazy" width="320" height="320"><button type="button" data-rt>Retry</button></div><div class="rt bad"><img src="../assets/designs/wife-mom-tennis.webp" alt="" loading="lazy" width="320" height="320"><button type="button" data-rt>Retry</button></div><button type="button" class="replay rt-all">Retry Failed (2)</button></div>
+            <span class="ntag new">جديد</span>
+            <h3>إعادة المحاولة بنقرة</h3>
+            <p>كل تصميم فشل يحمل زر Retry خاصًا به. وعند نهاية الدفعة، يعيد زر Retry Failed كل ما فشل مرة واحدة.</p>
+          </article>
+          <article class="ncard n-tog">
+            <div class="nv nv-tog" aria-hidden="true"><span style="--n:0">Kids<i></i></span><span style="--n:1">Kids Hoodie<i></i></span><span style="--n:2">Kids Long Sleeve<i></i></span><span style="--n:3">Tote Bag<i></i></span></div>
+            <span class="ntag up">الإضافة v2.2.1</span>
+            <h3>كل المنتجات مفعّلة</h3>
+            <p>بعد اختيار الألوان، تفعّل إضافة TeePublic ملابس الأطفال والحقائب بدلًا منك. وعاد حذف عنصر واحد من القائمة يعمل أيضًا.</p>
+          </article>
+          <article class="ncard n-seo">
+            <div class="nv nv-seo" aria-hidden="true"><span style="--w:88%"></span><span style="--w:62%"></span><b>kayak fishing</b><b>outdoors</b><b>fishing gift</b></div>
+            <span class="ntag up">تحسين</span>
+            <h3>SEO لـ TeePublic من أول مرة</h3>
+            <p>تُقرأ البيانات من Gemini بشكل نظيف من أول محاولة، وإعادة بطاقة واحدة لا تربك الدفعة.</p>
+          </article>
+          <article class="ncard n-priv">
+            <div class="nv nv-priv" aria-hidden="true"><span></span><span></span><span></span></div>
+            <span class="ntag up">تحسين</span>
+            <h3>محادثاتك تبقى خاصة</h3>
+            <p>تعمل المحادثة المؤقتة مع Gemini بالإنجليزية والفرنسية والعربية. وإذا حُفظت محادثة، يحذفها LOPOD قبل الإغلاق.</p>
+          </article>
+          <article class="ncard n-pipe">
+            <div class="nv nv-pipe" aria-hidden="true"><b>A</b><b>8</b><b>&amp;</b></div>
+            <span class="ntag up">تحسين</span>
+            <h3>ملفات أنظف للطباعة</h3>
+            <p>تكبير ناعم بـ Lanczos3، وفراغات أنظف داخل الحروف، وحواف خضراء أقل، وتحديد دقيق للون الخلفية.</p>
+          </article>
+        </div>
+
+        <div class="relay reveal">
+          <div class="relay-top">
+            <div><h3>حساب بطيء لم يعد يعطّل دفعتك</h3><p>ينتبه LOPOD للمشكلة، ويحاول مرة أخرى، ثم ينقل العمل وحده إلى حساب سليم.</p></div>
+            <ol class="relay-flow"><li class="rf0"><i></i><b>الحساب 1</b><span>الصفحة لا تستجيب</span></li><li class="rf1"><i></i><b>إعادة تحميل</b><span>فرصة ثانية</span></li><li class="rf2"><i></i><b>الحساب 2</b><span>سليم ويكمل العمل</span></li></ol>
+          </div>
+          <dl class="relay-stats"><div><dt>Flash ← Pro</dt><dd>يقرأ Gemini Flash تصميمك أولًا، فتبقى حصة Pro للرسم النهائي.</dd></div><div><dt>20 ثانية</dt><dd>المدة التي يكتشف فيها LOPOD صفحة توقفت عن الاستجابة.</dd></div><div><dt>السليم أولًا</dt><dd>الحسابات الأقل فشلًا مؤخرًا تأخذ التصميم التالي.</dd></div><div><dt>Pro أولًا</dt><dd>يبدأ Best Seller Synthesizer تحليله العميق بـ Gemini Pro.</dd></div></dl>
+        </div>
+
+        <article class="clog reveal" id="changelog">
+          <header><span class="label mono">سجل التغييرات</span><h3>LOPOD 1.0.2 <span class="ntag new">الأحدث</span></h3><time datetime="2026-12-24">24 ديسمبر 2026</time><a href="#download" class="btn btn-primary">حمّل v1.0.2</a><small>تستعمل LOPOD من قبل؟ التطبيق يحدّث نفسه.</small></header>
+          <div><section><span class="ntag new">جديد</span><ul><li>أداة Lasso Color (زر L) داخل Remove Background ثم Refine</li><li>زر Retry على كل بطاقة فشلت، وRetry Failed بعد نهاية الدفعة</li></ul></section><section><span class="ntag fast">أسرع</span><ul><li>تحليل Design to Design بواسطة Gemini Flash</li><li>اكتشاف أسرع للصفحات المتوقفة مع إعادة تحميل تلقائية واحدة</li><li>توزيع حسب سلامة الحسابات</li></ul></section><section><span class="ntag fix">إصلاح</span><ul><li>استخراج SEO لـ TeePublic وإعادة البطاقة الواحدة</li><li>زر الحذف (X) في قائمة الإضافة بعد استيراد حزمة</li><li>تكبير بدون توقف كرت الشاشة</li><li>فراغات الحروف والحواف الخضراء في إزالة الخلفية</li></ul></section></div>
+        </article>
       </div>
     </section>
 
@@ -609,7 +691,7 @@
       </div>
       <div>
         <h4>المنتج</h4>
-        <a href="#studio">الأدوات</a><a href="#how">كيف يعمل</a><a href="#pricing">الأسعار</a><a href="#download">التحميل</a><a href="#faq">الأسئلة الشائعة</a>
+        <a href="#studio">الأدوات</a><a href="#how">كيف يعمل</a><a href="#new">الجديد</a><a href="#pricing">الأسعار</a><a href="#download">التحميل</a><a href="#faq">الأسئلة الشائعة</a>
       </div>
       <div>
         <h4>تواصل معنا</h4>
@@ -655,7 +737,9 @@
 
   <div class="toast" id="toast" role="status"></div>
   <script src="../script.js?v=20261224d"></script>
-  <script src="../studio.js?v=20261224e"></script>
-  <script src="../fx.js?v=20261224e"></script>
+  <script src="../studio.js?v=20261224g"></script>
+  <script src="../new.js?v=20261224g"></script>
+  <script src="../wa.js?v=20261224g"></script>
+  <script src="../fx.js?v=20261224g"></script>
 </body>
 </html>

@@ -20,7 +20,7 @@
   });
 
   /* ---------- Groups that arrive piece by piece ---------- */
-  $$('.d2d-grid, .vary-grid, .fuse, .dual, .spec-grid, .ety-list, .thumb-row, .chip-row, .faq').forEach(g => {
+  $$('.d2d-grid, .vary-grid, .fuse, .dual, .spec-grid, .ety-list, .thumb-row, .chip-row, .faq, .ngrid').forEach(g => {
     [...g.children].forEach((c, i) => c.style.setProperty('--n', Math.min(i, 10)));
     g.style.setProperty('--dir', rtl ? 1 : -1); g.classList.add('fx-g'); go.observe(g);
   });
@@ -34,7 +34,7 @@
 
   /* ---------- Floating designs in the free space beside each title ---------- */
   const SETS = {
-    how: ['kayak-fishing', 'not-in-the-mood', 'be-kind'], studio: ['tennis-grandpa', 'traps-at-dawn', 'stroke-weird-things'], demo: ['wife-mom-tennis', 'black-cat-no', 'cats-books'],
+    new: ['cruise-squad', 'black-cat-no', 'tennis-grandpa'], how: ['kayak-fishing', 'not-in-the-mood', 'be-kind'], studio: ['tennis-grandpa', 'traps-at-dawn', 'stroke-weird-things'], demo: ['wife-mom-tennis', 'black-cat-no', 'cats-books'],
     listings: ['cruise-squad', 'be-kind'], speed: ['not-in-the-mood', 'kayak-fishing', 'court-reporter'], download: ['traps-at-dawn', 'genx-turned-out-fine', 'black-cat-no'], faq: ['stroke-weird-things', 'be-kind', 'cats-books']
   };
   const SPOTS = [[132, 18, 6], [112, 96, -7], [104, 2, 9]], floats = [];
@@ -87,6 +87,6 @@
   resize(); document.fonts && document.fonts.ready.then(resize); addEventListener('load', resize);
 
   /* ---------- More surfaces react to the mouse ---------- */
-  if (mouse) $$('.plan, .faq-item, .dl-card, .step .tile').forEach(el => { if (getComputedStyle(el).position === 'static') el.style.position = 'relative'; el.classList.add('glow'); el.addEventListener('pointermove', e => { const r = el.getBoundingClientRect(); el.style.setProperty('--mx', e.clientX - r.left + 'px'); el.style.setProperty('--my', e.clientY - r.top + 'px'); }); });
+  if (mouse) $$('.plan, .ncard, .lasso, .clog, .faq-item, .dl-card, .step .tile').forEach(el => { if (getComputedStyle(el).position === 'static') el.style.position = 'relative'; el.classList.add('glow'); el.addEventListener('pointermove', e => { const r = el.getBoundingClientRect(); el.style.setProperty('--mx', e.clientX - r.left + 'px'); el.style.setProperty('--my', e.clientY - r.top + 'px'); }); });
   document.addEventListener('pointerdown', e => { const b = e.target.closest('.btn'); if (!b) return; const r = b.getBoundingClientRect(); if (getComputedStyle(b).position === 'static') b.style.position = 'relative'; b.style.overflow = 'hidden'; const s = make('span', 'fx-rip', b); s.style.left = e.clientX - r.left + 'px'; s.style.top = e.clientY - r.top + 'px'; setTimeout(() => s.remove(), 750); });
 })();
