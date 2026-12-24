@@ -111,6 +111,21 @@ function tabs(tabsSel, btnAttr, panelSel, panelAttr) {
   });
 }
 tabs('#modeTabs', 'mode', '.mode', 'panel');
+
+// Style × Niche: switch between real examples
+(() => {
+  const box = document.getElementById('fuse');
+  if (!box) return;
+  box.querySelectorAll('.fuse-thumbs button').forEach((btn) => btn.addEventListener('click', () => {
+    if (btn.classList.contains('on')) return;
+    box.querySelectorAll('.fuse-thumbs button').forEach((b) => b.classList.toggle('on', b === btn));
+    box.classList.add('swap');
+    setTimeout(() => {
+      box.querySelectorAll('img[data-slot]').forEach((img) => { img.src = btn.dataset[img.dataset.slot]; });
+      box.classList.remove('swap');
+    }, 200);
+  }));
+})();
 tabs('#listTabs', 'l', '.lpanel', 'lpanel');
 
 /* ---------- Etsy aesthetic chips ---------- */
