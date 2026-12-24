@@ -54,3 +54,5 @@
 .au-tag { left: 77%; top: 21%; width: 68px; font-size: .64rem; }
 .au-stage { min-height: 560px; } .au-foot > span:empty { display: none; }
 @media (max-width: 820px) { .au-stage { min-height: 0; } .au-tag { left: 78%; top: 24%; width: 58px; font-size: .58rem; padding: 18px 4px 7px; } .au-foot { align-items: flex-start; padding: 0 12px; } .au-dice { width: 42px; height: 42px; padding: 0; display: grid; place-items: center; font-size: 1.15rem; } .au-dice span { display: none; } }
+.au-form, .auth-card.au { scrollbar-width: none; } .au-form::-webkit-scrollbar, .auth-card.au::-webkit-scrollbar { display: none; }
+@media (min-width: 821px) { .au-form { padding-block: 24px 18px; } .au .auth-logo { margin-bottom: 8px; } .au #authForm { gap: 11px; margin-top: 10px; } .au .or { margin: 8px 0 0; } .au-form .f input { height: 46px; } .au-ok { bottom: 11px; } .au .pw-eye { top: 3px; } }
