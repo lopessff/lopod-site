@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>LOPOD — AI design studio for print-on-demand sellers</title>
-  <meta name="claude:search" content="LOPOD landing page: a dark, cobalt-blue marketing site for a Windows desktop app that helps print-on-demand t-shirt sellers. Visitors browse six AI design modes with real before/after examples, try a shirt-colour preview and account-pool calculator, compare three monthly plans and download the installer. Product landing page, SaaS website." />
-  <meta name="description" content="LOPOD is a Windows desktop studio for Merch by Amazon, TeePublic, Redbubble and Etsy sellers: link-to-design workflow, six AI design modes, 4500×5400 print-ready pipeline, SEO, trademark check and TeePublic auto-upload." />
+  <meta name="claude:search" content="LOPOD landing page: a dark, cobalt-blue marketing site for a Windows desktop app that helps print-on-demand t-shirt sellers. Visitors browse eight AI design tools with real before/after examples, try a shirt-colour preview and account-pool calculator, compare three monthly plans and download the installer. Product landing page, SaaS website." />
+  <meta name="description" content="LOPOD is a Windows desktop studio for Merch by Amazon, TeePublic, Redbubble and Etsy sellers: link-to-design workflow, eight AI design tools, 4500×5400 print-ready pipeline, SEO, trademark check and TeePublic auto-upload." />
   <meta name="theme-color" content="#0B0C10" />
   <link rel="icon" type="image/png" href="assets/brand/lopod-icon-128.png" />
   <meta property="og:title" content="LOPOD — Create smarter. Sell better." />
@@ -21,11 +21,12 @@
   <link rel="alternate" hreflang="en" href="index.html" />
   <link rel="alternate" hreflang="ar" href="ar/index.html" />
   <link rel="stylesheet" href="styles.css?v=20261224d" />
-  <link rel="stylesheet" href="studio.css?v=20261224e" />
-  <link rel="stylesheet" href="new.css?v=20261224h">
+  <link rel="stylesheet" href="studio.css?v=20261224p" />
+  <link rel="stylesheet" href="tools2.css?v=20261224p">
+  <link rel="stylesheet" href="new.css?v=20261224p">
   <link rel="stylesheet" href="wa.css?v=20261224g">
   <link rel="stylesheet" href="auth.css?v=20261224j">
-  <link rel="stylesheet" href="fx.css?v=20261224g">
+  <link rel="stylesheet" href="fx.css?v=20261224p">
   <script>
     (function () {
       var t = null;
@@ -125,7 +126,7 @@
             <div class="step-num">02</div>
             <div class="step-body">
               <h3>Turn them into fresh originals</h3>
-              <p>Six AI modes redraw, remix and upgrade — then the print-ready pipeline removes the background, upscales and sizes everything to 4500×5400 at 300 DPI.</p>
+              <p>Eight AI tools write, redraw, remix and upgrade — then the print-ready pipeline removes the background, upscales and sizes everything to 4500×5400 at 300 DPI.</p>
               <div class="thumb-row" data-thumbs="cats-books,kayak-fishing,wife-mom-tennis,not-in-the-mood,genx-turned-out-fine,cruise-squad"></div>
             </div>
           </article>
@@ -148,8 +149,28 @@
     <section class="section section-alt" id="studio">
       <div class="container">
         <span class="eyebrow reveal"><span class="dot"></span>AI Design Studio</span>
-        <h2 class="h2 reveal">Six AI tools. <span class="accent">One studio</span><span class="accent-dot">.</span></h2>
+        <h2 class="h2 reveal">Eight AI tools. <span class="accent">One studio</span><span class="accent-dot">.</span></h2>
         <p class="sub reveal">Change the input and the output follows. These are real results made in LOPOD.</p>
+
+        <!-- Prompt Extractor -->
+        <div class="mode reveal" id="tool-extractor" data-panel="extractor">
+          <div class="mode-head"><h3>Prompt Extractor</h3><p>Any design in, its full recipe out. LOPOD reads the style, the exact words, the colours, the texture and the layout, then writes one long prompt you can edit.</p></div>
+          <div class="pex">
+            <figure class="pex-img"><span class="label mono">YOUR DESIGN</span><div class="pex-box"><img src="assets/designs/traps-at-dawn.webp" alt="I set the traps at dawn design" loading="lazy" width="640" height="640"><i class="z z0"></i><i class="z z1"></i><i class="z z2"></i><i class="z z3"></i><i class="z z4"></i><i class="pex-scan"></i></div></figure>
+            <div class="pex-out"><div class="d2d-head"><span class="label mono">EXTRACTED PROMPT</span><button type="button" class="replay" data-pex-replay><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.700L3 8"/><path d="M3 3v5h5"/></svg>Replay</button></div><div class="pex-text"><p data-z="0"><em>Style</em><span dir="ltr">Vintage retro sunset badge, flat vector screen-print, bold black outlines, linocut-style wood hatching.</span></p><p data-z="1"><em>Text</em><span dir="ltr">“I SET / THE TRAPS / AT DAWN”, three stacked lines, condensed rounded slab capitals, first line smaller.</span></p><p data-z="2"><em>Colours</em><span dir="ltr">Coral red <b style="--h:#D84848">#D84848</b> burnt orange <b style="--h:#E49030">#E49030</b> warm yellow <b style="--h:#F0B430">#F0B430</b> cream <b style="--h:#F0E4D8">#F0E4D8</b></span></p><p data-z="3"><em>Texture</em><span dir="ltr">Fine speckled distressing on the lettering, dry-brush grain on the crab trap, clean flat fills in the sky.</span></p><p data-z="4"><em>Layout</em><span dir="ltr">Striped sun behind a barrel trap, speed lines breaking out to the left, text centred below, square balance.</span></p></div><button type="button" class="btn btn-primary" data-pex-send>Send to LOPOD Studio</button></div>
+          </div>
+          <p class="footnote">Sample output. Point at a line to see what it describes.</p>
+        </div>
+
+        <!-- LOPOD Studio -->
+        <div class="mode reveal" id="tool-studio" data-panel="studio">
+          <div class="mode-head"><h3>LOPOD Studio</h3><p>Chat your way to a design. Say what you want, press Enter, and it comes back ready for the print pipeline. Add up to 4 reference images if you like.</p></div>
+          <div class="chat" data-work="Drawing your design…" data-app="In the app, your own design appears here. Change any word first, then generate." data-acts="Download|Remove BG">
+            <div class="chat-ideas"><span class="label mono">Pick an idea</span><button type="button" data-img="assets/designs/black-cat-no.webp" data-p="A grumpy black cat walking away, small speech bubble that says “NO.”, bold flat shapes on bright yellow"><span aria-hidden="true">🐈‍⬛</span><span dir="ltr">A grumpy black cat walking away, small speech bubble that says “NO.”, bold flat shapes on bright yellow</span></button><button type="button" data-img="assets/designs/be-kind.webp" data-p="Colourful retro sunflower with “In a world where you can be anything” curved on top and “BE KIND” below"><span aria-hidden="true">🌼</span><span dir="ltr">Colourful retro sunflower with “In a world where you can be anything” curved on top and “BE KIND” below</span></button><button type="button" data-img="assets/designs/kayak-fishing.webp" data-p="Funny kayak fishing shirt, vintage sunset lake, “I like kayak fishing and maybe 3 people”"><span aria-hidden="true">🛶</span><span dir="ltr">Funny kayak fishing shirt, vintage sunset lake, “I like kayak fishing and maybe 3 people”</span></button></div>
+            <div class="chat-win"><div class="chat-log" aria-live="polite"></div><div class="chat-bar"><span dir="auto" data-say="Describe your t-shirt design…">Describe your t-shirt design…</span><button type="button" class="btn btn-primary btn-sm" data-chat-go disabled>Generate</button></div></div>
+          </div>
+          <p class="footnote">Demo with example prompts and designs. In LOPOD you write your own.</p>
+        </div>
 
         <!-- Design to Design -->
         <div class="mode reveal" id="tool-d2d" data-panel="d2d">
@@ -464,13 +485,13 @@
     <!-- ============ WHAT'S NEW ============ -->
     <section class="section" id="new">
       <div class="container">
-        <span class="eyebrow reveal"><span class="dot"></span>Latest update · v1.0.3</span>
-        <h2 class="h2 reveal">Faster generation. <span class="accent">Precision editing</span><span class="accent-dot">.</span></h2>
-        <p class="sub reveal">Built for print-on-demand sellers: quicker batches, cleaner edits and fewer designs lost along the way.</p>
+        <span class="eyebrow reveal"><span class="dot"></span>Latest update · v1.0.5</span>
+        <h2 class="h2 reveal">Describe it. Extract it. <span class="accent">Print it</span><span class="accent-dot">.</span></h2>
+        <p class="sub reveal">Two new tools and less clicking: chat your way to a design, turn any design into a prompt, and paste product links wherever you work.</p>
 
         <div class="lasso reveal">
           <div class="lasso-copy">
-            <span class="ntag new">New · press L</span>
+            <span class="ntag new">Refine · press L</span>
             <h3>Lasso Color</h3>
             <p>Loop around any part of the design, then click a colour. Only that colour, only inside your loop, disappears. Everything outside stays exactly as it was.</p>
             <ul class="lasso-f"><li>Erase or restore</li><li>Live hover preview</li><li>Anti-alias</li><li>Undo / Redo</li><li>Saves at full resolution</li></ul>
@@ -487,41 +508,41 @@
         </div>
 
         <div class="ngrid">
+          <article class="ncard n-chat">
+            <div class="nv nv-chat" aria-hidden="true"><p>a black cat that just says no</p><img src="assets/designs/black-cat-no.webp" alt="" loading="lazy" width="320" height="320"></div>
+            <span class="ntag new">New</span>
+            <h3>LOPOD Studio</h3>
+            <p>Type an idea, press Enter, get a design. Attach up to 4 reference images when words are not enough.</p>
+          </article>
+          <article class="ncard n-ext">
+            <div class="nv nv-ext" aria-hidden="true"><img src="assets/designs/traps-at-dawn.webp" alt="" loading="lazy" width="320" height="320"><div><i></i><i></i><i></i><span><b style="background:#D84848"></b><b style="background:#E49030"></b><b style="background:#F0B430"></b><b style="background:#F0E4D8"></b></span></div></div>
+            <span class="ntag new">New</span>
+            <h3>Prompt Extractor</h3>
+            <p>Upload a design and get its full written prompt: style, exact text, colours with hex codes, texture and layout.</p>
+          </article>
+          <article class="ncard n-link">
+            <div class="nv nv-link" aria-hidden="true"><p dir="ltr"><span>teepublic.com/t-shirt/…</span><b>＋</b></p><div><img src="assets/designs/kayak-fishing.webp" alt="" loading="lazy" width="320" height="320"><img src="assets/designs/cats-books.webp" alt="" loading="lazy" width="320" height="320"><img src="assets/designs/be-kind.webp" alt="" loading="lazy" width="320" height="320"></div></div>
+            <span class="ntag new">New</span>
+            <h3>Paste links right in the tool</h3>
+            <p>Design to Design, Pixel to Pixel, AI Design Generator and Best Seller now take product links directly. Captures are added to your list.</p>
+          </article>
+          <article class="ncard n-niche">
+            <div class="nv nv-niche" aria-hidden="true"><img src="assets/designs/kayak-fishing.webp" alt="" loading="lazy" width="320" height="320"><b>×</b><p dir="ltr"><span>Retro mountain hiking dad</span></p></div>
+            <span class="ntag new">New</span>
+            <h3>No niche image? Type it</h3>
+            <p>Write “Retro mountain hiking dad” and combine it with any art style. No niche picture needed.</p>
+          </article>
+          <article class="ncard n-day">
+            <div class="nv nv-day" aria-hidden="true"><div><small>Today</small><img src="assets/designs/cruise-squad.webp" alt="" loading="lazy" width="320" height="320"><img src="assets/designs/tennis-grandpa.webp" alt="" loading="lazy" width="320" height="320"><img src="assets/designs/not-in-the-mood.webp" alt="" loading="lazy" width="320" height="320"><img src="assets/designs/wife-mom-tennis.webp" alt="" loading="lazy" width="320" height="320"></div><div><small>Yesterday</small><img src="assets/designs/be-kind.webp" alt="" loading="lazy" width="320" height="320"><img src="assets/designs/traps-at-dawn.webp" alt="" loading="lazy" width="320" height="320"><img src="assets/designs/cats-books.webp" alt="" loading="lazy" width="320" height="320"></div></div>
+            <span class="ntag new">New</span>
+            <h3>Your library, day by day</h3>
+            <p>My Designs is grouped by date. One click selects everything you made that day.</p>
+          </article>
           <article class="ncard n-png">
             <div class="nv nv-png" aria-hidden="true"><img src="assets/designs/not-in-the-mood.webp" alt="" loading="lazy" width="320" height="320"></div>
-            <span class="ntag new">New</span>
-            <h3>Transparent PNG, straight from generation</h3>
-            <p>Pick “No Background” in any of the six AI tools and LOPOD asks Gemini for a transparent PNG, no extra step. If one still comes back with a background, Remove Background is a click away.</p>
-          </article>
-          <article class="ncard n-retry">
-            <div class="nv nv-retry" data-done="All ready ✓" data-all="Retry Failed" data-again="Replay"><div class="rt"><img src="assets/designs/cruise-squad.webp" alt="" loading="lazy" width="320" height="320"><button type="button" data-rt>Retry</button></div><div class="rt bad"><img src="assets/designs/tennis-grandpa.webp" alt="" loading="lazy" width="320" height="320"><button type="button" data-rt>Retry</button></div><div class="rt"><img src="assets/designs/kayak-fishing.webp" alt="" loading="lazy" width="320" height="320"><button type="button" data-rt>Retry</button></div><div class="rt bad"><img src="assets/designs/wife-mom-tennis.webp" alt="" loading="lazy" width="320" height="320"><button type="button" data-rt>Retry</button></div><button type="button" class="replay rt-all">Retry Failed (2)</button></div>
-            <span class="ntag new">New</span>
-            <h3>One-click Retry</h3>
-            <p>A failed design keeps its own Retry button. When the batch ends, Retry Failed picks up all of them at once.</p>
-          </article>
-          <article class="ncard n-tog">
-            <div class="nv nv-tog" aria-hidden="true"><span style="--n:0">Kids<i></i></span><span style="--n:1">Kids Hoodie<i></i></span><span style="--n:2">Kids Long Sleeve<i></i></span><span style="--n:3">Tote Bag<i></i></span></div>
-            <span class="ntag up">Uploader v2.2.1</span>
-            <h3>Every product switched on</h3>
-            <p>After you choose colours, the TeePublic Uploader turns on kids’ apparel and bags for you. Removing one item from the queue works again too.</p>
-          </article>
-          <article class="ncard n-seo">
-            <div class="nv nv-seo" aria-hidden="true"><span style="--w:88%"></span><span style="--w:62%"></span><b>kayak fishing</b><b>outdoors</b><b>fishing gift</b></div>
             <span class="ntag up">Improved</span>
-            <h3>TeePublic SEO, right the first time</h3>
-            <p>Listings are read cleanly from Gemini on the first try, and retrying a single card no longer disturbs the batch.</p>
-          </article>
-          <article class="ncard n-priv">
-            <div class="nv nv-priv" aria-hidden="true"><span></span><span></span><span></span></div>
-            <span class="ntag up">Improved</span>
-            <h3>Your chats stay private</h3>
-            <p>Temporary Chat works with Gemini in English, French and Arabic. If a chat ever gets saved, LOPOD deletes it before closing.</p>
-          </article>
-          <article class="ncard n-pipe">
-            <div class="nv nv-pipe" aria-hidden="true"><b>A</b><b>8</b><b>&amp;</b></div>
-            <span class="ntag up">Improved</span>
-            <h3>Cleaner files for print</h3>
-            <p>Smooth Lanczos3 upscaling, cleaner holes inside letters, tidier green-screen edges, and exact #RRGGBB background detection.</p>
+            <h3>Transparent by default</h3>
+            <p>Every AI tool now starts on “No Background”. If a design still comes back with one, Remove Background is a click away.</p>
           </article>
         </div>
 
@@ -530,12 +551,12 @@
             <div><h3>A slow account no longer slows your batch</h3><p>LOPOD notices, tries once more, then moves the work to a healthy account by itself.</p></div>
             <ol class="relay-flow"><li class="rf0"><i></i><b>Account 1</b><span>Page not responding</span></li><li class="rf1"><i></i><b>One reload</b><span>A second chance</span></li><li class="rf2"><i></i><b>Account 2</b><span>Healthy, takes over</span></li></ol>
           </div>
-          <dl class="relay-stats"><div><dt>Flash → Pro</dt><dd>Gemini Flash reads your design first, so your Pro quota goes to the final artwork.</dd></div><div><dt>90 s → 30 s</dt><dd>Shorter pause for an account after a slow page load.</dd></div><div><dt>Healthy first</dt><dd>Accounts with fewer recent failures get the next design.</dd></div><div><dt>Pro first</dt><dd>Best Seller Synthesizer now starts its deep analysis with Gemini Pro.</dd></div></dl>
+          <dl class="relay-stats"><div><dt>Limit or hiccup?</dt><dd>LOPOD tells a real account limit from a one-off bad reply, and simply retries the second.</dd></div><div><dt>Quicker switch</dt><dd>Accounts that do not answer are swapped out sooner than before.</dd></div><div><dt>Healthy first</dt><dd>Accounts with fewer recent failures get the next design.</dd></div><div><dt>Retry Failed</dt><dd>One button brings back every design that failed in the batch.</dd></div></dl>
         </div>
 
         <article class="clog reveal" id="changelog">
-          <header><span class="label mono">Changelog</span><h3>LOPOD 1.0.3 <span class="ntag new">Latest</span></h3><time datetime="2026-12-24">24 December 2026</time><a href="#download" class="btn btn-primary">Get v1.0.3</a><small>Already using LOPOD? The app updates itself.</small></header>
-          <div><section><span class="ntag new">New</span><ul><li>No Background: transparent PNGs from every AI tool</li><li>Lasso Color (L) in Remove Background → Refine</li><li>Retry on every failed card, plus Retry Failed (N) after a batch</li></ul></section><section><span class="ntag fast">Faster</span><ul><li>Design to Design analysis on Gemini Flash</li><li>Quicker detection of stuck pages, with one automatic reload</li><li>Health-based account routing and shorter pauses</li></ul></section><section><span class="ntag fix">Fixed</span><ul><li>TeePublic SEO extraction and single-card retry</li><li>Remove (X) button in the Uploader queue after importing a pack</li><li>Upscaling without GPU hangs</li><li>Letter holes and green edges in background removal</li></ul></section></div>
+          <header><span class="label mono">Changelog</span><h3>LOPOD 1.0.5 <span class="ntag new">Latest</span></h3><time datetime="2026-12-24">24 December 2026</time><a href="#download" class="btn btn-primary">Get v1.0.5</a><small>Already using LOPOD? The app updates itself.</small></header>
+          <div><section><span class="ntag new">New</span><ul><li>LOPOD Studio: chat to design</li><li>Prompt Extractor: design to prompt</li><li>Product links inside four AI tools</li><li>Niche by text in AI Design Generator</li><li>My Designs grouped by day, with Select day</li></ul></section><section><span class="ntag fast">Faster</span><ul><li>Unresponsive accounts are switched sooner</li><li>Shorter design and niche analysis</li></ul></section><section><span class="ntag fix">Improved</span><ul><li>Sharper upscaling, and large images are no longer skipped</li><li>URL Capture adds new links to your list instead of replacing it</li><li>No Background is the default in every AI tool</li><li>Stronger protection for the app and its Chrome extensions</li></ul></section></div>
         </article>
       </div>
     </section>
@@ -737,11 +758,12 @@
   <a class="wa-float" href="#" data-link="whatsapp" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp" title="Chat with us on WhatsApp"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.2 20.8l1.3-4.6A8.9 8.9 0 1 1 8 19.6z"/><path d="M9 8.2c-.7.5-1 1.300-.8 2.200.6 2.700 2.700 4.800 5.400 5.400.9.2 1.700-.1 2.200-.8l.3-.6-2-1.300-.9.8c-1-.5-1.900-1.400-2.400-2.400l.8-.9-1.300-2.700z" fill="currentColor" stroke="none"/></svg><span class="wa-dot" aria-hidden="true"></span></a>
 
   <div class="toast" id="toast" role="status"></div>
-  <script src="script.js?v=20261224i"></script>
-  <script src="studio.js?v=20261224g"></script>
-  <script src="new.js?v=20261224g"></script>
+  <script src="script.js?v=20261224p"></script>
+  <script src="studio.js?v=20261224p"></script>
+  <script src="tools2.js?v=20261224p"></script>
+  <script src="new.js?v=20261224p"></script>
   <script src="wa.js?v=20261224g"></script>
   <script src="auth.js?v=20261224i"></script>
-  <script src="fx.js?v=20261224g"></script>
+  <script src="fx.js?v=20261224p"></script>
 </body>
 </html>

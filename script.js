@@ -208,7 +208,7 @@ tabs('#listTabs', 'l', '.lpanel', 'lpanel');
 
 /* ---------- FAQ ---------- */
 const FAQ_EN = [
-  ['What is LOPOD?', 'A Windows desktop studio for print-on-demand sellers. Paste winning product links, turn them into original designs with six AI modes, make them print-ready at 4500×5400, write SEO for TeePublic and Merch by Amazon, and auto-upload to TeePublic.'],
+  ['What is LOPOD?', 'A Windows desktop studio for print-on-demand sellers. Paste winning product links, turn them into original designs with eight AI tools, make them print-ready at 4500×5400, write SEO for TeePublic and Merch by Amazon, and auto-upload to TeePublic.'],
   ['Which platforms is it for?', 'Merch by Amazon, TeePublic, Redbubble and Etsy — and any POD store that accepts transparent PNGs at 4500×5400, 300 DPI.'],
   ['Do I need screenshots of the designs I want to work from?', 'No. Paste product links (or import a spreadsheet of up to 100) and LOPOD handles the rest automatically.'],
   ['Do I need my own Gemini account?', 'Yes. LOPOD runs on your own Google Gemini accounts, so there are no per-image credits. Link more accounts (up to 3 on Starter, 6 on Standard, 10 on Premium) and batches finish faster.'],
@@ -220,7 +220,7 @@ const FAQ_EN = [
   ['Windows says “protected your PC” — is it safe?', 'That warning appears for new apps that aren’t code-signed yet. Click “More info” → “Run anyway” to install.']
 ];
 const FAQ_AR = [
-  ['ما هو LOPOD؟', 'استوديو سطح مكتب لويندوز مخصّص لبائعي الطباعة عند الطلب. الصق روابط المنتجات الرابحة، وحوّلها إلى تصاميم أصلية بستة أوضاع ذكاء اصطناعي، وجهّزها للطباعة بمقاس 4500×5400، واكتب الـ SEO لـ TeePublic وMerch by Amazon، وارفعها تلقائيًا إلى TeePublic.'],
+  ['ما هو LOPOD؟', 'استوديو سطح مكتب لويندوز مخصّص لبائعي الطباعة عند الطلب. الصق روابط المنتجات الرابحة، وحوّلها إلى تصاميم أصلية بثماني أدوات ذكاء اصطناعي، وجهّزها للطباعة بمقاس 4500×5400، واكتب الـ SEO لـ TeePublic وMerch by Amazon، وارفعها تلقائيًا إلى TeePublic.'],
   ['لأي منصات يصلح؟', 'Merch by Amazon وTeePublic وRedbubble وEtsy، وأي متجر طباعة عند الطلب يقبل ملفات PNG شفافة بمقاس 4500×5400 ودقة 300 DPI.'],
   ['هل أحتاج إلى لقطات شاشة للتصاميم التي أريد العمل عليها؟', 'لا. الصق روابط المنتجات (أو استورد جدولًا يضم حتى 100 رابط) وLOPOD يتكفّل بالباقي تلقائيًا.'],
   ['هل أحتاج إلى حساب Gemini خاص بي؟', 'نعم. يعمل LOPOD بحسابات Google Gemini الخاصة بك، فلا توجد رسوم على كل صورة. اربط حسابات أكثر (حتى 3 في Starter و6 في Standard و10 في Premium) لتنتهي الدفعات أسرع.'],

@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>LOPOD — استوديو التصميم بالذكاء الاصطناعي لبائعي الطباعة عند الطلب</title>
-  <meta name="claude:search" content="LOPOD landing page: a dark, cobalt-blue marketing site for a Windows desktop app that helps print-on-demand t-shirt sellers. Visitors browse six AI design modes with real before/after examples, try a shirt-colour preview and account-pool calculator, compare three monthly plans and download the installer. Product landing page, SaaS website." />
-  <meta name="description" content="LOPOD استوديو سطح مكتب لويندوز لبائعي Merch by Amazon وTeePublic وRedbubble وEtsy: من الرابط إلى التصميم، ستة أوضاع تصميم بالذكاء الاصطناعي، تجهيز للطباعة بمقاس <bdi>4500×5400</bdi>، SEO، فحص العلامات التجارية والرفع التلقائي إلى TeePublic." />
+  <meta name="claude:search" content="LOPOD landing page: a dark, cobalt-blue marketing site for a Windows desktop app that helps print-on-demand t-shirt sellers. Visitors browse eight AI design tools with real before/after examples, try a shirt-colour preview and account-pool calculator, compare three monthly plans and download the installer. Product landing page, SaaS website." />
+  <meta name="description" content="LOPOD استوديو سطح مكتب لويندوز لبائعي Merch by Amazon وTeePublic وRedbubble وEtsy: من الرابط إلى التصميم، ثماني أدوات تصميم بالذكاء الاصطناعي، تجهيز للطباعة بمقاس <bdi>4500×5400</bdi>، SEO، فحص العلامات التجارية والرفع التلقائي إلى TeePublic." />
   <meta name="theme-color" content="#0B0C10" />
   <link rel="icon" type="image/png" href="../assets/brand/lopod-icon-128.png" />
   <meta property="og:title" content="LOPOD — صمّم بذكاء. بِع أكثر." />
@@ -21,11 +21,12 @@
   <link rel="alternate" hreflang="en" href="../index.html" />
   <link rel="alternate" hreflang="ar" href="index.html" />
   <link rel="stylesheet" href="../styles.css?v=20261224d" />
-  <link rel="stylesheet" href="../studio.css?v=20261224e" />
-  <link rel="stylesheet" href="../new.css?v=20261224h">
+  <link rel="stylesheet" href="../studio.css?v=20261224p" />
+  <link rel="stylesheet" href="../tools2.css?v=20261224p">
+  <link rel="stylesheet" href="../new.css?v=20261224p">
   <link rel="stylesheet" href="../wa.css?v=20261224g">
   <link rel="stylesheet" href="../auth.css?v=20261224j">
-  <link rel="stylesheet" href="../fx.css?v=20261224g">
+  <link rel="stylesheet" href="../fx.css?v=20261224p">
   <script>
     (function () {
       var t = null;
@@ -125,7 +126,7 @@
             <div class="step-num">02</div>
             <div class="step-body">
               <h3>حوّلها إلى تصاميم أصلية جديدة</h3>
-              <p>ستة أوضاع ذكاء اصطناعي تعيد الرسم والمزج والتحسين — ثم يزيل خط التجهيز الخلفية ويكبّر الصور ويضبطها على <bdi>4500×5400</bdi> بدقة 300 DPI.</p>
+              <p>ثماني أدوات ذكاء اصطناعي تعيد الرسم والمزج والتحسين — ثم يزيل خط التجهيز الخلفية ويكبّر الصور ويضبطها على <bdi>4500×5400</bdi> بدقة 300 DPI.</p>
               <div class="thumb-row" data-thumbs="cats-books,kayak-fishing,wife-mom-tennis,not-in-the-mood,genx-turned-out-fine,cruise-squad"></div>
             </div>
           </article>
@@ -148,8 +149,28 @@
     <section class="section section-alt" id="studio">
       <div class="container">
         <span class="eyebrow reveal"><span class="dot"></span>استوديو التصميم بالذكاء الاصطناعي</span>
-        <h2 class="h2 reveal">ست أدوات. <span class="accent">واستوديو واحد</span><span class="accent-dot">.</span></h2>
+        <h2 class="h2 reveal">ثماني أدوات. <span class="accent">واستوديو واحد</span><span class="accent-dot">.</span></h2>
         <p class="sub reveal">غيّر المُدخل وستتغيّر النتيجة. هذه نتائج حقيقية صُنعت داخل LOPOD.</p>
+
+        <!-- Prompt Extractor -->
+        <div class="mode reveal" id="tool-extractor" data-panel="extractor">
+          <div class="mode-head"><h3>مستخرج البرومبت</h3><p>أدخل أي تصميم واحصل على وصفته الكاملة. يقرأ LOPOD الأسلوب والكلمات والألوان والملمس والتكوين، ثم يكتب برومبت طويلًا يمكنك تعديله.</p></div>
+          <div class="pex">
+            <figure class="pex-img"><span class="label mono">تصميمك</span><div class="pex-box"><img src="../assets/designs/traps-at-dawn.webp" alt="I set the traps at dawn design" loading="lazy" width="640" height="640"><i class="z z0"></i><i class="z z1"></i><i class="z z2"></i><i class="z z3"></i><i class="z z4"></i><i class="pex-scan"></i></div></figure>
+            <div class="pex-out"><div class="d2d-head"><span class="label mono">البرومبت المستخرج</span><button type="button" class="replay" data-pex-replay><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.700L3 8"/><path d="M3 3v5h5"/></svg>إعادة</button></div><div class="pex-text"><p data-z="0"><em>الأسلوب</em><span dir="ltr">Vintage retro sunset badge, flat vector screen-print, bold black outlines, linocut-style wood hatching.</span></p><p data-z="1"><em>النص</em><span dir="ltr">“I SET / THE TRAPS / AT DAWN”, three stacked lines, condensed rounded slab capitals, first line smaller.</span></p><p data-z="2"><em>الألوان</em><span dir="ltr">Coral red <b style="--h:#D84848">#D84848</b> burnt orange <b style="--h:#E49030">#E49030</b> warm yellow <b style="--h:#F0B430">#F0B430</b> cream <b style="--h:#F0E4D8">#F0E4D8</b></span></p><p data-z="3"><em>الملمس</em><span dir="ltr">Fine speckled distressing on the lettering, dry-brush grain on the crab trap, clean flat fills in the sky.</span></p><p data-z="4"><em>التكوين</em><span dir="ltr">Striped sun behind a barrel trap, speed lines breaking out to the left, text centred below, square balance.</span></p></div><button type="button" class="btn btn-primary" data-pex-send>أرسله إلى LOPOD Studio</button></div>
+          </div>
+          <p class="footnote">مثال توضيحي. مرّر الماوس على أي سطر لترى ما يصفه.</p>
+        </div>
+
+        <!-- LOPOD Studio -->
+        <div class="mode reveal" id="tool-studio" data-panel="studio">
+          <div class="mode-head"><h3>LOPOD Studio</h3><p>صمّم بالمحادثة. اكتب ما تريد واضغط Enter، ليعود التصميم جاهزًا لمرحلة الطباعة. ويمكنك إضافة حتى 4 صور مرجعية.</p></div>
+          <div class="chat" data-work="جارٍ رسم تصميمك…" data-app="داخل التطبيق يظهر تصميمك هنا. عدّل أي كلمة أولًا ثم ولّده." data-acts="Download|Remove BG">
+            <div class="chat-ideas"><span class="label mono">اختر فكرة</span><button type="button" data-img="../assets/designs/black-cat-no.webp" data-p="A grumpy black cat walking away, small speech bubble that says “NO.”, bold flat shapes on bright yellow"><span aria-hidden="true">🐈‍⬛</span><span dir="ltr">A grumpy black cat walking away, small speech bubble that says “NO.”, bold flat shapes on bright yellow</span></button><button type="button" data-img="../assets/designs/be-kind.webp" data-p="Colourful retro sunflower with “In a world where you can be anything” curved on top and “BE KIND” below"><span aria-hidden="true">🌼</span><span dir="ltr">Colourful retro sunflower with “In a world where you can be anything” curved on top and “BE KIND” below</span></button><button type="button" data-img="../assets/designs/kayak-fishing.webp" data-p="Funny kayak fishing shirt, vintage sunset lake, “I like kayak fishing and maybe 3 people”"><span aria-hidden="true">🛶</span><span dir="ltr">Funny kayak fishing shirt, vintage sunset lake, “I like kayak fishing and maybe 3 people”</span></button></div>
+            <div class="chat-win"><div class="chat-log" aria-live="polite"></div><div class="chat-bar"><span dir="auto" data-say="صِف تصميم التيشيرت…">صِف تصميم التيشيرت…</span><button type="button" class="btn btn-primary btn-sm" data-chat-go disabled>توليد</button></div></div>
+          </div>
+          <p class="footnote">عرض بأمثلة جاهزة. في LOPOD تكتب وصفك بنفسك.</p>
+        </div>
 
         <!-- Design to Design -->
         <div class="mode reveal" id="tool-d2d" data-panel="d2d">
@@ -464,13 +485,13 @@
     <!-- ============ WHAT'S NEW ============ -->
     <section class="section" id="new">
       <div class="container">
-        <span class="eyebrow reveal"><span class="dot"></span>آخر تحديث · v1.0.3</span>
-        <h2 class="h2 reveal">توليد أسرع. <span class="accent">وتعديل أدق</span><span class="accent-dot">.</span></h2>
-        <p class="sub reveal">لبائعي الطباعة عند الطلب: دفعات أسرع، وتعديلات أنظف، وتصاميم أقل تضيع في الطريق.</p>
+        <span class="eyebrow reveal"><span class="dot"></span>آخر تحديث · v1.0.5</span>
+        <h2 class="h2 reveal">صِفه. استخرجه. <span class="accent">واطبعه</span><span class="accent-dot">.</span></h2>
+        <p class="sub reveal">أداتان جديدتان ونقرات أقل: حوّل وصفك إلى تصميم، وحوّل أي تصميم إلى برومبت، والصق روابط المنتجات أينما تعمل.</p>
 
         <div class="lasso reveal">
           <div class="lasso-copy">
-            <span class="ntag new">جديد · زر L</span>
+            <span class="ntag new">Refine · زر L</span>
             <h3>Lasso Color</h3>
             <p>ارسم حلقة حول أي جزء من التصميم، ثم انقر على لون. يختفي ذلك اللون داخل الحلقة فقط، وكل ما هو خارجها يبقى كما كان.</p>
             <ul class="lasso-f"><li>حذف أو استعادة</li><li>معاينة مباشرة</li><li>حواف ناعمة</li><li>تراجع وإعادة</li><li>حفظ بالدقة الكاملة</li></ul>
@@ -487,41 +508,41 @@
         </div>
 
         <div class="ngrid">
+          <article class="ncard n-chat">
+            <div class="nv nv-chat" aria-hidden="true"><p>a black cat that just says no</p><img src="../assets/designs/black-cat-no.webp" alt="" loading="lazy" width="320" height="320"></div>
+            <span class="ntag new">جديد</span>
+            <h3>LOPOD Studio</h3>
+            <p>اكتب فكرتك واضغط Enter لتحصل على تصميم. ويمكنك إرفاق حتى 4 صور مرجعية عندما لا تكفي الكلمات.</p>
+          </article>
+          <article class="ncard n-ext">
+            <div class="nv nv-ext" aria-hidden="true"><img src="../assets/designs/traps-at-dawn.webp" alt="" loading="lazy" width="320" height="320"><div><i></i><i></i><i></i><span><b style="background:#D84848"></b><b style="background:#E49030"></b><b style="background:#F0B430"></b><b style="background:#F0E4D8"></b></span></div></div>
+            <span class="ntag new">جديد</span>
+            <h3>مستخرج البرومبت</h3>
+            <p>ارفع تصميمًا واحصل على وصفه الكامل: الأسلوب، والنص الحرفي، والألوان برموز Hex، والملمس، والتكوين.</p>
+          </article>
+          <article class="ncard n-link">
+            <div class="nv nv-link" aria-hidden="true"><p dir="ltr"><span>teepublic.com/t-shirt/…</span><b>＋</b></p><div><img src="../assets/designs/kayak-fishing.webp" alt="" loading="lazy" width="320" height="320"><img src="../assets/designs/cats-books.webp" alt="" loading="lazy" width="320" height="320"><img src="../assets/designs/be-kind.webp" alt="" loading="lazy" width="320" height="320"></div></div>
+            <span class="ntag new">جديد</span>
+            <h3>الصق الروابط داخل الأداة</h3>
+            <p>أصبحت Design to Design وPixel to Pixel وAI Design Generator وBest Seller تقبل روابط المنتجات مباشرة، وتُضاف الصور إلى قائمتك.</p>
+          </article>
+          <article class="ncard n-niche">
+            <div class="nv nv-niche" aria-hidden="true"><img src="../assets/designs/kayak-fishing.webp" alt="" loading="lazy" width="320" height="320"><b>×</b><p dir="ltr"><span>Retro mountain hiking dad</span></p></div>
+            <span class="ntag new">جديد</span>
+            <h3>لا تملك صورة للنيش؟ اكتبه</h3>
+            <p>اكتب «Retro mountain hiking dad» وادمجه مع أي أسلوب فني، دون الحاجة إلى صورة للنيش.</p>
+          </article>
+          <article class="ncard n-day">
+            <div class="nv nv-day" aria-hidden="true"><div><small>اليوم</small><img src="../assets/designs/cruise-squad.webp" alt="" loading="lazy" width="320" height="320"><img src="../assets/designs/tennis-grandpa.webp" alt="" loading="lazy" width="320" height="320"><img src="../assets/designs/not-in-the-mood.webp" alt="" loading="lazy" width="320" height="320"><img src="../assets/designs/wife-mom-tennis.webp" alt="" loading="lazy" width="320" height="320"></div><div><small>أمس</small><img src="../assets/designs/be-kind.webp" alt="" loading="lazy" width="320" height="320"><img src="../assets/designs/traps-at-dawn.webp" alt="" loading="lazy" width="320" height="320"><img src="../assets/designs/cats-books.webp" alt="" loading="lazy" width="320" height="320"></div></div>
+            <span class="ntag new">جديد</span>
+            <h3>مكتبتك يومًا بيوم</h3>
+            <p>صارت تصاميمك مرتبة حسب التاريخ. نقرة واحدة تحدد كل ما أنجزته في ذلك اليوم.</p>
+          </article>
           <article class="ncard n-png">
             <div class="nv nv-png" aria-hidden="true"><img src="../assets/designs/not-in-the-mood.webp" alt="" loading="lazy" width="320" height="320"></div>
-            <span class="ntag new">جديد</span>
-            <h3>PNG شفاف مباشرة من التوليد</h3>
-            <p>اختر No Background في أي أداة من الأدوات الست، فيطلب LOPOD من Gemini ملف PNG شفافًا دون خطوة إضافية. وإذا عاد تصميم بخلفية، فأداة Remove Background على بُعد نقرة.</p>
-          </article>
-          <article class="ncard n-retry">
-            <div class="nv nv-retry" data-done="الكل جاهز ✓" data-all="Retry Failed" data-again="إعادة"><div class="rt"><img src="../assets/designs/cruise-squad.webp" alt="" loading="lazy" width="320" height="320"><button type="button" data-rt>Retry</button></div><div class="rt bad"><img src="../assets/designs/tennis-grandpa.webp" alt="" loading="lazy" width="320" height="320"><button type="button" data-rt>Retry</button></div><div class="rt"><img src="../assets/designs/kayak-fishing.webp" alt="" loading="lazy" width="320" height="320"><button type="button" data-rt>Retry</button></div><div class="rt bad"><img src="../assets/designs/wife-mom-tennis.webp" alt="" loading="lazy" width="320" height="320"><button type="button" data-rt>Retry</button></div><button type="button" class="replay rt-all">Retry Failed (2)</button></div>
-            <span class="ntag new">جديد</span>
-            <h3>إعادة المحاولة بنقرة</h3>
-            <p>كل تصميم فشل يحمل زر Retry خاصًا به. وعند نهاية الدفعة، يعيد زر Retry Failed كل ما فشل مرة واحدة.</p>
-          </article>
-          <article class="ncard n-tog">
-            <div class="nv nv-tog" aria-hidden="true"><span style="--n:0">Kids<i></i></span><span style="--n:1">Kids Hoodie<i></i></span><span style="--n:2">Kids Long Sleeve<i></i></span><span style="--n:3">Tote Bag<i></i></span></div>
-            <span class="ntag up">الإضافة v2.2.1</span>
-            <h3>كل المنتجات مفعّلة</h3>
-            <p>بعد اختيار الألوان، تفعّل إضافة TeePublic ملابس الأطفال والحقائب بدلًا منك. وعاد حذف عنصر واحد من القائمة يعمل أيضًا.</p>
-          </article>
-          <article class="ncard n-seo">
-            <div class="nv nv-seo" aria-hidden="true"><span style="--w:88%"></span><span style="--w:62%"></span><b>kayak fishing</b><b>outdoors</b><b>fishing gift</b></div>
             <span class="ntag up">تحسين</span>
-            <h3>SEO لـ TeePublic من أول مرة</h3>
-            <p>تُقرأ البيانات من Gemini بشكل نظيف من أول محاولة، وإعادة بطاقة واحدة لا تربك الدفعة.</p>
-          </article>
-          <article class="ncard n-priv">
-            <div class="nv nv-priv" aria-hidden="true"><span></span><span></span><span></span></div>
-            <span class="ntag up">تحسين</span>
-            <h3>محادثاتك تبقى خاصة</h3>
-            <p>تعمل المحادثة المؤقتة مع Gemini بالإنجليزية والفرنسية والعربية. وإذا حُفظت محادثة، يحذفها LOPOD قبل الإغلاق.</p>
-          </article>
-          <article class="ncard n-pipe">
-            <div class="nv nv-pipe" aria-hidden="true"><b>A</b><b>8</b><b>&amp;</b></div>
-            <span class="ntag up">تحسين</span>
-            <h3>ملفات أنظف للطباعة</h3>
-            <p>تكبير ناعم بـ Lanczos3، وفراغات أنظف داخل الحروف، وحواف خضراء أقل، وتحديد دقيق للون الخلفية.</p>
+            <h3>شفاف تلقائيًا</h3>
+            <p>تبدأ كل أدوات الذكاء الاصطناعي الآن على No Background. وإذا عاد تصميم بخلفية، فأداة Remove Background على بُعد نقرة.</p>
           </article>
         </div>
 
@@ -530,12 +551,12 @@
             <div><h3>حساب بطيء لم يعد يعطّل دفعتك</h3><p>ينتبه LOPOD للمشكلة، ويحاول مرة أخرى، ثم ينقل العمل وحده إلى حساب سليم.</p></div>
             <ol class="relay-flow"><li class="rf0"><i></i><b>الحساب 1</b><span>الصفحة لا تستجيب</span></li><li class="rf1"><i></i><b>إعادة تحميل</b><span>فرصة ثانية</span></li><li class="rf2"><i></i><b>الحساب 2</b><span>سليم ويكمل العمل</span></li></ol>
           </div>
-          <dl class="relay-stats"><div><dt>Flash ← Pro</dt><dd>يقرأ Gemini Flash تصميمك أولًا، فتبقى حصة Pro للرسم النهائي.</dd></div><div><dt>30 ث بدل 90</dt><dd>توقف أقصر للحساب بعد تحميل بطيء.</dd></div><div><dt>السليم أولًا</dt><dd>الحسابات الأقل فشلًا مؤخرًا تأخذ التصميم التالي.</dd></div><div><dt>Pro أولًا</dt><dd>يبدأ Best Seller Synthesizer تحليله العميق بـ Gemini Pro.</dd></div></dl>
+          <dl class="relay-stats"><div><dt>حدّ أم خطأ عابر؟</dt><dd>يميّز LOPOD بين بلوغ حد الحساب والرد الخاطئ العابر، ويعيد المحاولة في الحالة الثانية.</dd></div><div><dt>تبديل أسرع</dt><dd>الحسابات التي لا تستجيب تُستبدل أسرع من قبل.</dd></div><div><dt>السليم أولًا</dt><dd>الحسابات الأقل فشلًا مؤخرًا تأخذ التصميم التالي.</dd></div><div><dt>Retry Failed</dt><dd>زر واحد يعيد كل التصاميم التي فشلت في الدفعة.</dd></div></dl>
         </div>
 
         <article class="clog reveal" id="changelog">
-          <header><span class="label mono">سجل التغييرات</span><h3>LOPOD 1.0.3 <span class="ntag new">الأحدث</span></h3><time datetime="2026-12-24">24 ديسمبر 2026</time><a href="#download" class="btn btn-primary">حمّل v1.0.3</a><small>تستعمل LOPOD من قبل؟ التطبيق يحدّث نفسه.</small></header>
-          <div><section><span class="ntag new">جديد</span><ul><li>No Background: ملفات PNG شفافة من كل أدوات الذكاء الاصطناعي</li><li>أداة Lasso Color (زر L) داخل Remove Background ثم Refine</li><li>زر Retry على كل بطاقة فشلت، وRetry Failed بعد نهاية الدفعة</li></ul></section><section><span class="ntag fast">أسرع</span><ul><li>تحليل Design to Design بواسطة Gemini Flash</li><li>اكتشاف أسرع للصفحات المتوقفة مع إعادة تحميل تلقائية واحدة</li><li>توزيع حسب سلامة الحسابات وفترات توقف أقصر</li></ul></section><section><span class="ntag fix">إصلاح</span><ul><li>استخراج SEO لـ TeePublic وإعادة البطاقة الواحدة</li><li>زر الحذف (X) في قائمة الإضافة بعد استيراد حزمة</li><li>تكبير بدون توقف كرت الشاشة</li><li>فراغات الحروف والحواف الخضراء في إزالة الخلفية</li></ul></section></div>
+          <header><span class="label mono">سجل التغييرات</span><h3>LOPOD 1.0.5 <span class="ntag new">الأحدث</span></h3><time datetime="2026-12-24">24 ديسمبر 2026</time><a href="#download" class="btn btn-primary">حمّل v1.0.5</a><small>تستعمل LOPOD من قبل؟ التطبيق يحدّث نفسه.</small></header>
+          <div><section><span class="ntag new">جديد</span><ul><li>LOPOD Studio: من الكلام إلى التصميم</li><li>مستخرج البرومبت: من التصميم إلى الوصف</li><li>روابط المنتجات داخل أربع أدوات</li><li>كتابة النيش نصًا في AI Design Generator</li><li>التصاميم مرتبة حسب اليوم مع زر Select day</li></ul></section><section><span class="ntag fast">أسرع</span><ul><li>تبديل أسرع للحسابات التي لا تستجيب</li><li>تحليل أقصر للتصميم والنيش</li></ul></section><section><span class="ntag fix">تحسين</span><ul><li>تكبير أوضح، والصور الكبيرة لم تعد تُتخطّى</li><li>التقاط الروابط يضيف إلى قائمتك بدل استبدالها</li><li>No Background هو الوضع الافتراضي في كل الأدوات</li><li>حماية أقوى للتطبيق ولإضافات Chrome</li></ul></section></div>
         </article>
       </div>
     </section>
@@ -737,11 +758,12 @@
   <a class="wa-float" href="#" data-link="whatsapp" target="_blank" rel="noopener" aria-label="راسلنا على واتساب" title="راسلنا على واتساب"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.2 20.8l1.3-4.6A8.9 8.9 0 1 1 8 19.6z"/><path d="M9 8.2c-.7.5-1 1.300-.8 2.200.6 2.700 2.700 4.800 5.400 5.400.9.2 1.700-.1 2.200-.8l.3-.6-2-1.300-.9.8c-1-.5-1.900-1.400-2.400-2.400l.8-.9-1.300-2.700z" fill="currentColor" stroke="none"/></svg><span class="wa-dot" aria-hidden="true"></span></a>
 
   <div class="toast" id="toast" role="status"></div>
-  <script src="../script.js?v=20261224i"></script>
-  <script src="../studio.js?v=20261224g"></script>
-  <script src="../new.js?v=20261224g"></script>
+  <script src="../script.js?v=20261224p"></script>
+  <script src="../studio.js?v=20261224p"></script>
+  <script src="../tools2.js?v=20261224p"></script>
+  <script src="../new.js?v=20261224p"></script>
   <script src="../wa.js?v=20261224g"></script>
   <script src="../auth.js?v=20261224i"></script>
-  <script src="../fx.js?v=20261224g"></script>
+  <script src="../fx.js?v=20261224p"></script>
 </body>
 </html>
